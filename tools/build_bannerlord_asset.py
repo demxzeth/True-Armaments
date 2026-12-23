@@ -387,7 +387,7 @@ def main():
     )
     bpy.ops.object.mode_set(mode="OBJECT")
 
-    # Smooth shading by angle (38 deg) so forged rounds/collars/beaks look sleek while sharp edges stay crisp!
+    # Smooth shading by angle (38 deg) + Weighted Normals for clean AAA highlights on bevels & rounds
     bpy.ops.object.select_all(action="DESELECT")
     obj.select_set(True)
     bpy.context.view_layer.objects.active = obj
@@ -395,6 +395,12 @@ def main():
         bpy.ops.object.shade_smooth_by_angle(angle=math.radians(38.0))
     except Exception:
         bpy.ops.object.shade_smooth()
+    try:
+        wn = obj.modifiers.new(name="WeightedNormal", type="WEIGHTED_NORMAL")
+        wn.keep_sharp = True
+        bpy.ops.object.modifier_apply(modifier=wn.name)
+    except Exception:
+        pass
 
     # Upgrade materials to procedural PBR for baking
     if len(obj.material_slots) == 0:
