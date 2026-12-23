@@ -26,7 +26,6 @@
       <xsl:element name="AvailablePiece"><xsl:attribute name="id">ta_warhammer_blade_04</xsl:attribute></xsl:element>
       <xsl:element name="AvailablePiece"><xsl:attribute name="id">ta_warhammer_handle_01</xsl:attribute></xsl:element>
       <xsl:element name="AvailablePiece"><xsl:attribute name="id">ta_warhammer_handle_02</xsl:attribute></xsl:element>
-      <xsl:element name="AvailablePiece"><xsl:attribute name="id">ta_warhammer_handle_03</xsl:attribute></xsl:element>
       <xsl:element name="AvailablePiece"><xsl:attribute name="id">ta_warhammer_pommel_01</xsl:attribute></xsl:element>
       <xsl:element name="AvailablePiece"><xsl:attribute name="id">ta_warhammer_pommel_02</xsl:attribute></xsl:element>
     </xsl:copy>
@@ -107,7 +106,6 @@
       <xsl:element name="AvailablePiece"><xsl:attribute name="id">ta_warhammer_pommel_02</xsl:attribute></xsl:element>
       <xsl:element name="AvailablePiece"><xsl:attribute name="id">ta_warhammer_blade_01</xsl:attribute></xsl:element>
       <xsl:element name="AvailablePiece"><xsl:attribute name="id">ta_warhammer_blade_02</xsl:attribute></xsl:element>
-      <xsl:element name="AvailablePiece"><xsl:attribute name="id">ta_warhammer_handle_01</xsl:attribute></xsl:element>
       <xsl:element name="AvailablePiece"><xsl:attribute name="id">ta_warhammer_blade_04</xsl:attribute></xsl:element>
     </xsl:copy>
   </xsl:template>

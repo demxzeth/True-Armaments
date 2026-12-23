@@ -1,1121 +1,1129 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <CraftingPieces>
   <CraftingPiece id="ta_bardiche_blade_01" name="{=ta_bardiche_blade_01}Streltsy Crescent Bardiche Blade" tier="4" piece_type="Blade" mesh="ta_bardiche_blade_01" culture="Culture.sturgia" length="44.0" weight="1.35" full_scale="false" excluded_item_usage_features="thrust">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
-      <Swing damage_type="Cut" damage_factor="3.8"/>
+      <Swing damage_type="Cut" damage_factor="3.8" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron4" count="3"/>
+      <Material id="Iron4" count="3" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_bardiche_blade_02" name="{=ta_bardiche_blade_02}Heavy Pierced Streltsy Bardiche Blade" tier="6" piece_type="Blade" mesh="ta_bardiche_blade_02" culture="Culture.sturgia" length="52.0" weight="1.65" full_scale="false" excluded_item_usage_features="thrust">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
-      <Swing damage_type="Cut" damage_factor="4.3"/>
+      <Swing damage_type="Cut" damage_factor="4.3" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron6" count="4"/>
+      <Material id="Iron6" count="4" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_bardiche_blade_03" name="{=ta_bardiche_blade_03}Compact Frontier Bardiche Blade" tier="3" piece_type="Blade" mesh="ta_bardiche_blade_03" culture="Culture.vlandia" length="34.0" weight="1.10" full_scale="false" excluded_item_usage_features="thrust">
-    <BuildData previous_piece_offset="0.0"/>
+  <CraftingPiece id="ta_bardiche_blade_03" name="{=ta_bardiche_blade_03}Compact Frontier Bardiche Blade" tier="5" piece_type="Blade" mesh="ta_bardiche_blade_03" culture="Culture.vlandia" length="34.0" weight="1.10" full_scale="false" excluded_item_usage_features="thrust">
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
-      <Swing damage_type="Cut" damage_factor="3.4"/>
+      <Swing damage_type="Cut" damage_factor="4.01" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron3" count="3"/>
+      <Material id="Iron5" count="4" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_bardiche_blade_04" name="{=ta_bardiche_blade_04}Northern Broad Faceted Bardiche Blade" tier="5" piece_type="Blade" mesh="ta_bardiche_blade_04" culture="Culture.sturgia" length="46.0" weight="1.48" full_scale="false" excluded_item_usage_features="thrust">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
-      <Swing damage_type="Cut" damage_factor="4.1"/>
+      <Swing damage_type="Cut" damage_factor="4.1" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron5" count="4"/>
+      <Material id="Iron5" count="4" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_bardiche_handle_01" name="{=ta_bardiche_handle_01}Straight Ash Bardiche Shaft" tier="2" piece_type="Handle" mesh="ta_bardiche_handle_01" culture="Culture.sturgia" length="115.0" weight="0.75" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
+      <Material id="Wood" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_bardiche_handle_02" name="{=ta_bardiche_handle_02}Curved Streltsy Wrapped Shaft" tier="4" piece_type="Handle" mesh="ta_bardiche_handle_02" culture="Culture.sturgia" length="125.0" weight="0.85" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron2" count="1"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron2" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_bardiche_handle_03" name="{=ta_bardiche_handle_03}Iron-Banded Dark Oak Shaft" tier="5" piece_type="Handle" mesh="ta_bardiche_handle_03" culture="Culture.vlandia" length="110.0" weight="1.05" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron4" count="2"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_bardiche_pommel_01" name="{=ta_bardiche_pommel_01}Conical Iron Butt-Spike" tier="3" piece_type="Pommel" mesh="ta_bardiche_pommel_01" culture="Culture.sturgia" length="12.0" weight="0.28" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron3" count="1"/>
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_bardiche_pommel_02" name="{=ta_bardiche_pommel_02}Faceted Steel Butt-Cap" tier="4" piece_type="Pommel" mesh="ta_bardiche_pommel_02" culture="Culture.vlandia" length="7.5" weight="0.22" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron4" count="1"/>
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_billhook_blade_01" name="{=ta_billhook_blade_01}Classic English Billhook Head" tier="3" piece_type="Blade" mesh="ta_billhook_blade_01" culture="Culture.vlandia" length="52.0" weight="1.25" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+  <CraftingPiece id="ta_billhook_blade_01" name="{=ta_billhook_blade_01}Classic English Billhook Head" tier="5" piece_type="Blade" mesh="ta_billhook_blade_01" culture="Culture.vlandia" length="52.0" weight="1.25" full_scale="false">
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.1"/>
-      <Thrust damage_type="Pierce" damage_factor="2.4"/>
+      <Swing damage_type="Cut" damage_factor="3.66" />
+      <Thrust damage_type="Pierce" damage_factor="2.83" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron3" count="3"/>
+      <Material id="Iron5" count="4" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_billhook_blade_02" name="{=ta_billhook_blade_02}Italian Guard Roncone Head" tier="5" piece_type="Blade" mesh="ta_billhook_blade_02" culture="Culture.empire" length="64.0" weight="1.35" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.4"/>
-      <Thrust damage_type="Pierce" damage_factor="3.2"/>
+      <Swing damage_type="Cut" damage_factor="3.4" />
+      <Thrust damage_type="Pierce" damage_factor="3.2" />
     </BladeData>
     <Materials>
-      <Material id="Iron5" count="3"/>
+      <Material id="Iron5" count="3" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_billhook_blade_03" name="{=ta_billhook_blade_03}Infantry Cleaver-Bill Head" tier="2" piece_type="Blade" mesh="ta_billhook_blade_03" culture="Culture.battania" length="44.0" weight="1.15" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.0"/>
-      <Thrust damage_type="Pierce" damage_factor="2.0"/>
+      <Swing damage_type="Cut" damage_factor="3.0" />
+      <Thrust damage_type="Pierce" damage_factor="2.0" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron2" count="3"/>
+      <Material id="Iron2" count="3" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_billhook_blade_04" name="{=ta_billhook_blade_04}Anti-Cavalry Double-Hook Bill Head" tier="5" piece_type="Blade" mesh="ta_billhook_blade_04" culture="Culture.vlandia" length="58.0" weight="1.50" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.6"/>
-      <Thrust damage_type="Pierce" damage_factor="2.8"/>
+      <Swing damage_type="Cut" damage_factor="3.6" />
+      <Thrust damage_type="Pierce" damage_factor="2.8" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron5" count="4"/>
+      <Material id="Iron5" count="4" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_billhook_handle_01" name="{=ta_billhook_handle_01}Simple Ash Billhook Shaft" tier="2" piece_type="Handle" mesh="ta_billhook_handle_01" culture="Culture.battania" length="175.0" weight="1.05" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
+      <Material id="Wood" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_billhook_handle_02" name="{=ta_billhook_handle_02}Reinforced Langeted Billhook Shaft" tier="4" piece_type="Handle" mesh="ta_billhook_handle_02" culture="Culture.vlandia" length="190.0" weight="1.45" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron3" count="2"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron3" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_billhook_handle_03" name="{=ta_billhook_handle_03}Guard Leather-Wrapped Iron-Ringed Shaft" tier="5" piece_type="Handle" mesh="ta_billhook_handle_03" culture="Culture.empire" length="205.0" weight="1.60" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron4" count="2"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_billhook_pommel_01" name="{=ta_billhook_pommel_01}Conical Iron Butt Spike" tier="3" piece_type="Pommel" mesh="ta_billhook_pommel_01" culture="Culture.vlandia" length="12.0" weight="0.25" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron3" count="1"/>
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_billhook_pommel_02" name="{=ta_billhook_pommel_02}Flat Iron Butt-Cap Ferrule" tier="2" piece_type="Pommel" mesh="ta_billhook_pommel_02" culture="Culture.battania" length="6.0" weight="0.18" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron2" count="1"/>
+      <Material id="Iron2" count="1" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_dane_axe_blade_01" name="{=ta_dane_axe_blade_01}Classic Petersen Type M Dane Axe Head" tier="3" piece_type="Blade" mesh="ta_dane_axe_blade_01" culture="Culture.sturgia" length="17.5" weight="0.62" full_scale="false" excluded_item_usage_features="thrust">
-    <BuildData previous_piece_offset="0.0"/>
+  <CraftingPiece id="ta_dane_axe_blade_01" name="{=ta_dane_axe_blade_01}Classic Petersen Type M Dane Axe Head" tier="5" piece_type="Blade" mesh="ta_dane_axe_blade_01" culture="Culture.sturgia" length="17.5" weight="0.62" full_scale="false" excluded_item_usage_features="thrust">
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
-      <Swing damage_type="Cut" damage_factor="3.4"/>
+      <Swing damage_type="Cut" damage_factor="4.01" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron3" count="2"/>
-      <Material id="Iron4" count="1"/>
+      <Material id="Iron5" count="4" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_dane_axe_blade_02" name="{=ta_dane_axe_blade_02}Narrow Armor-Piercing Dane Axe Head" tier="4" piece_type="Blade" mesh="ta_dane_axe_blade_02" culture="Culture.sturgia" length="13.5" weight="0.70" full_scale="false" excluded_item_usage_features="thrust">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
-      <Swing damage_type="Cut" damage_factor="3.7"/>
+      <Swing damage_type="Cut" damage_factor="3.7" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron4" count="3"/>
+      <Material id="Iron4" count="3" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_dane_axe_blade_03" name="{=ta_dane_axe_blade_03}Wide Bearded Broadaxe Head" tier="5" piece_type="Blade" mesh="ta_dane_axe_blade_03" culture="Culture.battania" length="14.0" weight="0.78" full_scale="false" excluded_item_usage_features="thrust">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
-      <Swing damage_type="Cut" damage_factor="4.0"/>
+      <Swing damage_type="Cut" damage_factor="4.0" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron4" count="2"/>
-      <Material id="Iron5" count="2"/>
+      <Material id="Iron4" count="2" />
+      <Material id="Iron5" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_dane_axe_blade_04" name="{=ta_dane_axe_blade_04}Ornate Huscarl Horned Dane Axe Head" tier="6" piece_type="Blade" mesh="ta_dane_axe_blade_04" culture="Culture.sturgia" length="20.5" weight="0.74" full_scale="false" excluded_item_usage_features="thrust">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
-      <Swing damage_type="Cut" damage_factor="4.3"/>
+      <Swing damage_type="Cut" damage_factor="4.3" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron5" count="2"/>
-      <Material id="Iron6" count="2"/>
+      <Material id="Iron5" count="2" />
+      <Material id="Iron6" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_dane_axe_handle_01" name="{=ta_dane_axe_handle_01}Long Ash Dane Axe Shaft" tier="2" piece_type="Handle" mesh="ta_dane_axe_handle_01" culture="Culture.sturgia" length="136.0" weight="0.68" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron2" count="1"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron2" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_dane_axe_handle_02" name="{=ta_dane_axe_handle_02}Faceted Oak Shaft with Iron Langets" tier="5" piece_type="Handle" mesh="ta_dane_axe_handle_02" culture="Culture.sturgia" length="144.0" weight="0.86" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron4" count="2"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_dane_axe_handle_03" name="{=ta_dane_axe_handle_03}Combat Ash Shaft with Leather Grip Wrap" tier="4" piece_type="Handle" mesh="ta_dane_axe_handle_03" culture="Culture.battania" length="124.0" weight="0.64" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron3" count="1"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_dane_axe_pommel_01" name="{=ta_dane_axe_pommel_01}Conical Iron Butt-Spike" tier="4" piece_type="Pommel" mesh="ta_dane_axe_pommel_01" culture="Culture.sturgia" length="9.5" weight="0.16" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron3" count="1"/>
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_dane_axe_pommel_02" name="{=ta_dane_axe_pommel_02}Reinforced Flat Iron Butt-Cap" tier="3" piece_type="Pommel" mesh="ta_dane_axe_pommel_02" culture="Culture.sturgia" length="5.0" weight="0.14" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron2" count="1"/>
+      <Material id="Iron2" count="1" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_falchion_blade_01" name="{=ta_falchion_blade_01}Conyers Cleaver Falchion Blade" tier="3" piece_type="Blade" mesh="ta_falchion_blade_01" culture="Culture.vlandia" length="68.0" weight="0.68" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+  <CraftingPiece id="ta_falchion_blade_01" name="{=ta_falchion_blade_01}Conyers Cleaver Falchion Blade" tier="5" piece_type="Blade" mesh="ta_falchion_blade_01" culture="Culture.vlandia" length="68.0" weight="0.68" full_scale="true">
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed" holster_mesh="ta_falchion_blade_01_scabbard">
-      <Swing damage_type="Cut" damage_factor="3.8"/>
-      <Thrust damage_type="Pierce" damage_factor="1.1"/>
+      <Swing damage_type="Cut" damage_factor="4.64" />
+      <Thrust damage_type="Pierce" damage_factor="1.34" />
     </BladeData>
     <Materials>
-      <Material id="Iron3" count="3"/>
-      <Material id="Iron2" count="1"/>
+      <Material id="Iron5" count="4" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_falchion_blade_02" name="{=ta_falchion_blade_02}Thorpe Clip-Point Falchion Blade" tier="4" piece_type="Blade" mesh="ta_falchion_blade_02" culture="Culture.vlandia" length="72.0" weight="0.62" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed" holster_mesh="ta_falchion_blade_02_scabbard">
-      <Swing damage_type="Cut" damage_factor="3.6"/>
-      <Thrust damage_type="Pierce" damage_factor="1.9"/>
+      <Swing damage_type="Cut" damage_factor="3.6" />
+      <Thrust damage_type="Pierce" damage_factor="1.9" />
     </BladeData>
     <Materials>
-      <Material id="Iron4" count="3"/>
-      <Material id="Iron3" count="1"/>
+      <Material id="Iron4" count="3" />
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_falchion_blade_03" name="{=ta_falchion_blade_03}Heavy Fullered War Falchion Blade" tier="5" piece_type="Blade" mesh="ta_falchion_blade_03" culture="Culture.vlandia" length="70.0" weight="0.78" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed" holster_mesh="ta_falchion_blade_03_scabbard">
-      <Swing damage_type="Cut" damage_factor="4.2"/>
-      <Thrust damage_type="Pierce" damage_factor="1.2"/>
+      <Swing damage_type="Cut" damage_factor="4.2" />
+      <Thrust damage_type="Pierce" damage_factor="1.2" />
     </BladeData>
     <Materials>
-      <Material id="Iron5" count="3"/>
-      <Material id="Iron4" count="2"/>
+      <Material id="Iron5" count="3" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_falchion_blade_04" name="{=ta_falchion_blade_04}Venetian Cusped Messer-Falchion Blade" tier="6" piece_type="Blade" mesh="ta_falchion_blade_04" culture="Culture.empire" length="74.0" weight="0.64" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed" holster_mesh="ta_falchion_blade_04_scabbard">
-      <Swing damage_type="Cut" damage_factor="4.0"/>
-      <Thrust damage_type="Pierce" damage_factor="2.1"/>
+      <Swing damage_type="Cut" damage_factor="4.0" />
+      <Thrust damage_type="Pierce" damage_factor="2.1" />
     </BladeData>
     <Materials>
-      <Material id="Iron6" count="3"/>
-      <Material id="Iron5" count="1"/>
+      <Material id="Iron6" count="3" />
+      <Material id="Iron5" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_falchion_guard_01" name="{=ta_falchion_guard_01}Forged Straight Falchion Crossguard" tier="2" piece_type="Guard" mesh="ta_falchion_guard_01" culture="Culture.vlandia" length="0.8" weight="0.14" full_scale="false">
-    <BuildData previous_piece_offset="0" next_piece_offset="0"/>
+    <BuildData previous_piece_offset="0" next_piece_offset="0" />
     <Materials>
-      <Material id="Iron2" count="1"/>
+      <Material id="Iron2" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_falchion_guard_02" name="{=ta_falchion_guard_02}S-Curved Gothic Trefoil Crossguard" tier="4" piece_type="Guard" mesh="ta_falchion_guard_02" culture="Culture.vlandia" length="0.8" weight="0.16" full_scale="false">
-    <BuildData previous_piece_offset="0" next_piece_offset="0"/>
+    <BuildData previous_piece_offset="0" next_piece_offset="0" />
     <Materials>
-      <Material id="Iron4" count="1"/>
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_falchion_guard_03" name="{=ta_falchion_guard_03}Venetian Knuckle-Bow &amp; Shell Guard" tier="5" piece_type="Guard" mesh="ta_falchion_guard_03" culture="Culture.empire" length="0.8" weight="0.21" full_scale="false">
-    <BuildData previous_piece_offset="0" next_piece_offset="0"/>
+    <BuildData previous_piece_offset="0" next_piece_offset="0" />
     <Materials>
-      <Material id="Iron5" count="2"/>
+      <Material id="Iron5" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_falchion_handle_01" name="{=ta_falchion_handle_01}Turned Barrel Ash Falchion Grip" tier="2" piece_type="Handle" mesh="ta_falchion_handle_01" culture="Culture.battania" length="11.0" weight="0.12" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="1"/>
-      <Material id="Iron2" count="1"/>
+      <Material id="Wood" count="1" />
+      <Material id="Iron2" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_falchion_handle_02" name="{=ta_falchion_handle_02}Cord-Wrapped Ribbed Leather Grip" tier="4" piece_type="Handle" mesh="ta_falchion_handle_02" culture="Culture.vlandia" length="11.5" weight="0.13" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="1"/>
-      <Material id="Iron3" count="1"/>
+      <Material id="Wood" count="1" />
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_falchion_handle_03" name="{=ta_falchion_handle_03}Riveted Messer Scale Grip" tier="5" piece_type="Handle" mesh="ta_falchion_handle_03" culture="Culture.empire" length="12.0" weight="0.16" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="1"/>
-      <Material id="Iron4" count="1"/>
+      <Material id="Wood" count="1" />
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_falchion_pommel_01" name="{=ta_falchion_pommel_01}Chamfered Wheel Disc Pommel" tier="3" piece_type="Pommel" mesh="ta_falchion_pommel_01" culture="Culture.vlandia" length="5.0" weight="0.16" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron3" count="1"/>
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_falchion_pommel_02" name="{=ta_falchion_pommel_02}Faceted Fishtail Beak Pommel" tier="5" piece_type="Pommel" mesh="ta_falchion_pommel_02" culture="Culture.empire" length="5.4" weight="0.18" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron5" count="1"/>
+      <Material id="Iron5" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_flanged_mace_blade_01" name="{=ta_flanged_mace_blade_01}Six-Flanged Gothic Mace Head" tier="3" piece_type="Blade" mesh="ta_flanged_mace_blade_01" culture="Culture.vlandia" length="15.5" weight="0.78" full_scale="true" excluded_item_usage_features="thrust">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_mace_a">
-      <Swing damage_type="Blunt" damage_factor="3.2"/>
+      <Swing damage_type="Blunt" damage_factor="3.2" />
     </BladeData>
     <Materials>
-      <Material id="Iron3" count="2"/>
+      <Material id="Iron3" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_flanged_mace_blade_02" name="{=ta_flanged_mace_blade_02}Seven-Flanged Armor-Piercing Head" tier="4" piece_type="Blade" mesh="ta_flanged_mace_blade_02" culture="Culture.vlandia" length="16.5" weight="0.85" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_mace_a">
-      <Swing damage_type="Blunt" damage_factor="3.7"/>
-      <Thrust damage_type="Pierce" damage_factor="1.6"/>
+      <Swing damage_type="Blunt" damage_factor="3.7" />
+      <Thrust damage_type="Pierce" damage_factor="1.6" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron4" count="3"/>
+      <Material id="Iron4" count="3" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_flanged_mace_blade_03" name="{=ta_flanged_mace_blade_03}Eight-Flanged Eastern Buzdygan Head" tier="4" piece_type="Blade" mesh="ta_flanged_mace_blade_03" culture="Culture.aserai" length="18.5" weight="0.74" full_scale="true" excluded_item_usage_features="thrust">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_mace_a">
-      <Swing damage_type="Blunt" damage_factor="3.5"/>
+      <Swing damage_type="Blunt" damage_factor="3.5" />
     </BladeData>
     <Materials>
-      <Material id="Iron4" count="2"/>
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_flanged_mace_blade_04" name="{=ta_flanged_mace_blade_04}Compact Heavy Flanged Head" tier="2" piece_type="Blade" mesh="ta_flanged_mace_blade_04" culture="Culture.empire" length="13.2" weight="0.94" full_scale="true" excluded_item_usage_features="thrust">
-    <BuildData previous_piece_offset="0.0"/>
+  <CraftingPiece id="ta_flanged_mace_blade_04" name="{=ta_flanged_mace_blade_04}Compact Heavy Flanged Head" tier="5" piece_type="Blade" mesh="ta_flanged_mace_blade_04" culture="Culture.empire" length="13.2" weight="0.94" full_scale="true" excluded_item_usage_features="thrust">
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_mace_a">
-      <Swing damage_type="Blunt" damage_factor="3.3"/>
+      <Swing damage_type="Blunt" damage_factor="4.12" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron2" count="2"/>
+      <Material id="Iron5" count="3" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_flanged_mace_blade_05" name="{=ta_flanged_mace_blade_05}Elite Gothic Pierced-Flange Head" tier="6" piece_type="Blade" mesh="ta_flanged_mace_blade_05" culture="Culture.empire" length="20.0" weight="0.88" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_mace_a">
-      <Swing damage_type="Blunt" damage_factor="4.3"/>
-      <Thrust damage_type="Pierce" damage_factor="2.1"/>
+      <Swing damage_type="Blunt" damage_factor="4.3" />
+      <Thrust damage_type="Pierce" damage_factor="2.1" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron6" count="3"/>
+      <Material id="Iron6" count="3" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_flanged_mace_handle_01" name="{=ta_flanged_mace_handle_01}Faceted Steel Mace Shaft with Leather Grip" tier="4" piece_type="Handle" mesh="ta_flanged_mace_handle_01" culture="Culture.vlandia" length="40.0" weight="0.36" full_scale="true" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Iron4" count="2"/>
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_flanged_mace_handle_02" name="{=ta_flanged_mace_handle_02}Ash Mace Shaft with Iron Hoops and Langets" tier="2" piece_type="Handle" mesh="ta_flanged_mace_handle_02" culture="Culture.empire" length="38.0" weight="0.28" full_scale="true" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="1"/>
-      <Material id="Iron2" count="1"/>
+      <Material id="Wood" count="1" />
+      <Material id="Iron2" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_flanged_mace_handle_03" name="{=ta_flanged_mace_handle_03}Twisted Fluted Steel Mace Shaft" tier="5" piece_type="Handle" mesh="ta_flanged_mace_handle_03" culture="Culture.aserai" length="42.0" weight="0.42" full_scale="true" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Iron5" count="2"/>
+      <Material id="Iron5" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_flanged_mace_pommel_01" name="{=ta_flanged_mace_pommel_01}Faceted Pear Pommel with Lanyard Ring" tier="3" piece_type="Pommel" mesh="ta_flanged_mace_pommel_01" culture="Culture.empire" length="4.6" weight="0.16" full_scale="true">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron3" count="1"/>
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_flanged_mace_pommel_02" name="{=ta_flanged_mace_pommel_02}Conical Spiked Mace Pommel" tier="5" piece_type="Pommel" mesh="ta_flanged_mace_pommel_02" culture="Culture.vlandia" length="5.8" weight="0.20" full_scale="true">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron4" count="1"/>
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_glaive_blade_01" name="{=ta_glaive_blade_01}Italian Curved Glaive Blade" tier="4" piece_type="Blade" mesh="ta_glaive_blade_01" culture="Culture.vlandia" length="58.0" weight="1.15" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.9"/>
-      <Thrust damage_type="Pierce" damage_factor="2.6"/>
+      <Swing damage_type="Cut" damage_factor="3.9" />
+      <Thrust damage_type="Pierce" damage_factor="2.6" />
     </BladeData>
     <Materials>
-      <Material id="Iron4" count="3"/>
+      <Material id="Iron4" count="3" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_glaive_blade_02" name="{=ta_glaive_blade_02}Narrow Armor-Piercing Glaive Blade" tier="5" piece_type="Blade" mesh="ta_glaive_blade_02" culture="Culture.empire" length="56.0" weight="1.10" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.6"/>
-      <Thrust damage_type="Pierce" damage_factor="3.2"/>
+      <Swing damage_type="Cut" damage_factor="3.6" />
+      <Thrust damage_type="Pierce" damage_factor="3.2" />
     </BladeData>
     <Materials>
-      <Material id="Iron5" count="3"/>
+      <Material id="Iron5" count="3" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_glaive_blade_03" name="{=ta_glaive_blade_03}Broad Cleaving Glaive Blade" tier="3" piece_type="Blade" mesh="ta_glaive_blade_03" culture="Culture.vlandia" length="52.0" weight="1.32" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+  <CraftingPiece id="ta_glaive_blade_03" name="{=ta_glaive_blade_03}Broad Cleaving Glaive Blade" tier="5" piece_type="Blade" mesh="ta_glaive_blade_03" culture="Culture.vlandia" length="52.0" weight="1.32" full_scale="false">
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="4.3"/>
-      <Thrust damage_type="Pierce" damage_factor="2.1"/>
+      <Swing damage_type="Cut" damage_factor="5.07" />
+      <Thrust damage_type="Pierce" damage_factor="2.48" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron3" count="3"/>
+      <Material id="Iron5" count="4" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_glaive_blade_04" name="{=ta_glaive_blade_04}Venetian Guard Glaive Blade" tier="6" piece_type="Blade" mesh="ta_glaive_blade_04" culture="Culture.empire" length="68.0" weight="1.28" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="4.4"/>
-      <Thrust damage_type="Pierce" damage_factor="3.0"/>
+      <Swing damage_type="Cut" damage_factor="4.4" />
+      <Thrust damage_type="Pierce" damage_factor="3.0" />
     </BladeData>
     <Materials>
-      <Material id="Iron6" count="4"/>
+      <Material id="Iron6" count="4" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_glaive_handle_01" name="{=ta_glaive_handle_01}Ash Glaive Shaft with Langets" tier="3" piece_type="Handle" mesh="ta_glaive_handle_01" culture="Culture.vlandia" length="185.0" weight="0.95" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron3" count="1"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_glaive_handle_02" name="{=ta_glaive_handle_02}Reinforced Oak Glaive Shaft with Rings" tier="5" piece_type="Handle" mesh="ta_glaive_handle_02" culture="Culture.empire" length="195.0" weight="1.22" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron4" count="2"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_glaive_handle_03" name="{=ta_glaive_handle_03}Combat Glaive Shaft with Leather Grips" tier="4" piece_type="Handle" mesh="ta_glaive_handle_03" culture="Culture.battania" length="170.0" weight="0.88" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron3" count="1"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_glaive_pommel_01" name="{=ta_glaive_pommel_01}Conical Iron Glaive Butt-Spike" tier="2" piece_type="Pommel" mesh="ta_glaive_pommel_01" culture="Culture.vlandia" length="12.0" weight="0.24" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron2" count="1"/>
+      <Material id="Iron2" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_glaive_pommel_02" name="{=ta_glaive_pommel_02}Faceted Steel Glaive Butt-Socket" tier="5" piece_type="Pommel" mesh="ta_glaive_pommel_02" culture="Culture.empire" length="15.0" weight="0.32" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron5" count="1"/>
+      <Material id="Iron5" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_guisarme_blade_01" name="{=ta_guisarme_blade_01}Classical Hooked Guisarme Head" tier="4" piece_type="Blade" mesh="ta_guisarme_blade_01" culture="Culture.vlandia" length="58.0" weight="1.25" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.1"/>
-      <Thrust damage_type="Pierce" damage_factor="3.5"/>
+      <Swing damage_type="Cut" damage_factor="3.1" />
+      <Thrust damage_type="Pierce" damage_factor="3.5" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron4" count="3"/>
+      <Material id="Iron4" count="3" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_guisarme_blade_02" name="{=ta_guisarme_blade_02}Elongated Double-Hooked Guisarme Head" tier="6" piece_type="Blade" mesh="ta_guisarme_blade_02" culture="Culture.vlandia" length="64.0" weight="1.38" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.3"/>
-      <Thrust damage_type="Pierce" damage_factor="4.1"/>
+      <Swing damage_type="Cut" damage_factor="3.3" />
+      <Thrust damage_type="Pierce" damage_factor="4.1" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron6" count="4"/>
+      <Material id="Iron6" count="4" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_guisarme_blade_03" name="{=ta_guisarme_blade_03}Broad Anti-Cavalry Guisarme Head" tier="5" piece_type="Blade" mesh="ta_guisarme_blade_03" culture="Culture.empire" length="60.0" weight="1.48" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.7"/>
-      <Thrust damage_type="Pierce" damage_factor="3.6"/>
+      <Swing damage_type="Cut" damage_factor="3.7" />
+      <Thrust damage_type="Pierce" damage_factor="3.6" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron5" count="4"/>
+      <Material id="Iron5" count="4" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_guisarme_blade_04" name="{=ta_guisarme_blade_04}Light Infantry Guisarme Head" tier="2" piece_type="Blade" mesh="ta_guisarme_blade_04" culture="Culture.battania" length="48.0" weight="0.98" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+  <CraftingPiece id="ta_guisarme_blade_04" name="{=ta_guisarme_blade_04}Light Infantry Guisarme Head" tier="5" piece_type="Blade" mesh="ta_guisarme_blade_04" culture="Culture.battania" length="48.0" weight="0.98" full_scale="false">
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="2.7"/>
-      <Thrust damage_type="Pierce" damage_factor="2.9"/>
+      <Swing damage_type="Cut" damage_factor="3.29" />
+      <Thrust damage_type="Pierce" damage_factor="3.54" />
     </BladeData>
     <Materials>
-      <Material id="Iron2" count="3"/>
+      <Material id="Iron5" count="4" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_guisarme_handle_01" name="{=ta_guisarme_handle_01}Oiled Ash Guisarme Shaft" tier="2" piece_type="Handle" mesh="ta_guisarme_handle_01" culture="Culture.vlandia" length="190.0" weight="0.92" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
+      <Material id="Wood" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_guisarme_handle_02" name="{=ta_guisarme_handle_02}Langeted Octagonal Oak Guisarme Shaft" tier="5" piece_type="Handle" mesh="ta_guisarme_handle_02" culture="Culture.empire" length="210.0" weight="1.28" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron4" count="2"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_guisarme_handle_03" name="{=ta_guisarme_handle_03}Leather-Bound Hooped Guisarme Shaft" tier="4" piece_type="Handle" mesh="ta_guisarme_handle_03" culture="Culture.battania" length="185.0" weight="1.05" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron3" count="1"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_guisarme_pommel_01" name="{=ta_guisarme_pommel_01}Conical Iron Butt-Spike" tier="3" piece_type="Pommel" mesh="ta_guisarme_pommel_01" culture="Culture.vlandia" length="11.5" weight="0.24" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron3" count="1"/>
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_guisarme_pommel_02" name="{=ta_guisarme_pommel_02}Faceted Octagonal Butt-Cap" tier="5" piece_type="Pommel" mesh="ta_guisarme_pommel_02" culture="Culture.empire" length="9.5" weight="0.28" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron5" count="1"/>
+      <Material id="Iron5" count="1" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_halberd_blade_01" name="{=ta_halberd_blade_01}Early Swiss Slanted Halberd Head" tier="3" piece_type="Blade" mesh="ta_halberd_blade_01" culture="Culture.vlandia" length="56.0" weight="1.15" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+  <CraftingPiece id="ta_halberd_blade_01" name="{=ta_halberd_blade_01}Early Swiss Slanted Halberd Head" tier="5" piece_type="Blade" mesh="ta_halberd_blade_01" culture="Culture.vlandia" length="56.0" weight="1.15" full_scale="false">
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.6"/>
-      <Thrust damage_type="Pierce" damage_factor="2.9"/>
+      <Swing damage_type="Cut" damage_factor="4.25" />
+      <Thrust damage_type="Pierce" damage_factor="3.42" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron3" count="3"/>
+      <Material id="Iron5" count="4" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_halberd_blade_02" name="{=ta_halberd_blade_02}Developed German Pike-Halberd Head" tier="5" piece_type="Blade" mesh="ta_halberd_blade_02" culture="Culture.vlandia" length="68.0" weight="1.25" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.8"/>
-      <Thrust damage_type="Pierce" damage_factor="3.4"/>
+      <Swing damage_type="Cut" damage_factor="3.8" />
+      <Thrust damage_type="Pierce" damage_factor="3.4" />
     </BladeData>
     <Materials>
-      <Material id="Iron5" count="4"/>
+      <Material id="Iron5" count="4" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_halberd_blade_03" name="{=ta_halberd_blade_03}Broad Crescent Guard Halberd Head" tier="6" piece_type="Blade" mesh="ta_halberd_blade_03" culture="Culture.empire" length="70.0" weight="1.32" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="4.1"/>
-      <Thrust damage_type="Pierce" damage_factor="3.2"/>
+      <Swing damage_type="Cut" damage_factor="4.1" />
+      <Thrust damage_type="Pierce" damage_factor="3.2" />
     </BladeData>
     <Materials>
-      <Material id="Iron6" count="4"/>
+      <Material id="Iron6" count="4" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_halberd_blade_04" name="{=ta_halberd_blade_04}Heavy Armor-Piercing Halberd Head" tier="5" piece_type="Blade" mesh="ta_halberd_blade_04" culture="Culture.sturgia" length="60.0" weight="1.48" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.9"/>
-      <Thrust damage_type="Pierce" damage_factor="3.5"/>
+      <Swing damage_type="Cut" damage_factor="3.9" />
+      <Thrust damage_type="Pierce" damage_factor="3.5" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron5" count="4"/>
+      <Material id="Iron5" count="4" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_halberd_handle_01" name="{=ta_halberd_handle_01}Faceted Ash Halberd Shaft with Long Langets" tier="3" piece_type="Handle" mesh="ta_halberd_handle_01" culture="Culture.vlandia" length="195.0" weight="1.05" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron3" count="1"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_halberd_handle_02" name="{=ta_halberd_handle_02}Riveted Dark Oak Halberd Shaft" tier="4" piece_type="Handle" mesh="ta_halberd_handle_02" culture="Culture.sturgia" length="215.0" weight="1.25" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron4" count="2"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_halberd_handle_03" name="{=ta_halberd_handle_03}Reinforced Leather-Gripped Halberd Shaft" tier="5" piece_type="Handle" mesh="ta_halberd_handle_03" culture="Culture.empire" length="185.0" weight="1.15" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron4" count="2"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_halberd_pommel_01" name="{=ta_halberd_pommel_01}Conical Iron Halberd Butt-Spike" tier="3" piece_type="Pommel" mesh="ta_halberd_pommel_01" culture="Culture.vlandia" length="13.5" weight="0.28" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron3" count="1"/>
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_halberd_pommel_02" name="{=ta_halberd_pommel_02}Heavy Faceted Steel Butt-Cap" tier="4" piece_type="Pommel" mesh="ta_halberd_pommel_02" culture="Culture.empire" length="9.0" weight="0.34" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron4" count="1"/>
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_kilij_blade_01" name="{=ta_kilij_blade_01}Classic Ottoman Kilij Blade" tier="4" piece_type="Blade" mesh="ta_kilij_blade_01" culture="Culture.aserai" length="78.0" weight="0.62" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed" holster_mesh="ta_kilij_blade_01_scabbard">
-      <Swing damage_type="Cut" damage_factor="3.7"/>
-      <Thrust damage_type="Pierce" damage_factor="1.5"/>
+      <Swing damage_type="Cut" damage_factor="3.7" />
+      <Thrust damage_type="Pierce" damage_factor="1.5" />
     </BladeData>
     <Materials>
-      <Material id="Iron4" count="3"/>
-      <Material id="Iron3" count="1"/>
+      <Material id="Iron4" count="3" />
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_kilij_blade_02" name="{=ta_kilij_blade_02}Early Curved Kilij Blade" tier="3" piece_type="Blade" mesh="ta_kilij_blade_02" culture="Culture.khuzait" length="80.0" weight="0.60" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+  <CraftingPiece id="ta_kilij_blade_02" name="{=ta_kilij_blade_02}Early Curved Kilij Blade" tier="5" piece_type="Blade" mesh="ta_kilij_blade_02" culture="Culture.khuzait" length="80.0" weight="0.60" full_scale="true">
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed" holster_mesh="ta_kilij_blade_02_scabbard">
-      <Swing damage_type="Cut" damage_factor="3.3"/>
-      <Thrust damage_type="Pierce" damage_factor="1.8"/>
+      <Swing damage_type="Cut" damage_factor="4.12" />
+      <Thrust damage_type="Pierce" damage_factor="2.25" />
     </BladeData>
     <Materials>
-      <Material id="Iron3" count="3"/>
-      <Material id="Iron2" count="1"/>
+      <Material id="Iron5" count="4" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_kilij_blade_03" name="{=ta_kilij_blade_03}Deeply-Curved Wootz Kilij Blade" tier="6" piece_type="Blade" mesh="ta_kilij_blade_03" culture="Culture.aserai" length="76.0" weight="0.56" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed" holster_mesh="ta_kilij_blade_03_scabbard">
-      <Swing damage_type="Cut" damage_factor="4.2"/>
-      <Thrust damage_type="Pierce" damage_factor="1.3"/>
+      <Swing damage_type="Cut" damage_factor="4.2" />
+      <Thrust damage_type="Pierce" damage_factor="1.3" />
     </BladeData>
     <Materials>
-      <Material id="Iron6" count="3"/>
-      <Material id="Iron5" count="1"/>
+      <Material id="Iron6" count="3" />
+      <Material id="Iron5" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_kilij_blade_04" name="{=ta_kilij_blade_04}Heavy Cavalry Yelman Kilij Blade" tier="5" piece_type="Blade" mesh="ta_kilij_blade_04" culture="Culture.khuzait" length="84.0" weight="0.72" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed" holster_mesh="ta_kilij_blade_04_scabbard">
-      <Swing damage_type="Cut" damage_factor="4.0"/>
-      <Thrust damage_type="Pierce" damage_factor="1.4"/>
+      <Swing damage_type="Cut" damage_factor="4.0" />
+      <Thrust damage_type="Pierce" damage_factor="1.4" />
     </BladeData>
     <Materials>
-      <Material id="Iron5" count="3"/>
-      <Material id="Iron4" count="2"/>
+      <Material id="Iron5" count="3" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_kilij_guard_01" name="{=ta_kilij_guard_01}Classic Diamond Kilij Crossguard" tier="4" piece_type="Guard" mesh="ta_kilij_guard_01" culture="Culture.aserai" length="0.6" weight="0.14" full_scale="false">
-    <BuildData previous_piece_offset="0" next_piece_offset="0"/>
+    <BuildData previous_piece_offset="0" next_piece_offset="0" />
     <Materials>
-      <Material id="Iron4" count="1"/>
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_kilij_guard_02" name="{=ta_kilij_guard_02}Compact Knobbed Kilij Crossguard" tier="2" piece_type="Guard" mesh="ta_kilij_guard_02" culture="Culture.khuzait" length="0.6" weight="0.12" full_scale="false">
-    <BuildData previous_piece_offset="0" next_piece_offset="0"/>
+    <BuildData previous_piece_offset="0" next_piece_offset="0" />
     <Materials>
-      <Material id="Iron2" count="1"/>
+      <Material id="Iron2" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_kilij_guard_03" name="{=ta_kilij_guard_03}Ornate Long-Langet Kilij Crossguard" tier="6" piece_type="Guard" mesh="ta_kilij_guard_03" culture="Culture.aserai" length="0.6" weight="0.17" full_scale="false">
-    <BuildData previous_piece_offset="0" next_piece_offset="0"/>
+    <BuildData previous_piece_offset="0" next_piece_offset="0" />
     <Materials>
-      <Material id="Iron5" count="2"/>
+      <Material id="Iron5" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_kilij_handle_01" name="{=ta_kilij_handle_01}Classic Horn Pistol-Grip Kilij Handle" tier="4" piece_type="Handle" mesh="ta_kilij_handle_01" culture="Culture.aserai" length="12.0" weight="0.14" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="1"/>
-      <Material id="Iron3" count="1"/>
+      <Material id="Wood" count="1" />
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_kilij_handle_02" name="{=ta_kilij_handle_02}Finger-Grooved Noble Kilij Handle" tier="5" piece_type="Handle" mesh="ta_kilij_handle_02" culture="Culture.aserai" length="12.5" weight="0.15" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="1"/>
-      <Material id="Iron4" count="1"/>
+      <Material id="Wood" count="1" />
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_kilij_handle_03" name="{=ta_kilij_handle_03}Ribbed Leather Cavalry Kilij Handle" tier="2" piece_type="Handle" mesh="ta_kilij_handle_03" culture="Culture.khuzait" length="11.8" weight="0.13" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="1"/>
-      <Material id="Iron2" count="1"/>
+      <Material id="Wood" count="1" />
+      <Material id="Iron2" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_kilij_pommel_01" name="{=ta_kilij_pommel_01}Riveted Lanyard Kilij Buttcap" tier="3" piece_type="Pommel" mesh="ta_kilij_pommel_01" culture="Culture.aserai" length="1.6" weight="0.06" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron3" count="1"/>
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_kilij_pommel_02" name="{=ta_kilij_pommel_02}Faceted Ottoman Cap Pommel" tier="5" piece_type="Pommel" mesh="ta_kilij_pommel_02" culture="Culture.empire" length="2.0" weight="0.08" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron4" count="1"/>
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_poleaxe_blade_01" name="{=ta_poleaxe_blade_01}Classic Knightly Poleaxe Head" tier="5" piece_type="Blade" mesh="ta_poleaxe_blade_01" culture="Culture.vlandia" length="36.0" weight="1.05" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+  <CraftingPiece id="ta_poleaxe_blade_01" name="{=ta_poleaxe_blade_01}Classic Knightly Poleaxe Head" tier="6" piece_type="Blade" mesh="ta_poleaxe_blade_01" culture="Culture.vlandia" length="36.0" weight="1.05" full_scale="false">
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.5"/>
-      <Thrust damage_type="Pierce" damage_factor="2.9"/>
+      <Swing damage_type="Cut" damage_factor="4.02" />
+      <Thrust damage_type="Pierce" damage_factor="3.33" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron5" count="3"/>
+      <Material id="Iron6" count="4" />
+      <Material id="Iron5" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_poleaxe_blade_02" name="{=ta_poleaxe_blade_02}Armor-Piercing Bec-de-Corbin Head" tier="5" piece_type="Blade" mesh="ta_poleaxe_blade_02" culture="Culture.vlandia" length="40.0" weight="1.12" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Pierce" damage_factor="3.4"/>
-      <Thrust damage_type="Pierce" damage_factor="3.2"/>
+      <Swing damage_type="Pierce" damage_factor="3.4" />
+      <Thrust damage_type="Pierce" damage_factor="3.2" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron5" count="4"/>
+      <Material id="Iron5" count="4" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_poleaxe_blade_03" name="{=ta_poleaxe_blade_03}Heavy Infantry Poleaxe Head" tier="4" piece_type="Blade" mesh="ta_poleaxe_blade_03" culture="Culture.vlandia" length="35.0" weight="1.22" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.8"/>
-      <Thrust damage_type="Pierce" damage_factor="2.6"/>
+      <Swing damage_type="Cut" damage_factor="3.8" />
+      <Thrust damage_type="Pierce" damage_factor="2.6" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron4" count="3"/>
+      <Material id="Iron4" count="3" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_poleaxe_blade_04" name="{=ta_poleaxe_blade_04}Elite Gothic Tournament Poleaxe Head" tier="6" piece_type="Blade" mesh="ta_poleaxe_blade_04" culture="Culture.empire" length="39.0" weight="1.08" full_scale="false">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Cut" damage_factor="3.9"/>
-      <Thrust damage_type="Pierce" damage_factor="3.3"/>
+      <Swing damage_type="Cut" damage_factor="3.9" />
+      <Thrust damage_type="Pierce" damage_factor="3.3" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron6" count="4"/>
+      <Material id="Iron6" count="4" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_poleaxe_handle_01" name="{=ta_poleaxe_handle_01}Faceted Ash Poleaxe Shaft with Langets" tier="4" piece_type="Handle" mesh="ta_poleaxe_handle_01" culture="Culture.vlandia" length="165.0" weight="0.92" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron4" count="1"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_poleaxe_handle_02" name="{=ta_poleaxe_handle_02}Oak Rondel-Guard Poleaxe Shaft" tier="6" piece_type="Handle" mesh="ta_poleaxe_handle_02" culture="Culture.vlandia" length="175.0" weight="1.06" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron5" count="2"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron5" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_poleaxe_handle_03" name="{=ta_poleaxe_handle_03}Steel-Banded Reinforced Poleaxe Shaft" tier="5" piece_type="Handle" mesh="ta_poleaxe_handle_03" culture="Culture.empire" length="185.0" weight="1.15" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron4" count="2"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_poleaxe_pommel_01" name="{=ta_poleaxe_pommel_01}Faceted Conical Butt-Spike" tier="5" piece_type="Pommel" mesh="ta_poleaxe_pommel_01" culture="Culture.vlandia" length="14.0" weight="0.24" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron4" count="1"/>
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_poleaxe_pommel_02" name="{=ta_poleaxe_pommel_02}Heavy Steel Butt-Cap with Knob" tier="4" piece_type="Pommel" mesh="ta_poleaxe_pommel_02" culture="Culture.empire" length="8.0" weight="0.28" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron4" count="1"/>
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_shamshir_blade_01" name="{=ta_shamshir_blade_01}Classic Persian Shamshir Blade" tier="4" piece_type="Blade" mesh="ta_shamshir_blade_01" culture="Culture.aserai" length="82.0" weight="0.50" full_scale="true" excluded_item_usage_features="thrust">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed" holster_mesh="ta_shamshir_blade_01_scabbard">
-      <Swing damage_type="Cut" damage_factor="3.6"/>
+      <Swing damage_type="Cut" damage_factor="3.6" />
     </BladeData>
     <Materials>
-      <Material id="Iron4" count="3"/>
-      <Material id="Iron3" count="1"/>
+      <Material id="Iron4" count="3" />
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_shamshir_blade_02" name="{=ta_shamshir_blade_02}Slender Long Cavalry Shamshir Blade" tier="3" piece_type="Blade" mesh="ta_shamshir_blade_02" culture="Culture.khuzait" length="87.0" weight="0.48" full_scale="true" excluded_item_usage_features="thrust">
-    <BuildData previous_piece_offset="0.0"/>
+  <CraftingPiece id="ta_shamshir_blade_02" name="{=ta_shamshir_blade_02}Slender Long Cavalry Shamshir Blade" tier="5" piece_type="Blade" mesh="ta_shamshir_blade_02" culture="Culture.khuzait" length="87.0" weight="0.48" full_scale="true" excluded_item_usage_features="thrust">
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed" holster_mesh="ta_shamshir_blade_02_scabbard">
-      <Swing damage_type="Cut" damage_factor="3.3"/>
+      <Swing damage_type="Cut" damage_factor="4.12" />
     </BladeData>
     <Materials>
-      <Material id="Iron3" count="3"/>
-      <Material id="Iron2" count="1"/>
+      <Material id="Iron5" count="4" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_shamshir_blade_03" name="{=ta_shamshir_blade_03}Fullered-Spine Shamshir Blade" tier="5" piece_type="Blade" mesh="ta_shamshir_blade_03" culture="Culture.aserai" length="83.0" weight="0.52" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed" holster_mesh="ta_shamshir_blade_03_scabbard">
-      <Swing damage_type="Cut" damage_factor="3.9"/>
-      <Thrust damage_type="Pierce" damage_factor="1.1"/>
+      <Swing damage_type="Cut" damage_factor="3.9" />
+      <Thrust damage_type="Pierce" damage_factor="1.1" />
     </BladeData>
     <Materials>
-      <Material id="Iron5" count="3"/>
-      <Material id="Iron4" count="1"/>
+      <Material id="Iron5" count="3" />
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_shamshir_blade_04" name="{=ta_shamshir_blade_04}Heavy Khorasan Wootz Shamshir Blade" tier="6" piece_type="Blade" mesh="ta_shamshir_blade_04" culture="Culture.aserai" length="80.0" weight="0.60" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed" holster_mesh="ta_shamshir_blade_04_scabbard">
-      <Swing damage_type="Cut" damage_factor="4.2"/>
-      <Thrust damage_type="Pierce" damage_factor="1.3"/>
+      <Swing damage_type="Cut" damage_factor="4.2" />
+      <Thrust damage_type="Pierce" damage_factor="1.3" />
     </BladeData>
     <Materials>
-      <Material id="Iron6" count="3"/>
-      <Material id="Iron5" count="2"/>
+      <Material id="Iron6" count="3" />
+      <Material id="Iron5" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_shamshir_guard_01" name="{=ta_shamshir_guard_01}Classic Slender Persian Crossguard" tier="4" piece_type="Guard" mesh="ta_shamshir_guard_01" culture="Culture.aserai" length="0.6" weight="0.10" full_scale="false">
-    <BuildData previous_piece_offset="0" next_piece_offset="0"/>
+    <BuildData previous_piece_offset="0" next_piece_offset="0" />
     <Materials>
-      <Material id="Iron4" count="1"/>
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_shamshir_guard_02" name="{=ta_shamshir_guard_02}Shortened Teardrop Shamshir Crossguard" tier="2" piece_type="Guard" mesh="ta_shamshir_guard_02" culture="Culture.khuzait" length="0.6" weight="0.09" full_scale="false">
-    <BuildData previous_piece_offset="0" next_piece_offset="0"/>
+    <BuildData previous_piece_offset="0" next_piece_offset="0" />
     <Materials>
-      <Material id="Iron2" count="1"/>
+      <Material id="Iron2" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_shamshir_guard_03" name="{=ta_shamshir_guard_03}Ornate Elongated Faceted Shamshir Crossguard" tier="6" piece_type="Guard" mesh="ta_shamshir_guard_03" culture="Culture.aserai" length="0.6" weight="0.13" full_scale="false">
-    <BuildData previous_piece_offset="0" next_piece_offset="0"/>
+    <BuildData previous_piece_offset="0" next_piece_offset="0" />
     <Materials>
-      <Material id="Iron5" count="2"/>
+      <Material id="Iron5" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_shamshir_handle_01" name="{=ta_shamshir_handle_01}Classic Dark-Horn Pistol-Grip Shamshir Handle" tier="4" piece_type="Handle" mesh="ta_shamshir_handle_01" culture="Culture.aserai" length="11.4" weight="0.11" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="1"/>
-      <Material id="Iron3" count="1"/>
+      <Material id="Wood" count="1" />
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_shamshir_handle_02" name="{=ta_shamshir_handle_02}Leather-Wrapped Cavalry Shamshir Handle" tier="2" piece_type="Handle" mesh="ta_shamshir_handle_02" culture="Culture.khuzait" length="12.0" weight="0.12" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="1"/>
-      <Material id="Iron2" count="1"/>
+      <Material id="Wood" count="1" />
+      <Material id="Iron2" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_shamshir_handle_03" name="{=ta_shamshir_handle_03}Royal Faceted Pale-Wood Shamshir Handle" tier="6" piece_type="Handle" mesh="ta_shamshir_handle_03" culture="Culture.aserai" length="11.2" weight="0.12" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="1"/>
-      <Material id="Iron5" count="1"/>
+      <Material id="Wood" count="1" />
+      <Material id="Iron5" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_shamshir_pommel_01" name="{=ta_shamshir_pommel_01}Riveted Metal Beak Buttcap" tier="3" piece_type="Pommel" mesh="ta_shamshir_pommel_01" culture="Culture.aserai" length="1.6" weight="0.05" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron3" count="1"/>
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_shamshir_pommel_02" name="{=ta_shamshir_pommel_02}Faceted Persian Cap Pommel" tier="5" piece_type="Pommel" mesh="ta_shamshir_pommel_02" culture="Culture.aserai" length="2.0" weight="0.07" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron5" count="1"/>
+      <Material id="Iron5" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_warhammer_blade_01" name="{=ta_warhammer_blade_01}Bec de Corbin Hammer Head" tier="4" piece_type="Blade" mesh="ta_warhammer_blade_01" culture="Culture.vlandia" length="6.8" weight="0.72" full_scale="true" excluded_item_usage_features="thrust">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_mace_a">
-      <Swing damage_type="Blunt" damage_factor="3.4"/>
+      <Swing damage_type="Blunt" damage_factor="3.4" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron4" count="2"/>
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_warhammer_blade_02" name="{=ta_warhammer_blade_02}Lucerne Hammer Head" tier="5" piece_type="Blade" mesh="ta_warhammer_blade_02" culture="Culture.vlandia" length="27.5" weight="1.35" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Blunt" damage_factor="4.4"/>
-      <Thrust damage_type="Pierce" damage_factor="2.9"/>
+      <Swing damage_type="Blunt" damage_factor="4.4" />
+      <Thrust damage_type="Pierce" damage_factor="2.9" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron5" count="3"/>
+      <Material id="Iron5" count="3" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_warhammer_blade_03" name="{=ta_warhammer_blade_03}Compact Knightly Hammer Head" tier="3" piece_type="Blade" mesh="ta_warhammer_blade_03" culture="Culture.empire" length="9.5" weight="0.65" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+  <CraftingPiece id="ta_warhammer_blade_03" name="{=ta_warhammer_blade_03}Compact Knightly Hammer Head" tier="5" piece_type="Blade" mesh="ta_warhammer_blade_03" culture="Culture.empire" length="9.5" weight="0.65" full_scale="true">
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_mace_a">
-      <Swing damage_type="Blunt" damage_factor="3.0"/>
-      <Thrust damage_type="Pierce" damage_factor="1.6"/>
+      <Swing damage_type="Blunt" damage_factor="3.66" />
+      <Thrust damage_type="Pierce" damage_factor="1.95" />
     </BladeData>
     <Materials>
-      <Material id="Iron3" count="2"/>
+      <Material id="Iron5" count="3" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_warhammer_blade_04" name="{=ta_warhammer_blade_04}Heavy Gothic Polehammer Head" tier="6" piece_type="Blade" mesh="ta_warhammer_blade_04" culture="Culture.vlandia" length="38.0" weight="1.60" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_spear_b">
-      <Swing damage_type="Blunt" damage_factor="4.9"/>
-      <Thrust damage_type="Pierce" damage_factor="3.4"/>
+      <Swing damage_type="Blunt" damage_factor="4.9" />
+      <Thrust damage_type="Pierce" damage_factor="3.4" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron6" count="4"/>
+      <Material id="Iron6" count="4" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_warhammer_handle_01" name="{=ta_warhammer_handle_01}Ash Warhammer Shaft with Langets" tier="3" piece_type="Handle" mesh="ta_warhammer_handle_01" culture="Culture.vlandia" length="82.0" weight="0.42" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="1"/>
-      <Material id="Iron3" count="1"/>
+      <Material id="Wood" count="1" />
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_warhammer_handle_02" name="{=ta_warhammer_handle_02}Short Leather-Wrapped Horseman's Shaft" tier="4" piece_type="Handle" mesh="ta_warhammer_handle_02" culture="Culture.empire" length="65.0" weight="0.36" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="1"/>
-      <Material id="Iron4" count="1"/>
+      <Material id="Wood" count="1" />
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_warhammer_handle_03" name="{=ta_warhammer_handle_03}Two-Handed Oak Polehammer Haft" tier="5" piece_type="Handle" mesh="ta_warhammer_handle_03" culture="Culture.vlandia" length="140.0" weight="0.85" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+  <CraftingPiece id="ta_warhammer_handle_03" name="{=ta_warhammer_handle_03}Two-Handed Oak Polehammer Haft" tier="5" piece_type="Handle" mesh="ta_warhammer_handle_03" culture="Culture.vlandia" length="140.0" weight="0.85" full_scale="false" CraftingCost="75" item_holster_pos_shift="0,0,0.35">
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron4" count="2"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_warhammer_pommel_01" name="{=ta_warhammer_pommel_01}Flat Steel Butt-Cap with Button" tier="3" piece_type="Pommel" mesh="ta_warhammer_pommel_01" culture="Culture.empire" length="3.2" weight="0.14" full_scale="true">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron3" count="1"/>
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_warhammer_pommel_02" name="{=ta_warhammer_pommel_02}Conical Spiked Butt-Ferrule" tier="5" piece_type="Pommel" mesh="ta_warhammer_pommel_02" culture="Culture.vlandia" length="6.5" weight="0.22" full_scale="true">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron4" count="1"/>
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_zweihander_blade_01" name="{=ta_zweihander_blade_01}Landsknecht Straight Zweihander Blade" tier="4" piece_type="Blade" mesh="ta_zweihander_blade_01" culture="Culture.vlandia" length="126.0" weight="1.55" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed">
-      <Swing damage_type="Cut" damage_factor="4.4"/>
-      <Thrust damage_type="Pierce" damage_factor="2.6"/>
+      <Swing damage_type="Cut" damage_factor="4.4" />
+      <Thrust damage_type="Pierce" damage_factor="2.6" />
     </BladeData>
     <Materials>
-      <Material id="Iron4" count="4"/>
-      <Material id="Iron3" count="2"/>
+      <Material id="Iron4" count="4" />
+      <Material id="Iron3" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_zweihander_blade_02" name="{=ta_zweihander_blade_02}Flamberge Wavy Zweihander Blade" tier="6" piece_type="Blade" mesh="ta_zweihander_blade_02" culture="Culture.vlandia" length="130.0" weight="1.62" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed">
-      <Swing damage_type="Cut" damage_factor="4.9"/>
-      <Thrust damage_type="Pierce" damage_factor="2.9"/>
+      <Swing damage_type="Cut" damage_factor="5.49" />
+      <Thrust damage_type="Pierce" damage_factor="3.25" />
     </BladeData>
     <Materials>
-      <Material id="Iron6" count="4"/>
-      <Material id="Iron5" count="2"/>
+      <Material id="Iron6" count="5" />
+      <Material id="Iron5" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_zweihander_blade_03" name="{=ta_zweihander_blade_03}Elongated Double-Fullered Zweihander Blade" tier="5" piece_type="Blade" mesh="ta_zweihander_blade_03" culture="Culture.empire" length="136.0" weight="1.58" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed">
-      <Swing damage_type="Cut" damage_factor="4.3"/>
-      <Thrust damage_type="Pierce" damage_factor="3.2"/>
+      <Swing damage_type="Cut" damage_factor="4.3" />
+      <Thrust damage_type="Pierce" damage_factor="3.2" />
     </BladeData>
     <Materials>
-      <Material id="Iron5" count="4"/>
-      <Material id="Iron4" count="2"/>
+      <Material id="Iron5" count="4" />
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_zweihander_blade_04" name="{=ta_zweihander_blade_04}Heavy Broad Schlachtschwert Blade" tier="5" piece_type="Blade" mesh="ta_zweihander_blade_04" culture="Culture.vlandia" length="122.0" weight="1.82" full_scale="true">
-    <BuildData previous_piece_offset="0.0"/>
+    <BuildData previous_piece_offset="0.0" />
     <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed">
-      <Swing damage_type="Cut" damage_factor="4.8"/>
-      <Thrust damage_type="Pierce" damage_factor="2.4"/>
+      <Swing damage_type="Cut" damage_factor="4.8" />
+      <Thrust damage_type="Pierce" damage_factor="2.4" />
     </BladeData>
     <Flags>
-      <Flag name="BonusAgainstShield"/>
+      <Flag name="BonusAgainstShield" />
     </Flags>
     <Materials>
-      <Material id="Iron5" count="4"/>
-      <Material id="Iron3" count="2"/>
+      <Material id="Iron5" count="4" />
+      <Material id="Iron3" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_zweihander_guard_01" name="{=ta_zweihander_guard_01}Wide Straight Landsknecht Ring Guard" tier="4" piece_type="Guard" mesh="ta_zweihander_guard_01" culture="Culture.vlandia" length="1.0" weight="0.58" full_scale="false">
-    <BuildData previous_piece_offset="0" next_piece_offset="0"/>
+    <BuildData previous_piece_offset="0" next_piece_offset="0" />
     <Materials>
-      <Material id="Iron4" count="2"/>
-      <Material id="Iron3" count="1"/>
+      <Material id="Iron4" count="2" />
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_zweihander_guard_02" name="{=ta_zweihander_guard_02}S-Curved Double-Ring Zweihander Guard" tier="6" piece_type="Guard" mesh="ta_zweihander_guard_02" culture="Culture.vlandia" length="1.0" weight="0.66" full_scale="false">
-    <BuildData previous_piece_offset="0" next_piece_offset="0"/>
+    <BuildData previous_piece_offset="0" next_piece_offset="0" />
     <Materials>
-      <Material id="Iron6" count="2"/>
-      <Material id="Iron5" count="1"/>
+      <Material id="Iron6" count="2" />
+      <Material id="Iron5" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_zweihander_guard_03" name="{=ta_zweihander_guard_03}Heavy Ribbed Drooped Zweihander Guard" tier="5" piece_type="Guard" mesh="ta_zweihander_guard_03" culture="Culture.empire" length="1.0" weight="0.64" full_scale="false">
-    <BuildData previous_piece_offset="0" next_piece_offset="0"/>
+    <BuildData previous_piece_offset="0" next_piece_offset="0" />
     <Materials>
-      <Material id="Iron5" count="2"/>
-      <Material id="Iron4" count="1"/>
+      <Material id="Iron5" count="2" />
+      <Material id="Iron4" count="1" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_zweihander_handle_01" name="{=ta_zweihander_handle_01}Landsknecht Cord-Ribbed Leather Grip" tier="4" piece_type="Handle" mesh="ta_zweihander_handle_01" culture="Culture.vlandia" length="35.0" weight="0.36" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+  <CraftingPiece id="ta_zweihander_handle_01" name="{=ta_zweihander_handle_01}Landsknecht Cord-Ribbed Leather Grip" tier="4" piece_type="Handle" mesh="ta_zweihander_handle_01" culture="Culture.vlandia" length="35.0" weight="0.36" full_scale="false" CraftingCost="75" item_holster_pos_shift="0,0,-0.04">
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron3" count="1"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron3" count="1" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_zweihander_handle_02" name="{=ta_zweihander_handle_02}Imperial Multi-Ringed Elongated Grip" tier="6" piece_type="Handle" mesh="ta_zweihander_handle_02" culture="Culture.empire" length="38.0" weight="0.40" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+  <CraftingPiece id="ta_zweihander_handle_02" name="{=ta_zweihander_handle_02}Imperial Multi-Ringed Elongated Grip" tier="6" piece_type="Handle" mesh="ta_zweihander_handle_02" culture="Culture.empire" length="38.0" weight="0.40" full_scale="false" CraftingCost="75" item_holster_pos_shift="0,0,-0.04">
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron5" count="1"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron5" count="1" />
     </Materials>
   </CraftingPiece>
-  <CraftingPiece id="ta_zweihander_handle_03" name="{=ta_zweihander_handle_03}Heavy Battle Bolstered Leather Grip" tier="3" piece_type="Handle" mesh="ta_zweihander_handle_03" culture="Culture.vlandia" length="33.0" weight="0.38" full_scale="false" CraftingCost="75">
-    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0"/>
+  <CraftingPiece id="ta_zweihander_handle_03" name="{=ta_zweihander_handle_03}Heavy Battle Bolstered Leather Grip" tier="3" piece_type="Handle" mesh="ta_zweihander_handle_03" culture="Culture.vlandia" length="33.0" weight="0.38" full_scale="false" CraftingCost="75" item_holster_pos_shift="0,0,-0.04">
+    <BuildData piece_offset="0.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
-      <Material id="Wood" count="2"/>
-      <Material id="Iron2" count="1"/>
+      <Material id="Wood" count="2" />
+      <Material id="Iron2" count="1" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_zweihander_pommel_01" name="{=ta_zweihander_pommel_01}Faceted Pear Counterweight Pommel" tier="4" piece_type="Pommel" mesh="ta_zweihander_pommel_01" culture="Culture.vlandia" length="7.6" weight="0.48" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron4" count="2"/>
+      <Material id="Iron4" count="2" />
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="ta_zweihander_pommel_02" name="{=ta_zweihander_pommel_02}Heavy Ribbed Wheel Counterweight Pommel" tier="5" piece_type="Pommel" mesh="ta_zweihander_pommel_02" culture="Culture.empire" length="7.0" weight="0.54" full_scale="false">
-    <BuildData next_piece_offset="0"/>
+    <BuildData next_piece_offset="0" />
     <Materials>
-      <Material id="Iron5" count="2"/>
+      <Material id="Iron5" count="2" />
     </Materials>
   </CraftingPiece>
 </CraftingPieces>

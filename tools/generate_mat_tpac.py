@@ -55,9 +55,8 @@ def build_material_tpac(base_name, guid_d, guid_n, guid_s):
     meta += b"\x00" * 20                      # 20B zero block
     meta += struct.pack("<I", 2)              # render_order = 2
     meta += struct.pack("<I", 0)              # flags_u32 = 0
-    # mat_flags: ["two_sided"] (exact offset matching Native flag_b_mat.tpac)
-    meta += struct.pack("<I", 1)              # mat_flags count = 1
-    meta += pack_str("two_sided")
+    # mat_flags: [] (exact precompiled shipping shader matching Native viking_swords_a_metal)
+    meta += struct.pack("<I", 0)              # mat_flags count = 0
     meta += struct.pack("<I", 0)              # unknown_u32 after mat_flags = 0
 
     # vertex_layout_flags: ["bumpmap"] (static weapon mesh, no skinning)

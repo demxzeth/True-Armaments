@@ -17,6 +17,8 @@ build/
 dist/
 tmp/
 previews/
+pics/
+docs/1.txt
 *.tmp
 *.log
 *.bak
