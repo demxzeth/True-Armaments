@@ -339,8 +339,8 @@
     },
     {
       "id": "ta_poleaxe_item_07",
-      "name_en": "Vlandian Bec-de-Corbin",
-      "name_ru": "Вландийский «Вороний клюв»",
+      "name_en": "Poleaxe",
+      "name_ru": "Полэкс",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.vlandia",
       "modifier_group": "polearm",
@@ -348,7 +348,8 @@
         "Blade": "ta_poleaxe_blade_02",
         "Handle": "ta_poleaxe_handle_01",
         "Pommel": "ta_poleaxe_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_poleaxe_item_08",

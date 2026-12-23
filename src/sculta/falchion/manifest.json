@@ -423,8 +423,8 @@
     },
     {
       "id": "ta_falchion_item_07",
-      "name_en": "Archer's Clip-Point Falchion",
-      "name_ru": "Остроконечный фальшион лучника",
+      "name_en": "Falchion",
+      "name_ru": "Фальшион",
       "crafting_template": "OneHandedSword",
       "culture": "Culture.battania",
       "modifier_group": "sword",
@@ -433,7 +433,8 @@
         "Guard": "ta_falchion_guard_01",
         "Handle": "ta_falchion_handle_01",
         "Pommel": "ta_falchion_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_falchion_item_08",

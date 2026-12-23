@@ -330,8 +330,8 @@
     },
     {
       "id": "ta_glaive_item_07",
-      "name_en": "Vlandian Footman Glaive",
-      "name_ru": "Вландская пехотная глефа",
+      "name_en": "Glaive",
+      "name_ru": "Глефа",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.vlandia",
       "modifier_group": "polearm",
@@ -339,7 +339,8 @@
         "Blade": "ta_glaive_blade_01",
         "Handle": "ta_glaive_handle_01",
         "Pommel": "ta_glaive_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_glaive_item_08",

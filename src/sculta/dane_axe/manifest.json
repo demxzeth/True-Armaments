@@ -339,8 +339,8 @@
     },
     {
       "id": "ta_dane_axe_item_07",
-      "name_en": "Mail-Splitter Battle Axe",
-      "name_ru": "Кольчугобойный боевой бродэкс",
+      "name_en": "Dane Axe",
+      "name_ru": "Датский топор",
       "crafting_template": "TwoHandedAxe",
       "culture": "Culture.sturgia",
       "modifier_group": "axe",
@@ -348,7 +348,8 @@
         "Blade": "ta_dane_axe_blade_02",
         "Handle": "ta_dane_axe_handle_01",
         "Pommel": "ta_dane_axe_pommel_02"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_dane_axe_item_08",

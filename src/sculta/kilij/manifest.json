@@ -395,8 +395,8 @@
     },
     {
       "id": "ta_kilij_item_05",
-      "name_en": "Garrison Janissary Kilij",
-      "name_ru": "Гарнизонный клыч янычара",
+      "name_en": "Saber",
+      "name_ru": "Сабля",
       "crafting_template": "OneHandedSword",
       "culture": "Culture.aserai",
       "modifier_group": "sword",
@@ -405,7 +405,8 @@
         "Guard": "ta_kilij_guard_02",
         "Handle": "ta_kilij_handle_03",
         "Pommel": "ta_kilij_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_kilij_item_06",

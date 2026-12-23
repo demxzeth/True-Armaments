@@ -375,8 +375,8 @@
     },
     {
       "id": "ta_shamshir_item_04",
-      "name_en": "Caravan Guard Shamshir",
-      "name_ru": "Шамшир караванного стража",
+      "name_en": "Shamshir",
+      "name_ru": "Шамшир",
       "crafting_template": "OneHandedSword",
       "culture": "Culture.aserai",
       "modifier_group": "sword",
@@ -385,7 +385,8 @@
         "Guard": "ta_shamshir_guard_02",
         "Handle": "ta_shamshir_handle_02",
         "Pommel": "ta_shamshir_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_shamshir_item_05",

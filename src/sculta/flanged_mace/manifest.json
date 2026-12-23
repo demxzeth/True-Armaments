@@ -336,8 +336,8 @@
     },
     {
       "id": "ta_flanged_mace_item_06",
-      "name_en": "Vlandian Sergeant's Six-Flanged Mace",
-      "name_ru": "Вландийский сержантский шестопёр",
+      "name_en": "Flanged Mace",
+      "name_ru": "Шестопёр",
       "crafting_template": "Mace",
       "culture": "Culture.vlandia",
       "modifier_group": "mace",
@@ -345,7 +345,8 @@
         "Blade": "ta_flanged_mace_blade_01",
         "Handle": "ta_flanged_mace_handle_02",
         "Pommel": "ta_flanged_mace_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_flanged_mace_item_07",

@@ -332,8 +332,8 @@
     },
     {
       "id": "ta_guisarme_item_07",
-      "name_en": "Vlandian Footman's Guisarme",
-      "name_ru": "Гвизарма вландийского пехотинца",
+      "name_en": "Guisarme",
+      "name_ru": "Гизарма",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.vlandia",
       "modifier_group": "polearm",
@@ -341,7 +341,8 @@
         "Blade": "ta_guisarme_blade_01",
         "Handle": "ta_guisarme_handle_01",
         "Pommel": "ta_guisarme_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_guisarme_item_08",

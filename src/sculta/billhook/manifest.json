@@ -253,7 +253,7 @@
   "items": [
     {
       "id": "ta_billhook_item_01",
-      "name_en": "Billhook",
+      "name_en": "Gaff",
       "name_ru": "Багор",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.vlandia",
@@ -332,8 +332,8 @@
     },
     {
       "id": "ta_billhook_item_07",
-      "name_en": "City Watch Light Roncone",
-      "name_ru": "Лёгкий ронкон городской стражи",
+      "name_en": "Billhook",
+      "name_ru": "Биллхук",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.empire",
       "modifier_group": "polearm",
@@ -341,7 +341,8 @@
         "Blade": "ta_billhook_blade_02",
         "Handle": "ta_billhook_handle_01",
         "Pommel": "ta_billhook_pommel_02"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_billhook_item_08",

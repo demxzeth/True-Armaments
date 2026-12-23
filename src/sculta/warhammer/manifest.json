@@ -307,8 +307,8 @@
     },
     {
       "id": "ta_warhammer_item_05",
-      "name_en": "Vlandian Bec de Corbin",
-      "name_ru": "Вландийский «Вороний клюв»",
+      "name_en": "Warhammer",
+      "name_ru": "Боевой молот",
       "crafting_template": "Mace",
       "culture": "Culture.vlandia",
       "modifier_group": "mace",
@@ -316,7 +316,8 @@
         "Blade": "ta_warhammer_blade_01",
         "Handle": "ta_warhammer_handle_01",
         "Pommel": "ta_warhammer_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_warhammer_item_06",
@@ -411,8 +412,8 @@
     },
     {
       "id": "ta_warhammer_item_13",
-      "name_en": "Imperial Infantry Polehammer",
-      "name_ru": "Имперский пехотный древковый молот",
+      "name_en": "Two-Handed Warhammer",
+      "name_ru": "Двуручный боевой молот",
       "crafting_template": "TwoHandedMace",
       "culture": "Culture.empire",
       "modifier_group": "mace",
@@ -420,7 +421,8 @@
         "Blade": "ta_warhammer_blade_03",
         "Handle": "ta_warhammer_handle_03",
         "Pommel": "ta_warhammer_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_warhammer_item_14",

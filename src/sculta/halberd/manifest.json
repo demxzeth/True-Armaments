@@ -333,8 +333,8 @@
     },
     {
       "id": "ta_halberd_item_07",
-      "name_en": "Landsknecht Ash Pike-Halberd",
-      "name_ru": "Ясеневая алебарда ландскнехта",
+      "name_en": "Halberd",
+      "name_ru": "Алебарда",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.vlandia",
       "modifier_group": "polearm",
@@ -342,7 +342,8 @@
         "Blade": "ta_halberd_blade_02",
         "Handle": "ta_halberd_handle_01",
         "Pommel": "ta_halberd_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_halberd_item_08",

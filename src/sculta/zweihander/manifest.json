@@ -345,8 +345,8 @@
   "items": [
     {
       "id": "ta_zweihander_item_01",
-      "name_en": "Vlandian Doppelsoldner Zweihander",
-      "name_ru": "Вландийский цвайхендер доппельзольднера",
+      "name_en": "Zweihander",
+      "name_ru": "Цвайхандер",
       "crafting_template": "TwoHandedSword",
       "culture": "Culture.vlandia",
       "modifier_group": "sword",
@@ -355,7 +355,8 @@
         "Guard": "ta_zweihander_guard_01",
         "Handle": "ta_zweihander_handle_01",
         "Pommel": "ta_zweihander_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_zweihander_item_02",

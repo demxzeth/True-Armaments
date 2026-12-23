@@ -271,8 +271,8 @@
     },
     {
       "id": "ta_bardiche_item_03",
-      "name_en": "Streltsy Garrison Bardiche",
-      "name_ru": "Стрелецкий гарнизонный бердыш",
+      "name_en": "Bardiche",
+      "name_ru": "Бердыш",
       "crafting_template": "TwoHandedAxe",
       "culture": "Culture.sturgia",
       "modifier_group": "axe",
@@ -280,7 +280,8 @@
         "Blade": "ta_bardiche_blade_01",
         "Handle": "ta_bardiche_handle_01",
         "Pommel": "ta_bardiche_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_bardiche_item_04",
