@@ -1,4 +1,121 @@
 <?xml version="1.0" encoding="utf-8"?>
 <CraftingPieces>
-  <!-- True Armaments crafting pieces (prefix: ta_) -->
+  <!-- ========================================================= -->
+  <!-- 1H WARHAMMER (Tier 4, Vlandia) - Raven's Beak Warhammer   -->
+  <!-- ========================================================= -->
+  <CraftingPiece
+    id="ta_warhammer_1h_head"
+    name="{=ta_warhammer_1h_head}Raven's Beak Warhammer Head"
+    tier="4"
+    piece_type="Blade"
+    mesh="ta_warhammer_1h_head"
+    culture="Culture.vlandia"
+    length="8.0"
+    weight="0.92"
+    full_scale="true"
+    excluded_item_usage_features="thrust">
+    <BuildData previous_piece_offset="0" />
+    <BladeData
+      stack_amount="3"
+      physics_material="metal_weapon"
+      body_name="bo_mace_a">
+      <Swing damage_type="Blunt" damage_factor="2.05" />
+    </BladeData>
+    <Materials>
+      <Material id="Iron4" count="2" />
+    </Materials>
+  </CraftingPiece>
+
+  <CraftingPiece
+    id="ta_warhammer_1h_handle"
+    name="{=ta_warhammer_1h_handle}Steel-Langet Ash Warhammer Haft"
+    tier="4"
+    piece_type="Handle"
+    mesh="ta_warhammer_1h_handle"
+    culture="Culture.vlandia"
+    length="62.0"
+    weight="0.52"
+    CraftingCost="75">
+    <BuildData piece_offset="17.0" next_piece_offset="0" previous_piece_offset="0" />
+    <Materials>
+      <Material id="Wood" count="1" />
+      <Material id="Iron4" count="1" />
+    </Materials>
+  </CraftingPiece>
+
+  <CraftingPiece
+    id="ta_warhammer_1h_pommel"
+    name="{=ta_warhammer_1h_pommel}Faceted Steel Warhammer Buttcap"
+    tier="4"
+    piece_type="Pommel"
+    mesh="ta_warhammer_1h_pommel"
+    culture="Culture.vlandia"
+    length="4.0"
+    weight="0.18"
+    full_scale="true">
+    <BuildData next_piece_offset="0" />
+    <Materials>
+      <Material id="Iron4" count="1" />
+    </Materials>
+  </CraftingPiece>
+
+  <!-- ========================================================= -->
+  <!-- 2H WARHAMMER (Tier 5, Vlandia) - Lucerne Warhammer        -->
+  <!-- ========================================================= -->
+  <CraftingPiece
+    id="ta_warhammer_2h_head"
+    name="{=ta_warhammer_2h_head}Lucerne Warhammer Head"
+    tier="5"
+    piece_type="Blade"
+    mesh="ta_warhammer_2h_head"
+    culture="Culture.vlandia"
+    length="24.0"
+    weight="1.35"
+    full_scale="true">
+    <BuildData previous_piece_offset="0" />
+    <BladeData
+      stack_amount="3"
+      physics_material="metal_weapon"
+      body_name="bo_mace_a">
+      <Swing damage_type="Blunt" damage_factor="2.25" />
+      <Thrust damage_type="Pierce" damage_factor="1.95" />
+    </BladeData>
+    <Materials>
+      <Material id="Iron5" count="3" />
+    </Materials>
+  </CraftingPiece>
+
+  <CraftingPiece
+    id="ta_warhammer_2h_handle"
+    name="{=ta_warhammer_2h_handle}Reinforced Lucerne Warhammer Shaft"
+    tier="5"
+    piece_type="Handle"
+    mesh="ta_warhammer_2h_handle"
+    culture="Culture.vlandia"
+    length="140.0"
+    weight="0.65"
+    item_holster_pos_shift="0,0,-0.1"
+    CraftingCost="75">
+    <BuildData piece_offset="32.0" next_piece_offset="0" previous_piece_offset="0" />
+    <Materials>
+      <Material id="Wood" count="2" />
+      <Material id="Iron5" count="1" />
+    </Materials>
+  </CraftingPiece>
+
+  <CraftingPiece
+    id="ta_warhammer_2h_pommel"
+    name="{=ta_warhammer_2h_pommel}Spiked Steel Warhammer Pommel"
+    tier="5"
+    piece_type="Pommel"
+    mesh="ta_warhammer_2h_pommel"
+    culture="Culture.vlandia"
+    length="5.5"
+    weight="0.24"
+    full_scale="true">
+    <BuildData next_piece_offset="0" />
+    <Materials>
+      <Material id="Iron5" count="1" />
+    </Materials>
+  </CraftingPiece>
 </CraftingPieces>

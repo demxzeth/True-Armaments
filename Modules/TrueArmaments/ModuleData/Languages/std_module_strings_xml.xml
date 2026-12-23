@@ -4,6 +4,14 @@
     <tag language="English" />
   </tags>
   <strings>
-    <!-- <string id="ta_example_id" text="Example Weapon" /> -->
+    <string id="ta_warhammer_1h_head" text="Raven's Beak Warhammer Head" />
+    <string id="ta_warhammer_1h_handle" text="Steel-Langet Ash Warhammer Haft" />
+    <string id="ta_warhammer_1h_pommel" text="Faceted Steel Warhammer Buttcap" />
+    <string id="ta_vlandia_warhammer_1h_t4" text="Knightly Warhammer" />
+
+    <string id="ta_warhammer_2h_head" text="Lucerne Warhammer Head" />
+    <string id="ta_warhammer_2h_handle" text="Reinforced Lucerne Warhammer Shaft" />
+    <string id="ta_warhammer_2h_pommel" text="Spiked Steel Warhammer Pommel" />
+    <string id="ta_vlandia_warhammer_2h_t5" text="Lucerne Warhammer" />
   </strings>
 </base>

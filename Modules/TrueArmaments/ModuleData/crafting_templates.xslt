@@ -9,14 +9,23 @@
     </xsl:copy>
   </xsl:template>
 
-  <!--
-    Append True Armaments pieces into smithing templates without overwriting Native XML.
-    Example for OneHandedSword:
-    <xsl:template match="CraftingTemplate[@id='OneHandedSword']/UsablePieces">
-      <xsl:copy>
-        <xsl:apply-templates select="@*|node()" />
-        <UsablePiece piece_id="ta_sword_blade_01" />
-      </xsl:copy>
-    </xsl:template>
-  -->
+  <!-- 1H Mace / Warhammer smithing parts -->
+  <xsl:template match="CraftingTemplate[@id='Mace']/UsablePieces">
+    <xsl:copy>
+      <xsl:apply-templates select="@*|node()" />
+      <UsablePiece piece_id="ta_warhammer_1h_head" />
+      <UsablePiece piece_id="ta_warhammer_1h_handle" />
+      <UsablePiece piece_id="ta_warhammer_1h_pommel" />
+    </xsl:copy>
+  </xsl:template>
+
+  <!-- 2H Mace / Lucerne Warhammer smithing parts -->
+  <xsl:template match="CraftingTemplate[@id='TwoHandedMace']/UsablePieces">
+    <xsl:copy>
+      <xsl:apply-templates select="@*|node()" />
+      <UsablePiece piece_id="ta_warhammer_2h_head" />
+      <UsablePiece piece_id="ta_warhammer_2h_handle" />
+      <UsablePiece piece_id="ta_warhammer_2h_pommel" />
+    </xsl:copy>
+  </xsl:template>
 </xsl:stylesheet>

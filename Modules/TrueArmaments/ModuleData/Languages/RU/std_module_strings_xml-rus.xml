@@ -4,6 +4,14 @@
     <tag language="Русский" />
   </tags>
   <strings>
-    <!-- <string id="ta_example_id" text="Пример оружия" /> -->
+    <string id="ta_warhammer_1h_head" text="Голова боевого молота «Вороний клюв»" />
+    <string id="ta_warhammer_1h_handle" text="Ясеневая рукоять с лангетами" />
+    <string id="ta_warhammer_1h_pommel" text="Гранёное стальное навершие молота" />
+    <string id="ta_vlandia_warhammer_1h_t4" text="Рыцарский боевой молот" />
+
+    <string id="ta_warhammer_2h_head" text="Голова люцернского молота" />
+    <string id="ta_warhammer_2h_handle" text="Усиленное древко люцернского молота" />
+    <string id="ta_warhammer_2h_pommel" text="Стальной подток с шипом" />
+    <string id="ta_vlandia_warhammer_2h_t5" text="Люцернский боевой молот" />
   </strings>
 </base>

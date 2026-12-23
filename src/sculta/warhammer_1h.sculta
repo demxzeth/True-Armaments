@@ -1,0 +1,33 @@
+# 1H Warhammer (Photo 2) - Parametric Sculta source
+# Parts:
+#   ta_warhammer_1h_head   (Blade, length=8.0 cm, Origin at z=0)
+#   ta_warhammer_1h_handle (Handle, length=62.0 cm, Origin at center z=0)
+#   ta_warhammer_1h_pommel (Pommel, length=4.0 cm, Origin at top z=0)
+
+_socket = box(0.036, 0.044, 0.068, z0=0.0) | bevel(vertical, 0.004, segs=1)
+_top_cap = box(0.032, 0.040, 0.012, z0=0.068) | bevel(top_rim, 0.004, segs=1)
+_side_boss_r = cone(0.009, 0.001, 0.007, segs=4) | rot(0, 90, 0) | move(0.018, 0.0, 0.036)
+_side_boss_l = cone(0.009, 0.001, 0.007, segs=4) | rot(0, -90, 0) | move(-0.018, 0.0, 0.036)
+
+_neck = loft([
+  (0.020, [(-0.015, -0.018), (0.015, -0.018), (0.015, 0.018), (-0.015, 0.018)]),
+  (0.046, [(-0.011, -0.013), (0.011, -0.013), (0.011, 0.013), (-0.011, 0.013)]),
+  (0.068, [(-0.017, -0.020), (0.017, -0.020), (0.017, 0.020), (-0.017, 0.020)])
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.038)
+
+_crown_base = box(0.036, 0.022, 0.042, at=(0.0, 0.075, 0.038)) | bevel(all, 0.002, segs=1)
+_slot_h = box(0.044, 0.022, 0.010, at=(0.0, 0.083, 0.038))
+_slot_v = box(0.010, 0.022, 0.048, at=(0.0, 0.083, 0.038))
+_crown = _crown_base | cut(_slot_h) | cut(_slot_v)
+
+_beak = loft([
+  (0.020, [(0.0, -0.018), (0.014,  0.000), (0.0,  0.018), (-0.014,  0.000)]),
+  (0.058, [(0.0, -0.016), (0.010, -0.004), (0.0,  0.012), (-0.010, -0.004)]),
+  (0.100, [(0.0, -0.018), (0.006, -0.012), (0.0, -0.002), (-0.006, -0.012)]),
+  (0.138, [(0.0, -0.032), (0.002, -0.028), (0.0, -0.024), (-0.002, -0.028)])
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.038)
+
+ta_warhammer_1h_head = _socket
+  | add(_top_cap) | add(_side_boss_r) | add(_side_boss_l)
+  | add(_neck) | add(_crown) | add(_beak)
+  | mat("ta_steel", color=(0.58, 0.60, 0.63), metallic=0.92, roughness=0.32)

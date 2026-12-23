@@ -1,4 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Items>
-  <!-- True Armaments crafted & standalone items (prefix: ta_) -->
+  <CraftedItem
+    id="ta_vlandia_warhammer_1h_t4"
+    name="{=ta_vlandia_warhammer_1h_t4}Knightly Warhammer"
+    crafting_template="Mace"
+    culture="Culture.vlandia"
+    modifier_group="mace"
+    is_merchandise="true">
+    <Pieces>
+      <Piece id="ta_warhammer_1h_head"   Type="Blade"  scale_factor="100" />
+      <Piece id="ta_warhammer_1h_handle" Type="Handle" scale_factor="100" />
+      <Piece id="ta_warhammer_1h_pommel" Type="Pommel" scale_factor="100" />
+    </Pieces>
+  </CraftedItem>
+
+  <CraftedItem
+    id="ta_vlandia_warhammer_2h_t5"
+    name="{=ta_vlandia_warhammer_2h_t5}Lucerne Warhammer"
+    crafting_template="TwoHandedMace"
+    culture="Culture.vlandia"
+    modifier_group="mace"
+    is_merchandise="true">
+    <Pieces>
+      <Piece id="ta_warhammer_2h_head"   Type="Blade"  scale_factor="100" />
+      <Piece id="ta_warhammer_2h_handle" Type="Handle" scale_factor="100" />
+      <Piece id="ta_warhammer_2h_pommel" Type="Pommel" scale_factor="100" />
+    </Pieces>
+  </CraftedItem>
 </Items>
