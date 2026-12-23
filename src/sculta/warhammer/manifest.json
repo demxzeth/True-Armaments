@@ -22,9 +22,14 @@
         "damage_factor": 3.4
       },
       "excluded_features": "thrust",
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron4", "count": 2}
+        {
+          "id": "Iron4",
+          "count": 2
+        }
       ]
     },
     {
@@ -50,9 +55,14 @@
         "damage_type": "Pierce",
         "damage_factor": 2.9
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron5", "count": 3}
+        {
+          "id": "Iron5",
+          "count": 3
+        }
       ]
     },
     {
@@ -79,7 +89,10 @@
         "damage_factor": 1.6
       },
       "materials": [
-        {"id": "Iron3", "count": 2}
+        {
+          "id": "Iron3",
+          "count": 2
+        }
       ]
     },
     {
@@ -92,7 +105,7 @@
       "tier": 6,
       "culture": "Culture.vlandia",
       "length_cm": 38.0,
-      "weight_kg": 1.60,
+      "weight_kg": 1.6,
       "full_scale": true,
       "piece_offset_cm": 0.0,
       "physics_material": "metal_weapon",
@@ -105,9 +118,14 @@
         "damage_type": "Pierce",
         "damage_factor": 3.4
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron6", "count": 4}
+        {
+          "id": "Iron6",
+          "count": 4
+        }
       ]
     },
     {
@@ -126,8 +144,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_mace_a",
       "materials": [
-        {"id": "Wood", "count": 1},
-        {"id": "Iron3", "count": 1}
+        {
+          "id": "Wood",
+          "count": 1
+        },
+        {
+          "id": "Iron3",
+          "count": 1
+        }
       ]
     },
     {
@@ -146,8 +170,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_mace_a",
       "materials": [
-        {"id": "Wood", "count": 1},
-        {"id": "Iron4", "count": 1}
+        {
+          "id": "Wood",
+          "count": 1
+        },
+        {
+          "id": "Iron4",
+          "count": 1
+        }
       ]
     },
     {
@@ -166,8 +196,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Wood", "count": 2},
-        {"id": "Iron4", "count": 2}
+        {
+          "id": "Wood",
+          "count": 2
+        },
+        {
+          "id": "Iron4",
+          "count": 2
+        }
       ]
     },
     {
@@ -186,7 +222,10 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_mace_a",
       "materials": [
-        {"id": "Iron3", "count": 1}
+        {
+          "id": "Iron3",
+          "count": 1
+        }
       ]
     },
     {
@@ -205,15 +244,18 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_mace_a",
       "materials": [
-        {"id": "Iron4", "count": 1}
+        {
+          "id": "Iron4",
+          "count": 1
+        }
       ]
     }
   ],
   "items": [
     {
       "id": "ta_warhammer_item_01",
-      "name_en": "Footman's Compact Warhammer",
-      "name_ru": "Пехотный компактный боевой молот",
+      "name_en": "Ironclad",
+      "name_ru": "Броненосец",
       "crafting_template": "Mace",
       "culture": "Culture.empire",
       "modifier_group": "mace",
@@ -221,7 +263,8 @@
         "Blade": "ta_warhammer_blade_03",
         "Handle": "ta_warhammer_handle_01",
         "Pommel": "ta_warhammer_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_warhammer_item_02",

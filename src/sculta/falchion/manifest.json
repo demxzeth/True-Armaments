@@ -28,8 +28,14 @@
         "damage_factor": 1.1
       },
       "materials": [
-        {"id": "Iron3", "count": 3},
-        {"id": "Iron2", "count": 1}
+        {
+          "id": "Iron3",
+          "count": 3
+        },
+        {
+          "id": "Iron2",
+          "count": 1
+        }
       ]
     },
     {
@@ -58,8 +64,14 @@
         "damage_factor": 1.9
       },
       "materials": [
-        {"id": "Iron4", "count": 3},
-        {"id": "Iron3", "count": 1}
+        {
+          "id": "Iron4",
+          "count": 3
+        },
+        {
+          "id": "Iron3",
+          "count": 1
+        }
       ]
     },
     {
@@ -88,8 +100,14 @@
         "damage_factor": 1.2
       },
       "materials": [
-        {"id": "Iron5", "count": 3},
-        {"id": "Iron4", "count": 2}
+        {
+          "id": "Iron5",
+          "count": 3
+        },
+        {
+          "id": "Iron4",
+          "count": 2
+        }
       ]
     },
     {
@@ -118,8 +136,14 @@
         "damage_factor": 2.1
       },
       "materials": [
-        {"id": "Iron6", "count": 3},
-        {"id": "Iron5", "count": 1}
+        {
+          "id": "Iron6",
+          "count": 3
+        },
+        {
+          "id": "Iron5",
+          "count": 1
+        }
       ]
     },
     {
@@ -131,14 +155,17 @@
       "name_ru": "Прямая кованая крестовина фальшиона",
       "tier": 2,
       "culture": "Culture.vlandia",
-      "length_cm": 1.6,
+      "length_cm": 0.8,
       "weight_kg": 0.14,
       "full_scale": false,
       "piece_offset_cm": 0.0,
       "physics_material": "metal_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Iron2", "count": 1}
+        {
+          "id": "Iron2",
+          "count": 1
+        }
       ]
     },
     {
@@ -150,14 +177,17 @@
       "name_ru": "Изогнутая готическая S-гарда с трилистниками",
       "tier": 4,
       "culture": "Culture.vlandia",
-      "length_cm": 1.6,
+      "length_cm": 0.8,
       "weight_kg": 0.16,
       "full_scale": false,
       "piece_offset_cm": 0.0,
       "physics_material": "metal_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Iron4", "count": 1}
+        {
+          "id": "Iron4",
+          "count": 1
+        }
       ]
     },
     {
@@ -169,14 +199,17 @@
       "name_ru": "Венецианская гарда с защитной дужкой и щитком",
       "tier": 5,
       "culture": "Culture.empire",
-      "length_cm": 1.6,
+      "length_cm": 0.8,
       "weight_kg": 0.21,
       "full_scale": false,
       "piece_offset_cm": 0.0,
       "physics_material": "metal_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Iron5", "count": 2}
+        {
+          "id": "Iron5",
+          "count": 2
+        }
       ]
     },
     {
@@ -195,8 +228,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Wood", "count": 1},
-        {"id": "Iron2", "count": 1}
+        {
+          "id": "Wood",
+          "count": 1
+        },
+        {
+          "id": "Iron2",
+          "count": 1
+        }
       ]
     },
     {
@@ -215,8 +254,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Wood", "count": 1},
-        {"id": "Iron3", "count": 1}
+        {
+          "id": "Wood",
+          "count": 1
+        },
+        {
+          "id": "Iron3",
+          "count": 1
+        }
       ]
     },
     {
@@ -235,8 +280,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Wood", "count": 1},
-        {"id": "Iron4", "count": 1}
+        {
+          "id": "Wood",
+          "count": 1
+        },
+        {
+          "id": "Iron4",
+          "count": 1
+        }
       ]
     },
     {
@@ -255,7 +306,10 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Iron3", "count": 1}
+        {
+          "id": "Iron3",
+          "count": 1
+        }
       ]
     },
     {
@@ -274,15 +328,18 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Iron5", "count": 1}
+        {
+          "id": "Iron5",
+          "count": 1
+        }
       ]
     }
   ],
   "items": [
     {
       "id": "ta_falchion_item_01",
-      "name_en": "Levy Footman's Cleaver Falchion",
-      "name_ru": "Тесачный фальшион ополченца",
+      "name_en": "Butcher Edge",
+      "name_ru": "Мясник",
       "crafting_template": "OneHandedSword",
       "culture": "Culture.vlandia",
       "modifier_group": "sword",
@@ -291,7 +348,8 @@
         "Guard": "ta_falchion_guard_01",
         "Handle": "ta_falchion_handle_01",
         "Pommel": "ta_falchion_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_falchion_item_02",
@@ -583,7 +641,7 @@
       "pieces": {
         "Blade": "ta_falchion_blade_04",
         "Guard": "ta_falchion_guard_03",
-      "Handle": "ta_falchion_handle_03",
+        "Handle": "ta_falchion_handle_03",
         "Pommel": "ta_falchion_pommel_02"
       }
     },

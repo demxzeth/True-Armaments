@@ -1,0 +1,1172 @@
+<?xml version="1.0"?>
+<scene name="temp_mission_scene" version="2">
+	<flora_bounding_rect min="0.000, 0.000" max="0.000, 0.000"/>
+	<levels>
+		<level name="base" mask="1"/>
+		<level name="level_1" mask="2"/>
+		<level name="level_2" mask="4"/>
+		<level name="level_3" mask="8"/>
+	</levels>
+	<environment_properties>
+		<property name="nav_mesh_auto_generated_" value="false"/>
+		<property name="physics_world_min" value="-4.000, -0.500"/>
+		<property name="physics_world_max_" value="20.000, 30.119"/>
+		<property name="north_angle" value="0.000"/>
+		<property name="is_indoors" value="false"/>
+		<property name="disable_flora_billboards" value="false"/>
+		<property name="ground_color" value="0.250, 0.250, 0.250"/>
+		<property name="prt_multiplier" value="1.000"/>
+		<property name="prt_point_light_multiplier" value="1.000"/>
+		<property name="fog_start_distance" value="50.000"/>
+		<property name="prt_color_contrast" value="1.000"/>
+		<property name="scene_scale_multiplier" value="1.000"/>
+		<property name="prt_intensity_contrast" value="1.000"/>
+		<property name="prt_fallback_probe_index" value="-1, -1, -1"/>
+		<property name="enforced_color_grade" value=""/>
+		<property name="gi_data_exists" value="false"/>
+		<atmosphere_properties>
+			<property name="atmosphere_name" value="TOD_12_00_SemiCloudy"/>
+			<property name="wind_meters" value="0.000, 0.000"/>
+			<property name="scene_fog_falloff_offset" value="0.000"/>
+		</atmosphere_properties>
+		<water_properties version="1">
+			<property name="water_level" value="-100.000"/>
+			<property name="water_strength" value="2.000"/>
+			<property name="water_wind_dependency" value="1.000"/>
+			<property name="choppiness" value="1.000"/>
+			<property name="water_material" value="water_default"/>
+			<property name="non_naval_water_material_override" value=""/>
+			<property name="water_shallow_color" value="1.000, 1.000, 1.000"/>
+			<property name="water_deep_color" value="1.000, 1.000, 1.000"/>
+			<property name="water_exists" value="false"/>
+			<property name="place_water_probe" value="true"/>
+		</water_properties>
+		<out_of_bounds_effects_properties>
+			<property name="vignette_color" value="0.000, 0.500, 1.000"/>
+			<property name="vignette_alpha" value="0.000"/>
+		</out_of_bounds_effects_properties>
+	</environment_properties>
+	<entities>
+		<game_entity name="piece_ta_dane_axe_blade_01" old_prefab_name="">
+			<transform position="0.000, 7.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_dane_axe_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_dane_axe_blade_02" old_prefab_name="">
+			<transform position="0.950, 7.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_dane_axe_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_dane_axe_blade_03" old_prefab_name="">
+			<transform position="1.900, 7.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_dane_axe_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_dane_axe_blade_04" old_prefab_name="">
+			<transform position="2.850, 7.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_dane_axe_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_dane_axe_handle_01" old_prefab_name="">
+			<transform position="3.800, 7.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_dane_axe_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_dane_axe_handle_02" old_prefab_name="">
+			<transform position="4.750, 7.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_dane_axe_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_dane_axe_handle_03" old_prefab_name="">
+			<transform position="5.700, 7.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_dane_axe_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_dane_axe_pommel_01" old_prefab_name="">
+			<transform position="6.650, 7.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_dane_axe_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_dane_axe_pommel_02" old_prefab_name="">
+			<transform position="7.600, 7.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_dane_axe_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_blade_01" old_prefab_name="">
+			<transform position="0.000, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_blade_01_scabbard" old_prefab_name="">
+			<transform position="0.950, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_blade_01_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_blade_02" old_prefab_name="">
+			<transform position="1.900, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_blade_02_scabbard" old_prefab_name="">
+			<transform position="2.850, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_blade_02_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_blade_03" old_prefab_name="">
+			<transform position="3.800, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_blade_03_scabbard" old_prefab_name="">
+			<transform position="4.750, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_blade_03_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_blade_04" old_prefab_name="">
+			<transform position="5.700, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_blade_04_scabbard" old_prefab_name="">
+			<transform position="6.650, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_blade_04_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_guard_01" old_prefab_name="">
+			<transform position="7.600, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_guard_02" old_prefab_name="">
+			<transform position="8.550, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_guard_03" old_prefab_name="">
+			<transform position="9.500, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_guard_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_handle_01" old_prefab_name="">
+			<transform position="10.450, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_handle_02" old_prefab_name="">
+			<transform position="11.400, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_handle_03" old_prefab_name="">
+			<transform position="12.350, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_pommel_01" old_prefab_name="">
+			<transform position="13.300, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_falchion_pommel_02" old_prefab_name="">
+			<transform position="14.250, 10.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_flanged_mace_blade_01" old_prefab_name="">
+			<transform position="0.000, 12.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_flanged_mace_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_flanged_mace_blade_02" old_prefab_name="">
+			<transform position="0.950, 12.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_flanged_mace_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_flanged_mace_blade_03" old_prefab_name="">
+			<transform position="1.900, 12.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_flanged_mace_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_flanged_mace_blade_04" old_prefab_name="">
+			<transform position="2.850, 12.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_flanged_mace_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_flanged_mace_blade_05" old_prefab_name="">
+			<transform position="3.800, 12.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_flanged_mace_blade_05"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_flanged_mace_handle_01" old_prefab_name="">
+			<transform position="4.750, 12.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_flanged_mace_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_flanged_mace_handle_02" old_prefab_name="">
+			<transform position="5.700, 12.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_flanged_mace_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_flanged_mace_handle_03" old_prefab_name="">
+			<transform position="6.650, 12.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_flanged_mace_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_flanged_mace_pommel_01" old_prefab_name="">
+			<transform position="7.600, 12.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_flanged_mace_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_flanged_mace_pommel_02" old_prefab_name="">
+			<transform position="8.550, 12.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_flanged_mace_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_glaive_blade_01" old_prefab_name="">
+			<transform position="0.000, 14.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_glaive_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_glaive_blade_02" old_prefab_name="">
+			<transform position="0.950, 14.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_glaive_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_glaive_blade_03" old_prefab_name="">
+			<transform position="1.900, 14.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_glaive_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_glaive_blade_04" old_prefab_name="">
+			<transform position="2.850, 14.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_glaive_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_glaive_handle_01" old_prefab_name="">
+			<transform position="3.800, 14.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_glaive_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_glaive_handle_02" old_prefab_name="">
+			<transform position="4.750, 14.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_glaive_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_glaive_handle_03" old_prefab_name="">
+			<transform position="5.700, 14.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_glaive_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_glaive_pommel_01" old_prefab_name="">
+			<transform position="6.650, 14.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_glaive_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_glaive_pommel_02" old_prefab_name="">
+			<transform position="7.600, 14.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_glaive_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_guisarme_blade_01" old_prefab_name="">
+			<transform position="0.000, 16.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_guisarme_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_guisarme_blade_02" old_prefab_name="">
+			<transform position="0.950, 16.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_guisarme_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_guisarme_blade_03" old_prefab_name="">
+			<transform position="1.900, 16.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_guisarme_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_guisarme_blade_04" old_prefab_name="">
+			<transform position="2.850, 16.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_guisarme_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_guisarme_handle_01" old_prefab_name="">
+			<transform position="3.800, 16.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_guisarme_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_guisarme_handle_02" old_prefab_name="">
+			<transform position="4.750, 16.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_guisarme_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_guisarme_handle_03" old_prefab_name="">
+			<transform position="5.700, 16.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_guisarme_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_guisarme_pommel_01" old_prefab_name="">
+			<transform position="6.650, 16.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_guisarme_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_guisarme_pommel_02" old_prefab_name="">
+			<transform position="7.600, 16.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_guisarme_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_halberd_blade_01" old_prefab_name="">
+			<transform position="0.000, 18.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_halberd_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_halberd_blade_02" old_prefab_name="">
+			<transform position="0.950, 18.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_halberd_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_halberd_blade_03" old_prefab_name="">
+			<transform position="1.900, 18.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_halberd_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_halberd_blade_04" old_prefab_name="">
+			<transform position="2.850, 18.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_halberd_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_halberd_handle_01" old_prefab_name="">
+			<transform position="3.800, 18.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_halberd_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_halberd_handle_02" old_prefab_name="">
+			<transform position="4.750, 18.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_halberd_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_halberd_handle_03" old_prefab_name="">
+			<transform position="5.700, 18.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_halberd_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_halberd_pommel_01" old_prefab_name="">
+			<transform position="6.650, 18.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_halberd_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_halberd_pommel_02" old_prefab_name="">
+			<transform position="7.600, 18.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_halberd_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_blade_04" old_prefab_name="">
+			<transform position="5.700, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_blade_04_scabbard" old_prefab_name="">
+			<transform position="6.650, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_blade_04_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_guard_01" old_prefab_name="">
+			<transform position="7.600, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_guard_02" old_prefab_name="">
+			<transform position="8.550, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_guard_03" old_prefab_name="">
+			<transform position="9.500, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_guard_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_handle_01" old_prefab_name="">
+			<transform position="10.450, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_handle_02" old_prefab_name="">
+			<transform position="11.400, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_handle_03" old_prefab_name="">
+			<transform position="12.350, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_pommel_01" old_prefab_name="">
+			<transform position="13.300, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_pommel_02" old_prefab_name="">
+			<transform position="14.250, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_warhammer_blade_01" old_prefab_name="">
+			<transform position="0.000, 27.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_warhammer_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_warhammer_blade_02" old_prefab_name="">
+			<transform position="0.950, 27.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_warhammer_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_warhammer_blade_03" old_prefab_name="">
+			<transform position="1.900, 27.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_warhammer_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_warhammer_blade_04" old_prefab_name="">
+			<transform position="2.850, 27.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_warhammer_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_warhammer_handle_01" old_prefab_name="">
+			<transform position="3.800, 27.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_warhammer_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_warhammer_handle_02" old_prefab_name="">
+			<transform position="4.750, 27.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_warhammer_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_warhammer_handle_03" old_prefab_name="">
+			<transform position="5.700, 27.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_warhammer_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_warhammer_pommel_01" old_prefab_name="">
+			<transform position="6.650, 27.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_warhammer_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_warhammer_pommel_02" old_prefab_name="">
+			<transform position="7.600, 27.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_warhammer_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_zweihander_blade_01" old_prefab_name="">
+			<transform position="0.000, 29.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_zweihander_blade_02" old_prefab_name="">
+			<transform position="0.950, 29.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_zweihander_blade_03" old_prefab_name="">
+			<transform position="1.900, 29.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_zweihander_blade_04" old_prefab_name="">
+			<transform position="2.850, 29.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_zweihander_guard_01" old_prefab_name="">
+			<transform position="3.800, 29.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_zweihander_guard_02" old_prefab_name="">
+			<transform position="4.750, 29.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_zweihander_guard_03" old_prefab_name="">
+			<transform position="5.700, 29.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_guard_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_zweihander_handle_01" old_prefab_name="">
+			<transform position="6.650, 29.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_zweihander_handle_02" old_prefab_name="">
+			<transform position="7.600, 29.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_zweihander_handle_03" old_prefab_name="">
+			<transform position="8.550, 29.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_zweihander_pommel_01" old_prefab_name="">
+			<transform position="9.500, 29.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_zweihander_pommel_02" old_prefab_name="">
+			<transform position="10.450, 29.900, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_blade_01" old_prefab_name="">
+			<transform position="0.000, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_blade_01_scabbard" old_prefab_name="">
+			<transform position="0.950, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_blade_01_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_blade_02" old_prefab_name="">
+			<transform position="1.900, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_blade_02_scabbard" old_prefab_name="">
+			<transform position="2.850, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_blade_02_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_blade_03" old_prefab_name="">
+			<transform position="3.800, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_blade_03_scabbard" old_prefab_name="">
+			<transform position="4.750, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_blade_03_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_blade_04" old_prefab_name="">
+			<transform position="5.700, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_blade_04_scabbard" old_prefab_name="">
+			<transform position="6.650, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_blade_04_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_guard_01" old_prefab_name="">
+			<transform position="7.600, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_guard_02" old_prefab_name="">
+			<transform position="8.550, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_guard_03" old_prefab_name="">
+			<transform position="9.500, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_guard_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_handle_01" old_prefab_name="">
+			<transform position="10.450, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_handle_02" old_prefab_name="">
+			<transform position="11.400, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_handle_03" old_prefab_name="">
+			<transform position="12.350, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_pommel_01" old_prefab_name="">
+			<transform position="13.300, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_kilij_pommel_02" old_prefab_name="">
+			<transform position="14.250, 21.100, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_poleaxe_blade_01" old_prefab_name="">
+			<transform position="0.000, 23.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_poleaxe_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_poleaxe_blade_02" old_prefab_name="">
+			<transform position="0.950, 23.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_poleaxe_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_poleaxe_blade_03" old_prefab_name="">
+			<transform position="1.900, 23.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_poleaxe_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_poleaxe_blade_04" old_prefab_name="">
+			<transform position="2.850, 23.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_poleaxe_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_poleaxe_handle_01" old_prefab_name="">
+			<transform position="3.800, 23.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_poleaxe_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_poleaxe_handle_02" old_prefab_name="">
+			<transform position="4.750, 23.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_poleaxe_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_poleaxe_handle_03" old_prefab_name="">
+			<transform position="5.700, 23.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_poleaxe_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_poleaxe_pommel_01" old_prefab_name="">
+			<transform position="6.650, 23.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_poleaxe_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_poleaxe_pommel_02" old_prefab_name="">
+			<transform position="7.600, 23.300, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_poleaxe_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_blade_01" old_prefab_name="">
+			<transform position="0.000, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_blade_01_scabbard" old_prefab_name="">
+			<transform position="0.950, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_blade_01_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_blade_02" old_prefab_name="">
+			<transform position="1.900, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_blade_02_scabbard" old_prefab_name="">
+			<transform position="2.850, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_blade_02_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_blade_03" old_prefab_name="">
+			<transform position="3.800, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_shamshir_blade_03_scabbard" old_prefab_name="">
+			<transform position="4.750, 25.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_blade_03_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="ground_plane" old_prefab_name="">
+			<transform position="8.000, 14.000, 0.000" rotation_euler="0.000, 0.000, 0.000" scale="24.000, 20.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="invalid_mesh"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_bardiche_handle" old_prefab_name="">
+			<transform position="0.000, 0.000, 0.925" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="invalid_mesh"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_bardiche_blade" old_prefab_name="">
+			<transform position="0.000, 0.000, 1.500" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="invalid_mesh"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_bardiche_pommel" old_prefab_name="">
+			<transform position="0.000, 0.000, 0.350" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="invalid_mesh"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_billhook_handle" old_prefab_name="">
+			<transform position="1.400, 0.000, 1.225" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_billhook_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_billhook_blade" old_prefab_name="">
+			<transform position="1.400, 0.000, 2.100" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_billhook_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_billhook_pommel" old_prefab_name="">
+			<transform position="1.400, 0.000, 0.350" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_billhook_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_dane_axe_handle" old_prefab_name="">
+			<transform position="2.800, 0.000, 1.030" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_dane_axe_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_dane_axe_blade" old_prefab_name="">
+			<transform position="2.800, 0.000, 1.710" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_dane_axe_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_dane_axe_pommel" old_prefab_name="">
+			<transform position="2.800, 0.000, 0.350" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_dane_axe_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_falchion_handle" old_prefab_name="">
+			<transform position="4.200, 0.000, 0.405" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_falchion_guard" old_prefab_name="">
+			<transform position="4.200, 0.000, 0.460" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_falchion_blade" old_prefab_name="">
+			<transform position="4.200, 0.000, 0.476" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_falchion_pommel" old_prefab_name="">
+			<transform position="4.200, 0.000, 0.350" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_falchion_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_flanged_mace_handle" old_prefab_name="">
+			<transform position="5.600, 0.000, 0.540" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_flanged_mace_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_flanged_mace_blade" old_prefab_name="">
+			<transform position="5.600, 0.000, 0.730" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_flanged_mace_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_flanged_mace_pommel" old_prefab_name="">
+			<transform position="5.600, 0.000, 0.350" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_flanged_mace_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_glaive_handle" old_prefab_name="">
+			<transform position="7.000, 0.000, 1.275" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_glaive_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_glaive_blade" old_prefab_name="">
+			<transform position="7.000, 0.000, 2.200" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_glaive_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_glaive_pommel" old_prefab_name="">
+			<transform position="7.000, 0.000, 0.350" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_glaive_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_guisarme_handle" old_prefab_name="">
+			<transform position="8.400, 0.000, 1.300" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_guisarme_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_guisarme_blade" old_prefab_name="">
+			<transform position="8.400, 0.000, 2.250" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_guisarme_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_guisarme_pommel" old_prefab_name="">
+			<transform position="8.400, 0.000, 0.350" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_guisarme_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_halberd_handle" old_prefab_name="">
+			<transform position="9.800, 0.000, 1.325" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_halberd_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_halberd_blade" old_prefab_name="">
+			<transform position="9.800, 0.000, 2.300" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_halberd_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_halberd_pommel" old_prefab_name="">
+			<transform position="9.800, 0.000, 0.350" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_halberd_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_kilij_handle" old_prefab_name="">
+			<transform position="11.200, 0.000, 0.409" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_kilij_guard" old_prefab_name="">
+			<transform position="11.200, 0.000, 0.468" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_kilij_blade" old_prefab_name="">
+			<transform position="11.200, 0.000, 0.481" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_kilij_pommel" old_prefab_name="">
+			<transform position="11.200, 0.000, 0.350" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_kilij_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_poleaxe_handle" old_prefab_name="">
+			<transform position="12.600, 0.000, 1.175" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_poleaxe_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_poleaxe_blade" old_prefab_name="">
+			<transform position="12.600, 0.000, 2.000" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_poleaxe_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_poleaxe_pommel" old_prefab_name="">
+			<transform position="12.600, 0.000, 0.350" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_poleaxe_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_shamshir_handle" old_prefab_name="">
+			<transform position="14.000, 0.000, 0.410" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_shamshir_guard" old_prefab_name="">
+			<transform position="14.000, 0.000, 0.470" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_shamshir_blade" old_prefab_name="">
+			<transform position="14.000, 0.000, 0.483" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_shamshir_pommel" old_prefab_name="">
+			<transform position="14.000, 0.000, 0.350" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_shamshir_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_warhammer_handle" old_prefab_name="">
+			<transform position="15.400, 0.000, 0.760" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_warhammer_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_warhammer_blade" old_prefab_name="">
+			<transform position="15.400, 0.000, 1.170" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_warhammer_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_warhammer_pommel" old_prefab_name="">
+			<transform position="15.400, 0.000, 0.350" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_warhammer_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_zweihander_handle" old_prefab_name="">
+			<transform position="16.800, 0.000, 0.525" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_zweihander_guard" old_prefab_name="">
+			<transform position="16.800, 0.000, 0.700" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_zweihander_blade" old_prefab_name="">
+			<transform position="16.800, 0.000, 0.726" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_zweihander_pommel" old_prefab_name="">
+			<transform position="16.800, 0.000, 0.350" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_zweihander_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_bardiche_blade_01" old_prefab_name="">
+			<transform position="0.000, 3.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="invalid_mesh"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_bardiche_blade_02" old_prefab_name="">
+			<transform position="0.950, 3.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="invalid_mesh"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_bardiche_blade_03" old_prefab_name="">
+			<transform position="1.900, 3.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="invalid_mesh"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_bardiche_blade_04" old_prefab_name="">
+			<transform position="2.850, 3.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="invalid_mesh"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_bardiche_handle_01" old_prefab_name="">
+			<transform position="3.800, 3.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="invalid_mesh"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_bardiche_handle_02" old_prefab_name="">
+			<transform position="4.750, 3.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="invalid_mesh"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_bardiche_handle_03" old_prefab_name="">
+			<transform position="5.700, 3.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="invalid_mesh"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_bardiche_pommel_01" old_prefab_name="">
+			<transform position="6.650, 3.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="invalid_mesh"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_bardiche_pommel_02" old_prefab_name="">
+			<transform position="7.600, 3.500, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="invalid_mesh"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_billhook_blade_01" old_prefab_name="">
+			<transform position="0.000, 5.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_billhook_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_billhook_blade_02" old_prefab_name="">
+			<transform position="0.950, 5.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_billhook_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_billhook_blade_03" old_prefab_name="">
+			<transform position="1.900, 5.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_billhook_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_billhook_blade_04" old_prefab_name="">
+			<transform position="2.850, 5.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_billhook_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_billhook_handle_01" old_prefab_name="">
+			<transform position="3.800, 5.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_billhook_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_billhook_handle_02" old_prefab_name="">
+			<transform position="4.750, 5.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_billhook_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_billhook_handle_03" old_prefab_name="">
+			<transform position="5.700, 5.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_billhook_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_billhook_pommel_01" old_prefab_name="">
+			<transform position="6.650, 5.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_billhook_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_billhook_pommel_02" old_prefab_name="">
+			<transform position="7.600, 5.700, 0.850" rotation_euler="0.000, 0.000, 0.000"/>
+			<components>
+				<meta_mesh_component name="ta_billhook_pommel_02"/>
+			</components>
+		</game_entity>
+	</entities>
+	<terrain enabled="false"/>
+	<editor_data editor_camera_position="0.000, 0.000, 0.000" editor_camera_elevation="0.491" editor_camera_bearing="0.545" editor_camera_forward="-0.234, 0.822, 0.519" author="" comment=""/>
+	<camera_data near_plane="0.100" far_plane="100000.000"/>
+	<Paths/>
+</scene>
+

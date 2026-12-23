@@ -78,13 +78,13 @@ _hook = loft([
   (0.150, blade_sec(-0.024, -0.021, -0.018, 0.0007, 0.0009, 0.0005))
 ]) | rot(-90, 0, 0) | move(0.0, 0.002, 0.335)
 
-# 5. Tall diamond-section upper thrusting spike (z: 0.365 .. 0.580)
+# 5. Tall diamond-section upper thrusting spike (z: 0.355 .. 0.580, flush with -0.016 spine)
 _top_spike = loft([
-  (0.365, diamond_sec(-0.013, 0.0052, 0.0110)),
-  (0.415, diamond_sec(-0.014, 0.0046, 0.0088)),
-  (0.475, diamond_sec(-0.015, 0.0036, 0.0064)),
-  (0.535, diamond_sec(-0.015, 0.0022, 0.0038)),
-  (0.580, diamond_sec(-0.015, 0.0007, 0.0009))
+  (0.355, diamond_sec(-0.0055, 0.0040, 0.0105)),
+  (0.415, diamond_sec(-0.0075, 0.0038, 0.0085)),
+  (0.475, diamond_sec(-0.0098, 0.0032, 0.0062)),
+  (0.535, diamond_sec(-0.0122, 0.0020, 0.0038)),
+  (0.580, diamond_sec(-0.0150, 0.0007, 0.0009))
 ])
 
 # 6. Rear back-spike (fluke) along -Y at z=0.220 with decorative notched base

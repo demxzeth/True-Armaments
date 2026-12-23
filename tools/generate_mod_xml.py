@@ -121,8 +121,16 @@ def main():
 
             if p.get("flags"):
                 fe = ET.SubElement(pe, "Flags")
+                WEAPON_FLAGS = {
+                    "BonusAgainstShield", "CanBreakThroughDefenses", "CanCrushThrough",
+                    "CanDismount", "CanHook", "CanKnockDown", "CanPenetrateShield",
+                    "MultiplePenetration", "WideGrip", "TwoHandIdleOnMount",
+                }
                 for fl in p["flags"]:
-                    ET.SubElement(fe, "Flag", {"name": fl, "type": "ItemFlags"})
+                    if fl in WEAPON_FLAGS:
+                        ET.SubElement(fe, "Flag", {"name": fl})
+                    else:
+                        ET.SubElement(fe, "Flag", {"name": fl, "type": "ItemFlags"})
 
             if p.get("materials"):
                 me = ET.SubElement(pe, "Materials")

@@ -25,9 +25,14 @@
         "damage_type": "Pierce",
         "damage_factor": 2.4
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron3", "count": 3}
+        {
+          "id": "Iron3",
+          "count": 3
+        }
       ]
     },
     {
@@ -54,7 +59,10 @@
         "damage_factor": 3.2
       },
       "materials": [
-        {"id": "Iron5", "count": 3}
+        {
+          "id": "Iron5",
+          "count": 3
+        }
       ]
     },
     {
@@ -80,9 +88,14 @@
         "damage_type": "Pierce",
         "damage_factor": 2.0
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron2", "count": 3}
+        {
+          "id": "Iron2",
+          "count": 3
+        }
       ]
     },
     {
@@ -95,7 +108,7 @@
       "tier": 5,
       "culture": "Culture.vlandia",
       "length_cm": 58.0,
-      "weight_kg": 1.50,
+      "weight_kg": 1.5,
       "full_scale": false,
       "piece_offset_cm": 0.0,
       "physics_material": "metal_weapon",
@@ -108,9 +121,14 @@
         "damage_type": "Pierce",
         "damage_factor": 2.8
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron5", "count": 4}
+        {
+          "id": "Iron5",
+          "count": 4
+        }
       ]
     },
     {
@@ -129,7 +147,10 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Wood", "count": 2}
+        {
+          "id": "Wood",
+          "count": 2
+        }
       ]
     },
     {
@@ -148,8 +169,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Wood", "count": 2},
-        {"id": "Iron3", "count": 2}
+        {
+          "id": "Wood",
+          "count": 2
+        },
+        {
+          "id": "Iron3",
+          "count": 2
+        }
       ]
     },
     {
@@ -162,14 +189,20 @@
       "tier": 5,
       "culture": "Culture.empire",
       "length_cm": 205.0,
-      "weight_kg": 1.60,
+      "weight_kg": 1.6,
       "full_scale": false,
       "piece_offset_cm": 0.0,
       "physics_material": "wood_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Wood", "count": 2},
-        {"id": "Iron4", "count": 2}
+        {
+          "id": "Wood",
+          "count": 2
+        },
+        {
+          "id": "Iron4",
+          "count": 2
+        }
       ]
     },
     {
@@ -188,7 +221,10 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Iron3", "count": 1}
+        {
+          "id": "Iron3",
+          "count": 1
+        }
       ]
     },
     {
@@ -207,15 +243,18 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Iron2", "count": 1}
+        {
+          "id": "Iron2",
+          "count": 1
+        }
       ]
     }
   ],
   "items": [
     {
       "id": "ta_billhook_item_01",
-      "name_en": "Militia Ash Billhook",
-      "name_ru": "Ополченский ясеневый билл",
+      "name_en": "Rider Bane",
+      "name_ru": "Крюк Всадника",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.vlandia",
       "modifier_group": "polearm",
@@ -223,7 +262,8 @@
         "Blade": "ta_billhook_blade_01",
         "Handle": "ta_billhook_handle_01",
         "Pommel": "ta_billhook_pommel_02"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_billhook_item_02",

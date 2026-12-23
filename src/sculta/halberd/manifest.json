@@ -25,9 +25,14 @@
         "damage_type": "Pierce",
         "damage_factor": 2.9
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron3", "count": 3}
+        {
+          "id": "Iron3",
+          "count": 3
+        }
       ]
     },
     {
@@ -54,7 +59,10 @@
         "damage_factor": 3.4
       },
       "materials": [
-        {"id": "Iron5", "count": 4}
+        {
+          "id": "Iron5",
+          "count": 4
+        }
       ]
     },
     {
@@ -81,7 +89,10 @@
         "damage_factor": 3.2
       },
       "materials": [
-        {"id": "Iron6", "count": 4}
+        {
+          "id": "Iron6",
+          "count": 4
+        }
       ]
     },
     {
@@ -107,9 +118,14 @@
         "damage_type": "Pierce",
         "damage_factor": 3.5
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron5", "count": 4}
+        {
+          "id": "Iron5",
+          "count": 4
+        }
       ]
     },
     {
@@ -128,8 +144,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Wood", "count": 2},
-        {"id": "Iron3", "count": 1}
+        {
+          "id": "Wood",
+          "count": 2
+        },
+        {
+          "id": "Iron3",
+          "count": 1
+        }
       ]
     },
     {
@@ -148,8 +170,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Wood", "count": 2},
-        {"id": "Iron4", "count": 2}
+        {
+          "id": "Wood",
+          "count": 2
+        },
+        {
+          "id": "Iron4",
+          "count": 2
+        }
       ]
     },
     {
@@ -168,8 +196,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Wood", "count": 2},
-        {"id": "Iron4", "count": 2}
+        {
+          "id": "Wood",
+          "count": 2
+        },
+        {
+          "id": "Iron4",
+          "count": 2
+        }
       ]
     },
     {
@@ -188,7 +222,10 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Iron3", "count": 1}
+        {
+          "id": "Iron3",
+          "count": 1
+        }
       ]
     },
     {
@@ -207,15 +244,18 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Iron4", "count": 1}
+        {
+          "id": "Iron4",
+          "count": 1
+        }
       ]
     }
   ],
   "items": [
     {
       "id": "ta_halberd_item_01",
-      "name_en": "Canton Militia Swiss Halberd",
-      "name_ru": "Кантональная ополченская алебарда",
+      "name_en": "Bastion Warden",
+      "name_ru": "Страж Бастиона",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.vlandia",
       "modifier_group": "polearm",
@@ -223,7 +263,8 @@
         "Blade": "ta_halberd_blade_01",
         "Handle": "ta_halberd_handle_01",
         "Pommel": "ta_halberd_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_halberd_item_02",

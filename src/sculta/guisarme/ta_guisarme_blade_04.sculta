@@ -65,13 +65,13 @@ _hook = loft([
   (0.118, blade_sec(-0.030, -0.026, -0.022, 0.0007, 0.0009, 0.0005))
 ]) | rot(-90, 0, 0) | move(0.0, 0.004, 0.270)
 
-# 5. Slender diamond thrusting spike (z: 0.288 .. 0.480)
+# 5. Slender diamond thrusting spike (z: 0.280 .. 0.480, flush with -0.014 spine)
 _top_spike = loft([
-  (0.288, diamond_sec(-0.011, 0.0048, 0.0100)),
-  (0.340, diamond_sec(-0.012, 0.0042, 0.0078)),
-  (0.400, diamond_sec(-0.013, 0.0030, 0.0054)),
-  (0.445, diamond_sec(-0.013, 0.0018, 0.0030)),
-  (0.480, diamond_sec(-0.013, 0.0007, 0.0008))
+  (0.280, diamond_sec(-0.0050, 0.0036, 0.0090)),
+  (0.340, diamond_sec(-0.0070, 0.0033, 0.0070)),
+  (0.400, diamond_sec(-0.0090, 0.0025, 0.0050)),
+  (0.445, diamond_sec(-0.0110, 0.0016, 0.0030)),
+  (0.480, diamond_sec(-0.0130, 0.0007, 0.0008))
 ])
 
 # 6. Short back spike with notched collar (z=0.178, reach -0.088 m)

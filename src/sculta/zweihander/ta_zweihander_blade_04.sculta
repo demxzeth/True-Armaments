@@ -1,21 +1,21 @@
-# Zweihander Blade 04 - Heavy Broad Schlachtschwert Blade with Reinforced Ricasso
+# Zweihander Blade 04 - Broad Heavy Schlachtschwert / Executioner Cleaving Greatsword
 # Length: 122.0 cm (1.220 m), Origin at z=0, double-edged along +Y/-Y, thickness along X
-# Multi-material: ta_zweihander_blade_04_metal + ta_zweihander_blade_04_leather
-# Features: Extra-broad cleaving blade (5.6 cm wide), heavy leather-wrapped reinforced ricasso, stout forged war hooks
+# Distinct silhouette: Massive 8.4 cm broad parallel-sided cleaving blade with flared leaf-belly,
+# deep wide central fuller, huge upward-sweeping horned Parierhaken, and short broad war tip!
 
 def z4_broad(w, tr, tf, te) = [
   ( 0.0, -w),
-  ( te,  -w * 0.65),
-  ( tr,  -w * 0.30),
+  ( te,  -w * 0.72),
+  ( tr,  -w * 0.34),
   ( tf,   0.0),
-  ( tr,   w * 0.30),
-  ( te,   w * 0.65),
+  ( tr,   w * 0.34),
+  ( te,   w * 0.72),
   ( 0.0,  w),
-  (-te,   w * 0.65),
-  (-tr,   w * 0.30),
+  (-te,   w * 0.72),
+  (-tr,   w * 0.34),
   (-tf,   0.0),
-  (-tr,  -w * 0.30),
-  (-te,  -w * 0.65)
+  (-tr,  -w * 0.34),
+  (-te,  -w * 0.72)
 ]
 
 def z4_rect(rx, ry, c=0.20) = [
@@ -23,32 +23,31 @@ def z4_rect(rx, ry, c=0.20) = [
   (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
 ]
 
-# Reinforced thick steel ricasso & heavy forged bolster collar (z=0..0.240)
+# Heavy reinforced steel ricasso & bold bolster collar (z=0..0.246)
 _ricasso_steel = loft([
-  (0.000, z4_rect(0.0054, 0.0205, 0.20)),
-  (0.016, z4_rect(0.0050, 0.0195, 0.20)),
-  (0.212, z4_rect(0.0050, 0.0195, 0.20)),
-  (0.222, z4_rect(0.0068, 0.0245, 0.24)),
-  (0.236, z4_rect(0.0070, 0.0260, 0.24)),
-  (0.246, z4_rect(0.0052, 0.0275, 0.22))
+  (0.000, z4_rect(0.0060, 0.0240, 0.20)),
+  (0.018, z4_rect(0.0056, 0.0230, 0.20)),
+  (0.212, z4_rect(0.0056, 0.0230, 0.20)),
+  (0.224, z4_rect(0.0080, 0.0320, 0.24)),
+  (0.238, z4_rect(0.0082, 0.0360, 0.24)),
+  (0.250, z4_rect(0.0060, 0.0400, 0.22))
 ])
 
-# Broad, heavy cleaving blade with wide central fuller and stout war point
+# Massive 8.4 cm broad cleaving blade with subtle mid-leaf flare & stout clipped war tip
 _blade_main = loft([
-  (0.240, z4_broad(0.0282, 0.0046, 0.0042, 0.0026)),
-  (0.270, z4_broad(0.0280, 0.0044, 0.0025, 0.0024)),
-  (0.380, z4_broad(0.0270, 0.0041, 0.0023, 0.0022)),
-  (0.520, z4_broad(0.0256, 0.0038, 0.0021, 0.0020)),
-  (0.660, z4_broad(0.0240, 0.0034, 0.0021, 0.0018)),
-  (0.760, z4_broad(0.0226, 0.0030, 0.0027, 0.0017)),
-  (0.880, z4_broad(0.0206, 0.0025, 0.0031, 0.0015)),
-  (1.020, z4_broad(0.0174, 0.0020, 0.0026, 0.0012)),
-  (1.120, z4_broad(0.0128, 0.0015, 0.0020, 0.0009)),
-  (1.185, z4_broad(0.0062, 0.0009, 0.0012, 0.0005)),
-  (1.220, z4_broad(0.0006, 0.0003, 0.0004, 0.0002))
+  (0.242, z4_broad(0.0410, 0.0052, 0.0046, 0.0030)),
+  (0.280, z4_broad(0.0415, 0.0050, 0.0024, 0.0028)),
+  (0.420, z4_broad(0.0400, 0.0046, 0.0022, 0.0026)),
+  (0.600, z4_broad(0.0390, 0.0043, 0.0020, 0.0024)),
+  (0.780, z4_broad(0.0410, 0.0040, 0.0020, 0.0023)),
+  (0.940, z4_broad(0.0425, 0.0036, 0.0032, 0.0021)),
+  (1.060, z4_broad(0.0380, 0.0030, 0.0034, 0.0018)),
+  (1.145, z4_broad(0.0260, 0.0022, 0.0026, 0.0013)),
+  (1.195, z4_broad(0.0110, 0.0012, 0.0015, 0.0007)),
+  (1.220, z4_broad(0.0008, 0.0004, 0.0005, 0.0002))
 ])
 
-# Robust broad spear-point parrying hooks for catching pikes & halberds
+# Huge wide-flaring horned war hooks (13.5 cm each side!)
 def z4_hook_sec(yc, rx, ry) = [
   ( 0.0, yc - ry),
   ( rx,  yc),
@@ -57,26 +56,26 @@ def z4_hook_sec(yc, rx, ry) = [
 ]
 
 _hook_pos = loft([
-  (0.012, z4_hook_sec( 0.0000, 0.0048, 0.0108)),
-  (0.032, z4_hook_sec(-0.0030, 0.0042, 0.0092)),
-  (0.056, z4_hook_sec(-0.0095, 0.0033, 0.0070)),
-  (0.078, z4_hook_sec(-0.0185, 0.0022, 0.0044)),
-  (0.092, z4_hook_sec(-0.0255, 0.0010, 0.0018)),
-  (0.098, z4_hook_sec(-0.0285, 0.0004, 0.0006))
-]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.232)
+  (0.016, z4_hook_sec( 0.0000, 0.0058, 0.0135)),
+  (0.048, z4_hook_sec(-0.0060, 0.0050, 0.0112)),
+  (0.084, z4_hook_sec(-0.0200, 0.0038, 0.0084)),
+  (0.114, z4_hook_sec(-0.0380, 0.0024, 0.0052)),
+  (0.130, z4_hook_sec(-0.0500, 0.0012, 0.0022)),
+  (0.138, z4_hook_sec(-0.0560, 0.0005, 0.0007))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.236)
 
 _hook_neg = _hook_pos | mirror(y)
 
 ta_zweihander_blade_04_metal = _ricasso_steel | add(_blade_main) | add(_hook_pos) | add(_hook_neg)
   | mat("ta_steel", color=(0.58, 0.60, 0.63), metallic=0.92, roughness=0.28)
 
-# Thick laced/wrapped dark battle leather sleeve over reinforced ricasso (z=0.015..0.214)
+# Thick laced/wrapped dark battle leather sleeve over reinforced ricasso (z=0.016..0.214)
 ta_zweihander_blade_04_leather = loft([
-  (0.015, z4_rect(0.0072, 0.0218, 0.28)),
-  (0.032, z4_rect(0.0078, 0.0224, 0.28)),
-  (0.070, z4_rect(0.0074, 0.0220, 0.28)),
-  (0.114, z4_rect(0.0080, 0.0226, 0.28)),
-  (0.158, z4_rect(0.0074, 0.0220, 0.28)),
-  (0.198, z4_rect(0.0078, 0.0224, 0.28)),
-  (0.214, z4_rect(0.0070, 0.0216, 0.28))
+  (0.016, z4_rect(0.0080, 0.0252, 0.28)),
+  (0.036, z4_rect(0.0088, 0.0260, 0.28)),
+  (0.074, z4_rect(0.0082, 0.0254, 0.28)),
+  (0.116, z4_rect(0.0088, 0.0260, 0.28)),
+  (0.158, z4_rect(0.0082, 0.0254, 0.28)),
+  (0.196, z4_rect(0.0088, 0.0260, 0.28)),
+  (0.214, z4_rect(0.0078, 0.0250, 0.28))
 ]) | mat("ta_leather", color=(0.20, 0.12, 0.08), metallic=0.02, roughness=0.76)

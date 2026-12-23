@@ -59,8 +59,9 @@ _body = loft([
   (0.350, bill_sec( 0.004, 0.056, 0.104, 0.0045, 0.0036))
 ])
 
-# Sweeping forward crescent hook (+Y) arching forward and dipping down at the beak
+# Sweeping forward crescent hook (+Y) curving seamlessly out of blade body
 _hook = loft([
+  (0.004, bill_sec(-0.008,  0.004, 0.022, 0.0048, 0.0036)),
   (0.045, bill_sec(-0.028, -0.004, 0.016, 0.0048, 0.0036)),
   (0.072, bill_sec(-0.038, -0.012, 0.010, 0.0046, 0.0034)),
   (0.100, bill_sec(-0.036, -0.010, 0.014, 0.0042, 0.0030)),
@@ -77,13 +78,13 @@ _fluke = loft([
   (0.095, dia4(0.0010, 0.0014))
 ]) | rot(90, 0, 0) | move(0.0, 0.0, 0.228)
 
-# Top four-sided diamond thrusting spike (z = 0.305 .. 0.520)
+# Top four-sided diamond thrusting spike (z = 0.305 .. 0.520, flush with spine & thickness)
 _spire = loft([
-  (0.305, dia4(0.0068, 0.0145,  0.002)),
-  (0.355, dia4(0.0062, 0.0115,  0.000)),
-  (0.420, dia4(0.0048, 0.0082,  0.000)),
-  (0.475, dia4(0.0030, 0.0050,  0.000)),
-  (0.520, dia4(0.0008, 0.0012,  0.000))
+  (0.305, dia4(0.0046, 0.0110, 0.0070)),
+  (0.355, dia4(0.0044, 0.0095, 0.0075)),
+  (0.420, dia4(0.0038, 0.0072, 0.0070)),
+  (0.475, dia4(0.0025, 0.0045, 0.0060)),
+  (0.520, dia4(0.0008, 0.0012, 0.0050))
 ])
 
 ta_billhook_blade_01 = _sock | add(_sock_ring) | add(_lug_f) | add(_lug_b)

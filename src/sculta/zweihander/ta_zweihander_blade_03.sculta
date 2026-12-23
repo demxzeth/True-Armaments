@@ -1,26 +1,20 @@
-# Zweihander Blade 03 - Elongated Tournament & Battle Blade with Double Fuller
-# Length: 136.0 cm (1.360 m), Origin at z=0, double-edged along +Y/-Y, thickness along X
-# Features: Octagonal-chamfered long ricasso (26 cm), angular parrying lugs, twin parallel fullers, stiff diamond thrusting tip
+# Zweihander Blade 03 - Imperial Double-Hook Armor-Piercing Montante Blade
+# Length: 138.0 cm (1.380 m), Origin at z=0, double-edged along +Y/-Y, thickness along X
+# Distinct silhouette: Slender rigid estoc-like diamond blade, TWIN pairs of parrying hooks (lower straight spikes + upper swept crescents), pierced triple-circle forte
 
-# 16-point symmetric double-fuller blade cross-section (CCW)
-# w: half-width, tc: central spine rib, tf: fuller floor, tr: outer ridge, te: near-edge
-def z3_dbl_fuller(w, tc, tf, tr, te) = [
+def z3_diamond(w, tc, tm, te) = [
   ( 0.0, -w),
-  ( te,  -w * 0.72),
-  ( tr,  -w * 0.46),
-  ( tf,  -w * 0.24),
+  ( te,  -w * 0.68),
+  ( tm,  -w * 0.34),
   ( tc,   0.0),
-  ( tf,   w * 0.24),
-  ( tr,   w * 0.46),
-  ( te,   w * 0.72),
+  ( tm,   w * 0.34),
+  ( te,   w * 0.68),
   ( 0.0,  w),
-  (-te,   w * 0.72),
-  (-tr,   w * 0.46),
-  (-tf,   w * 0.24),
+  (-te,   w * 0.68),
+  (-tm,   w * 0.34),
   (-tc,   0.0),
-  (-tf,  -w * 0.24),
-  (-tr,  -w * 0.46),
-  (-te,  -w * 0.72)
+  (-tm,  -w * 0.34),
+  (-te,  -w * 0.68)
 ]
 
 def z3_oct(rx, ry, c=0.30) = [
@@ -28,33 +22,6 @@ def z3_oct(rx, ry, c=0.30) = [
   (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
 ]
 
-# Long tapered octagonal steel ricasso (z=0..0.268)
-_ricasso = loft([
-  (0.000, z3_oct(0.0050, 0.0175, 0.30)),
-  (0.020, z3_oct(0.0046, 0.0165, 0.30)),
-  (0.140, z3_oct(0.0044, 0.0160, 0.30)),
-  (0.245, z3_oct(0.0048, 0.0175, 0.28)),
-  (0.258, z3_oct(0.0056, 0.0210, 0.26)),
-  (0.270, z3_oct(0.0045, 0.0225, 0.24))
-])
-
-# Elongated double-fullered blade transitioning into stiff thrusting diamond point
-_blade_main = loft([
-  (0.264, z3_dbl_fuller(0.0230, 0.0042, 0.0038, 0.0038, 0.0020)),
-  (0.295, z3_dbl_fuller(0.0226, 0.0040, 0.0023, 0.0035, 0.0018)),
-  (0.420, z3_dbl_fuller(0.0214, 0.0037, 0.0021, 0.0032, 0.0017)),
-  (0.560, z3_dbl_fuller(0.0198, 0.0034, 0.0019, 0.0029, 0.0015)),
-  (0.700, z3_dbl_fuller(0.0182, 0.0031, 0.0019, 0.0026, 0.0014)),
-  (0.810, z3_dbl_fuller(0.0168, 0.0029, 0.0024, 0.0023, 0.0012)),
-  # Stiff diamond thrusting upper half
-  (0.900, z3_dbl_fuller(0.0154, 0.0028, 0.0023, 0.0018, 0.0010)),
-  (1.060, z3_dbl_fuller(0.0124, 0.0024, 0.0019, 0.0014, 0.0008)),
-  (1.200, z3_dbl_fuller(0.0086, 0.0018, 0.0014, 0.0010, 0.0006)),
-  (1.300, z3_dbl_fuller(0.0042, 0.0011, 0.0008, 0.0006, 0.0003)),
-  (1.360, z3_dbl_fuller(0.0005, 0.0003, 0.0002, 0.0002, 0.0001))
-])
-
-# Compact sharp angular parrying lugs (tournament/imperial guard style)
 def z3_lug_sec(yc, rx, ry) = [
   ( 0.0, yc - ry),
   ( rx,  yc),
@@ -62,15 +29,56 @@ def z3_lug_sec(yc, rx, ry) = [
   (-rx,  yc)
 ]
 
-_lug_pos = loft([
-  (0.010, z3_lug_sec( 0.0000, 0.0040, 0.0078)),
-  (0.032, z3_lug_sec(-0.0040, 0.0033, 0.0062)),
-  (0.056, z3_lug_sec(-0.0105, 0.0022, 0.0040)),
-  (0.072, z3_lug_sec(-0.0160, 0.0011, 0.0019)),
-  (0.078, z3_lug_sec(-0.0185, 0.0004, 0.0005))
-]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.258)
+# Long faceted steel ricasso (z=0..0.280) with twin bolster bands
+_ricasso = loft([
+  (0.000, z3_oct(0.0052, 0.0170, 0.30)),
+  (0.025, z3_oct(0.0046, 0.0155, 0.30)),
+  (0.180, z3_oct(0.0046, 0.0155, 0.30)),
+  (0.195, z3_oct(0.0064, 0.0195, 0.26)),
+  (0.210, z3_oct(0.0048, 0.0165, 0.28)),
+  (0.265, z3_oct(0.0052, 0.0180, 0.28)),
+  (0.280, z3_oct(0.0066, 0.0220, 0.26)),
+  (0.295, z3_oct(0.0050, 0.0220, 0.24))
+])
 
-_lug_neg = _lug_pos | mirror(y)
+# Narrow, wickedly tapered armor-piercing estoc-greatsword blade
+_blade_raw = loft([
+  (0.288, z3_diamond(0.0225, 0.0056, 0.0040, 0.0020)),
+  (0.360, z3_diamond(0.0215, 0.0054, 0.0038, 0.0019)),
+  (0.500, z3_diamond(0.0192, 0.0050, 0.0035, 0.0017)),
+  (0.680, z3_diamond(0.0162, 0.0045, 0.0031, 0.0015)),
+  (0.880, z3_diamond(0.0130, 0.0038, 0.0026, 0.0012)),
+  (1.080, z3_diamond(0.0094, 0.0030, 0.0020, 0.0009)),
+  (1.240, z3_diamond(0.0056, 0.0020, 0.0013, 0.0006)),
+  (1.335, z3_diamond(0.0024, 0.0011, 0.0007, 0.0003)),
+  (1.380, z3_diamond(0.0004, 0.0003, 0.0002, 0.0001))
+])
 
-ta_zweihander_blade_03 = _ricasso | add(_blade_main) | add(_lug_pos) | add(_lug_neg)
+# Pierced triple decorative forte cutouts along central axis
+_hole1 = cyl(0.0055, 0.030, segs=14) | rot(0, 90, 0) | move(0.0, 0.0, 0.340)
+_hole2 = cyl(0.0048, 0.030, segs=14) | rot(0, 90, 0) | move(0.0, 0.0, 0.382)
+_hole3 = cyl(0.0040, 0.030, segs=14) | rot(0, 90, 0) | move(0.0, 0.0, 0.420)
+_blade_main = _blade_raw | cut([_hole1, _hole2, _hole3])
+
+# Lower pair: sharp straight horizontal parrying spikes at z=0.202
+_lo_lug_pos = loft([
+  (0.008, z3_lug_sec(0.0, 0.0036, 0.0060)),
+  (0.036, z3_lug_sec(0.0, 0.0026, 0.0042)),
+  (0.062, z3_lug_sec(0.0, 0.0006, 0.0009))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.202)
+_lo_lug_neg = _lo_lug_pos | mirror(y)
+
+# Upper pair: dramatic upswept curved crescent parrying hooks at z=0.285 (span 11 cm each side!)
+_hi_lug_pos = loft([
+  (0.010, z3_lug_sec( 0.0000, 0.0044, 0.0095)),
+  (0.040, z3_lug_sec(-0.0080, 0.0036, 0.0072)),
+  (0.075, z3_lug_sec(-0.0240, 0.0024, 0.0046)),
+  (0.102, z3_lug_sec(-0.0440, 0.0012, 0.0022)),
+  (0.112, z3_lug_sec(-0.0520, 0.0004, 0.0006))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.285)
+_hi_lug_neg = _hi_lug_pos | mirror(y)
+
+ta_zweihander_blade_03 = _ricasso | add(_blade_main)
+  | add(_lo_lug_pos) | add(_lo_lug_neg)
+  | add(_hi_lug_pos) | add(_hi_lug_neg)
   | mat("ta_steel", color=(0.64, 0.67, 0.71), metallic=0.94, roughness=0.20)

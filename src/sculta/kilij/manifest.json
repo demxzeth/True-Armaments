@@ -28,8 +28,14 @@
         "damage_factor": 1.5
       },
       "materials": [
-        {"id": "Iron4", "count": 3},
-        {"id": "Iron3", "count": 1}
+        {
+          "id": "Iron4",
+          "count": 3
+        },
+        {
+          "id": "Iron3",
+          "count": 1
+        }
       ]
     },
     {
@@ -42,7 +48,7 @@
       "tier": 3,
       "culture": "Culture.khuzait",
       "length_cm": 80.0,
-      "weight_kg": 0.60,
+      "weight_kg": 0.6,
       "full_scale": true,
       "piece_offset_cm": 0.0,
       "physics_material": "metal_weapon",
@@ -58,8 +64,14 @@
         "damage_factor": 1.8
       },
       "materials": [
-        {"id": "Iron3", "count": 3},
-        {"id": "Iron2", "count": 1}
+        {
+          "id": "Iron3",
+          "count": 3
+        },
+        {
+          "id": "Iron2",
+          "count": 1
+        }
       ]
     },
     {
@@ -88,8 +100,14 @@
         "damage_factor": 1.3
       },
       "materials": [
-        {"id": "Iron6", "count": 3},
-        {"id": "Iron5", "count": 1}
+        {
+          "id": "Iron6",
+          "count": 3
+        },
+        {
+          "id": "Iron5",
+          "count": 1
+        }
       ]
     },
     {
@@ -118,8 +136,14 @@
         "damage_factor": 1.4
       },
       "materials": [
-        {"id": "Iron5", "count": 3},
-        {"id": "Iron4", "count": 2}
+        {
+          "id": "Iron5",
+          "count": 3
+        },
+        {
+          "id": "Iron4",
+          "count": 2
+        }
       ]
     },
     {
@@ -131,14 +155,17 @@
       "name_ru": "Классическая крестовина клыча с ромбовидным щитком",
       "tier": 4,
       "culture": "Culture.aserai",
-      "length_cm": 1.4,
+      "length_cm": 0.6,
       "weight_kg": 0.14,
       "full_scale": false,
       "piece_offset_cm": 0.0,
       "physics_material": "metal_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Iron4", "count": 1}
+        {
+          "id": "Iron4",
+          "count": 1
+        }
       ]
     },
     {
@@ -150,14 +177,17 @@
       "name_ru": "Укороченная крестовина клыча с «копытцами»",
       "tier": 2,
       "culture": "Culture.khuzait",
-      "length_cm": 1.3,
+      "length_cm": 0.6,
       "weight_kg": 0.12,
       "full_scale": false,
       "piece_offset_cm": 0.0,
       "physics_material": "metal_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Iron2", "count": 1}
+        {
+          "id": "Iron2",
+          "count": 1
+        }
       ]
     },
     {
@@ -169,14 +199,17 @@
       "name_ru": "Богатая крестовина клыча с длинными лангетами",
       "tier": 6,
       "culture": "Culture.aserai",
-      "length_cm": 1.6,
+      "length_cm": 0.6,
       "weight_kg": 0.17,
       "full_scale": false,
       "piece_offset_cm": 0.0,
       "physics_material": "metal_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Iron5", "count": 2}
+        {
+          "id": "Iron5",
+          "count": 2
+        }
       ]
     },
     {
@@ -195,8 +228,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Wood", "count": 1},
-        {"id": "Iron3", "count": 1}
+        {
+          "id": "Wood",
+          "count": 1
+        },
+        {
+          "id": "Iron3",
+          "count": 1
+        }
       ]
     },
     {
@@ -215,8 +254,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Wood", "count": 1},
-        {"id": "Iron4", "count": 1}
+        {
+          "id": "Wood",
+          "count": 1
+        },
+        {
+          "id": "Iron4",
+          "count": 1
+        }
       ]
     },
     {
@@ -235,8 +280,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Wood", "count": 1},
-        {"id": "Iron2", "count": 1}
+        {
+          "id": "Wood",
+          "count": 1
+        },
+        {
+          "id": "Iron2",
+          "count": 1
+        }
       ]
     },
     {
@@ -255,7 +306,10 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Iron3", "count": 1}
+        {
+          "id": "Iron3",
+          "count": 1
+        }
       ]
     },
     {
@@ -274,15 +328,18 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_sword_one_handed",
       "materials": [
-        {"id": "Iron4", "count": 1}
+        {
+          "id": "Iron4",
+          "count": 1
+        }
       ]
     }
   ],
   "items": [
     {
       "id": "ta_kilij_item_01",
-      "name_en": "Frontier Scout's Kilij",
-      "name_ru": "Клыч пограничного разведчика",
+      "name_en": "Kilij",
+      "name_ru": "Килич",
       "crafting_template": "OneHandedSword",
       "culture": "Culture.khuzait",
       "modifier_group": "sword",
@@ -291,7 +348,8 @@
         "Guard": "ta_kilij_guard_02",
         "Handle": "ta_kilij_handle_03",
         "Pommel": "ta_kilij_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_kilij_item_02",

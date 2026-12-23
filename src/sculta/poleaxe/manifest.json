@@ -25,9 +25,14 @@
         "damage_type": "Pierce",
         "damage_factor": 2.9
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron5", "count": 3}
+        {
+          "id": "Iron5",
+          "count": 3
+        }
       ]
     },
     {
@@ -53,9 +58,14 @@
         "damage_type": "Pierce",
         "damage_factor": 3.2
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron5", "count": 4}
+        {
+          "id": "Iron5",
+          "count": 4
+        }
       ]
     },
     {
@@ -81,9 +91,14 @@
         "damage_type": "Pierce",
         "damage_factor": 2.6
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron4", "count": 3}
+        {
+          "id": "Iron4",
+          "count": 3
+        }
       ]
     },
     {
@@ -109,9 +124,14 @@
         "damage_type": "Pierce",
         "damage_factor": 3.3
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron6", "count": 4}
+        {
+          "id": "Iron6",
+          "count": 4
+        }
       ]
     },
     {
@@ -130,8 +150,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Wood", "count": 2},
-        {"id": "Iron4", "count": 1}
+        {
+          "id": "Wood",
+          "count": 2
+        },
+        {
+          "id": "Iron4",
+          "count": 1
+        }
       ]
     },
     {
@@ -150,8 +176,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Wood", "count": 2},
-        {"id": "Iron5", "count": 2}
+        {
+          "id": "Wood",
+          "count": 2
+        },
+        {
+          "id": "Iron5",
+          "count": 2
+        }
       ]
     },
     {
@@ -170,8 +202,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Wood", "count": 2},
-        {"id": "Iron4", "count": 2}
+        {
+          "id": "Wood",
+          "count": 2
+        },
+        {
+          "id": "Iron4",
+          "count": 2
+        }
       ]
     },
     {
@@ -190,7 +228,10 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Iron4", "count": 1}
+        {
+          "id": "Iron4",
+          "count": 1
+        }
       ]
     },
     {
@@ -209,15 +250,18 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Iron4", "count": 1}
+        {
+          "id": "Iron4",
+          "count": 1
+        }
       ]
     }
   ],
   "items": [
     {
       "id": "ta_poleaxe_item_01",
-      "name_en": "Vlandian Knight's Poleaxe",
-      "name_ru": "Вландийский рыцарский полэкс",
+      "name_en": "Trebuchet",
+      "name_ru": "Требушет",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.vlandia",
       "modifier_group": "polearm",
@@ -225,7 +269,8 @@
         "Blade": "ta_poleaxe_blade_01",
         "Handle": "ta_poleaxe_handle_01",
         "Pommel": "ta_poleaxe_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_poleaxe_item_02",

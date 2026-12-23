@@ -23,7 +23,10 @@
       },
       "excluded_features": "thrust",
       "materials": [
-        {"id": "Iron3", "count": 2}
+        {
+          "id": "Iron3",
+          "count": 2
+        }
       ]
     },
     {
@@ -49,9 +52,14 @@
         "damage_type": "Pierce",
         "damage_factor": 1.6
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron4", "count": 3}
+        {
+          "id": "Iron4",
+          "count": 3
+        }
       ]
     },
     {
@@ -75,7 +83,10 @@
       },
       "excluded_features": "thrust",
       "materials": [
-        {"id": "Iron4", "count": 2}
+        {
+          "id": "Iron4",
+          "count": 2
+        }
       ]
     },
     {
@@ -98,9 +109,14 @@
         "damage_factor": 3.3
       },
       "excluded_features": "thrust",
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron2", "count": 2}
+        {
+          "id": "Iron2",
+          "count": 2
+        }
       ]
     },
     {
@@ -126,9 +142,14 @@
         "damage_type": "Pierce",
         "damage_factor": 2.1
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron6", "count": 3}
+        {
+          "id": "Iron6",
+          "count": 3
+        }
       ]
     },
     {
@@ -147,7 +168,10 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_mace_a",
       "materials": [
-        {"id": "Iron4", "count": 2}
+        {
+          "id": "Iron4",
+          "count": 2
+        }
       ]
     },
     {
@@ -166,8 +190,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_mace_a",
       "materials": [
-        {"id": "Wood", "count": 1},
-        {"id": "Iron2", "count": 1}
+        {
+          "id": "Wood",
+          "count": 1
+        },
+        {
+          "id": "Iron2",
+          "count": 1
+        }
       ]
     },
     {
@@ -186,7 +216,10 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_mace_a",
       "materials": [
-        {"id": "Iron5", "count": 2}
+        {
+          "id": "Iron5",
+          "count": 2
+        }
       ]
     },
     {
@@ -205,7 +238,10 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_mace_a",
       "materials": [
-        {"id": "Iron3", "count": 1}
+        {
+          "id": "Iron3",
+          "count": 1
+        }
       ]
     },
     {
@@ -218,21 +254,24 @@
       "tier": 5,
       "culture": "Culture.vlandia",
       "length_cm": 5.8,
-      "weight_kg": 0.20,
+      "weight_kg": 0.2,
       "full_scale": true,
       "piece_offset_cm": 0.0,
       "physics_material": "metal_weapon",
       "body_name": "bo_mace_a",
       "materials": [
-        {"id": "Iron4", "count": 1}
+        {
+          "id": "Iron4",
+          "count": 1
+        }
       ]
     }
   ],
   "items": [
     {
       "id": "ta_flanged_mace_item_01",
-      "name_en": "Imperial Footman's Heavy Flanged Mace",
-      "name_ru": "Имперская пехотная тяжёлая булава-пернач",
+      "name_en": "Thunder Flange",
+      "name_ru": "Шестопёр Грома",
       "crafting_template": "Mace",
       "culture": "Culture.empire",
       "modifier_group": "mace",
@@ -240,7 +279,8 @@
         "Blade": "ta_flanged_mace_blade_04",
         "Handle": "ta_flanged_mace_handle_02",
         "Pommel": "ta_flanged_mace_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_flanged_mace_item_02",

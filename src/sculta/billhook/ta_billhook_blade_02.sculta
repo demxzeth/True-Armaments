@@ -63,8 +63,9 @@ _body = loft([
   (0.345, ron_sec(-0.004, 0.036, 0.076, 0.0044, 0.0034))
 ])
 
-# Graceful downward-curving Roncone hook (+Y)
+# Graceful downward-curving Roncone hook (+Y) sweeping smoothly out of blade body
 _hook = loft([
+  (0.002, ron_sec(-0.008,  0.004, 0.022, 0.0044, 0.0034)),
   (0.038, ron_sec(-0.026, -0.006, 0.014, 0.0044, 0.0034)),
   (0.068, ron_sec(-0.036, -0.014, 0.008, 0.0042, 0.0032)),
   (0.098, ron_sec(-0.032, -0.010, 0.012, 0.0036, 0.0026)),
@@ -81,14 +82,14 @@ _fluke = loft([
   (0.112, dia4(0.0008, 0.0011))
 ]) | rot(90, 0, 0) | move(0.0, 0.0, 0.218)
 
-# Tall slender four-sided Italian thrusting spire (z = 0.305 .. 0.640)
+# Tall slender four-sided Italian thrusting spire (z = 0.305 .. 0.640, flush with -0.009 spine)
 _spire = loft([
-  (0.305, dia4(0.0065, 0.0140, -0.002)),
-  (0.370, dia4(0.0058, 0.0110, -0.002)),
-  (0.450, dia4(0.0046, 0.0082, -0.001)),
-  (0.530, dia4(0.0032, 0.0056,  0.000)),
-  (0.595, dia4(0.0018, 0.0030,  0.000)),
-  (0.640, dia4(0.0006, 0.0009,  0.000))
+  (0.305, dia4(0.0046, 0.0110,  0.0020)),
+  (0.370, dia4(0.0044, 0.0095,  0.0045)),
+  (0.450, dia4(0.0038, 0.0074,  0.0040)),
+  (0.530, dia4(0.0028, 0.0052,  0.0030)),
+  (0.595, dia4(0.0016, 0.0028,  0.0020)),
+  (0.640, dia4(0.0006, 0.0009,  0.0010))
 ])
 
 ta_billhook_blade_02 = _sock | add(_ring_lo) | add(_ring_hi)

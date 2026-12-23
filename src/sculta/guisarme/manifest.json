@@ -25,9 +25,14 @@
         "damage_type": "Pierce",
         "damage_factor": 3.5
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron4", "count": 3}
+        {
+          "id": "Iron4",
+          "count": 3
+        }
       ]
     },
     {
@@ -53,9 +58,14 @@
         "damage_type": "Pierce",
         "damage_factor": 4.1
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron6", "count": 4}
+        {
+          "id": "Iron6",
+          "count": 4
+        }
       ]
     },
     {
@@ -81,9 +91,14 @@
         "damage_type": "Pierce",
         "damage_factor": 3.6
       },
-      "flags": ["BonusAgainstShield"],
+      "flags": [
+        "BonusAgainstShield"
+      ],
       "materials": [
-        {"id": "Iron5", "count": 4}
+        {
+          "id": "Iron5",
+          "count": 4
+        }
       ]
     },
     {
@@ -110,7 +125,10 @@
         "damage_factor": 2.9
       },
       "materials": [
-        {"id": "Iron2", "count": 3}
+        {
+          "id": "Iron2",
+          "count": 3
+        }
       ]
     },
     {
@@ -129,7 +147,10 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Wood", "count": 2}
+        {
+          "id": "Wood",
+          "count": 2
+        }
       ]
     },
     {
@@ -148,8 +169,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Wood", "count": 2},
-        {"id": "Iron4", "count": 2}
+        {
+          "id": "Wood",
+          "count": 2
+        },
+        {
+          "id": "Iron4",
+          "count": 2
+        }
       ]
     },
     {
@@ -168,8 +195,14 @@
       "physics_material": "wood_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Wood", "count": 2},
-        {"id": "Iron3", "count": 1}
+        {
+          "id": "Wood",
+          "count": 2
+        },
+        {
+          "id": "Iron3",
+          "count": 1
+        }
       ]
     },
     {
@@ -188,7 +221,10 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Iron3", "count": 1}
+        {
+          "id": "Iron3",
+          "count": 1
+        }
       ]
     },
     {
@@ -207,15 +243,18 @@
       "physics_material": "metal_weapon",
       "body_name": "bo_spear_b",
       "materials": [
-        {"id": "Iron5", "count": 1}
+        {
+          "id": "Iron5",
+          "count": 1
+        }
       ]
     }
   ],
   "items": [
     {
       "id": "ta_guisarme_item_01",
-      "name_en": "Levy Infantry Guisarme",
-      "name_ru": "Ополченская пехотная гвизарма",
+      "name_en": "Bonebreaker",
+      "name_ru": "Костолом",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.vlandia",
       "modifier_group": "polearm",
@@ -223,7 +262,8 @@
         "Blade": "ta_guisarme_blade_04",
         "Handle": "ta_guisarme_handle_01",
         "Pommel": "ta_guisarme_pommel_01"
-      }
+      },
+      "is_merchandise": true
     },
     {
       "id": "ta_guisarme_item_02",

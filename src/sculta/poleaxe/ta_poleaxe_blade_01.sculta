@@ -68,12 +68,13 @@ _axe_raw = loft([
   (0.123, axe_sec(0.0005, -0.074,  0.070))
 ]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.036)
 
-# Decorative quatrefoil piercing in axe blade
+# Decorative quatrefoil piercing in axe blade (with center bore so no steel island remains)
 _q_c = cyl(0.0042, 0.040, segs=12) | rot(0, 90, 0)
 _quatrefoil = (_q_c | move(0.0, 0.078, 0.041))
   | add(_q_c | move(0.0, 0.078, 0.031))
   | add(_q_c | move(0.0, 0.083, 0.036))
   | add(_q_c | move(0.0, 0.073, 0.036))
+  | add(_q_c | move(0.0, 0.078, 0.036))
 _axe = _axe_raw | cut(_quatrefoil)
 
 # Rear 4-pronged armor-crushing hammer facing -Y

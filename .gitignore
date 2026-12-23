@@ -21,7 +21,9 @@ previews/
 *.log
 *.bak
 Modules/TrueArmaments/AssetSources/_import_all/
+Modules/TrueArmaments/AssetSources/_reimport_*/
 Modules/TrueArmaments/AssetSources/all_textures/
+Modules/TrueArmaments/AssetSources/weapons/
 
 # Heavy intermediate 3D / Modding Kit caches (keep final AssetPackages and source scripts)
 *.blend1

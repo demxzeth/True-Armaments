@@ -13,7 +13,7 @@
     <string id="ta_bardiche_handle_03" text="Iron-Banded Dark Oak Shaft"/>
     <string id="ta_bardiche_pommel_01" text="Conical Iron Butt-Spike"/>
     <string id="ta_bardiche_pommel_02" text="Faceted Steel Butt-Cap"/>
-    <string id="ta_bardiche_item_01" text="Militia Ash Bardiche"/>
+    <string id="ta_bardiche_item_01" text="Druzhina Bardiche"/>
     <string id="ta_bardiche_item_02" text="Frontier Levy Bardiche"/>
     <string id="ta_bardiche_item_03" text="Streltsy Garrison Bardiche"/>
     <string id="ta_bardiche_item_04" text="Town Watch Crescent Bardiche"/>
@@ -46,7 +46,7 @@
     <string id="ta_billhook_handle_03" text="Guard Leather-Wrapped Iron-Ringed Shaft"/>
     <string id="ta_billhook_pommel_01" text="Conical Iron Butt Spike"/>
     <string id="ta_billhook_pommel_02" text="Flat Iron Butt-Cap Ferrule"/>
-    <string id="ta_billhook_item_01" text="Militia Ash Billhook"/>
+    <string id="ta_billhook_item_01" text="Rider Bane"/>
     <string id="ta_billhook_item_02" text="Yeoman Spiked Billhook"/>
     <string id="ta_billhook_item_03" text="Vlandian Footman Bill"/>
     <string id="ta_billhook_item_04" text="Vlandian Sergeant War Bill"/>
@@ -79,7 +79,7 @@
     <string id="ta_dane_axe_handle_03" text="Combat Ash Shaft with Leather Grip Wrap"/>
     <string id="ta_dane_axe_pommel_01" text="Conical Iron Butt-Spike"/>
     <string id="ta_dane_axe_pommel_02" text="Reinforced Flat Iron Butt-Cap"/>
-    <string id="ta_dane_axe_item_01" text="Sturgian Levy Dane Axe"/>
+    <string id="ta_dane_axe_item_01" text="Northern Reaper"/>
     <string id="ta_dane_axe_item_02" text="Northman Ash Broadaxe"/>
     <string id="ta_dane_axe_item_03" text="Shieldwall Skirmisher Dane Axe"/>
     <string id="ta_dane_axe_item_04" text="Raider Wrapped Dane Axe"/>
@@ -115,7 +115,7 @@
     <string id="ta_falchion_handle_03" text="Riveted Messer Scale Grip"/>
     <string id="ta_falchion_pommel_01" text="Chamfered Wheel Disc Pommel"/>
     <string id="ta_falchion_pommel_02" text="Faceted Fishtail Beak Pommel"/>
-    <string id="ta_falchion_item_01" text="Levy Footman's Cleaver Falchion"/>
+    <string id="ta_falchion_item_01" text="Butcher Edge"/>
     <string id="ta_falchion_item_02" text="Highland Skirmisher's Cleaver"/>
     <string id="ta_falchion_item_03" text="Vlandian Crossbowman's Sidearm Falchion"/>
     <string id="ta_falchion_item_04" text="Conyers Man-at-Arms Falchion"/>
@@ -149,7 +149,7 @@
     <string id="ta_flanged_mace_handle_03" text="Twisted Fluted Steel Mace Shaft"/>
     <string id="ta_flanged_mace_pommel_01" text="Faceted Pear Pommel with Lanyard Ring"/>
     <string id="ta_flanged_mace_pommel_02" text="Conical Spiked Mace Pommel"/>
-    <string id="ta_flanged_mace_item_01" text="Imperial Footman's Heavy Flanged Mace"/>
+    <string id="ta_flanged_mace_item_01" text="Thunder Flange"/>
     <string id="ta_flanged_mace_item_02" text="Legionary Breacher's Spiked Mace"/>
     <string id="ta_flanged_mace_item_03" text="Imperial Officer's Compact Mace"/>
     <string id="ta_flanged_mace_item_04" text="Cataphract's Heavy Iron Mace"/>
@@ -182,7 +182,7 @@
     <string id="ta_glaive_handle_03" text="Combat Glaive Shaft with Leather Grips"/>
     <string id="ta_glaive_pommel_01" text="Conical Iron Glaive Butt-Spike"/>
     <string id="ta_glaive_pommel_02" text="Faceted Steel Glaive Butt-Socket"/>
-    <string id="ta_glaive_item_01" text="Levy Cleaver Glaive"/>
+    <string id="ta_glaive_item_01" text="Cleavewind"/>
     <string id="ta_glaive_item_02" text="Highland War Cleaver Glaive"/>
     <string id="ta_glaive_item_03" text="Breach-Knife Polearm"/>
     <string id="ta_glaive_item_04" text="Battanian Vanguard Cleaver Glaive"/>
@@ -215,7 +215,7 @@
     <string id="ta_guisarme_handle_03" text="Leather-Bound Hooped Guisarme Shaft"/>
     <string id="ta_guisarme_pommel_01" text="Conical Iron Butt-Spike"/>
     <string id="ta_guisarme_pommel_02" text="Faceted Octagonal Butt-Cap"/>
-    <string id="ta_guisarme_item_01" text="Levy Infantry Guisarme"/>
+    <string id="ta_guisarme_item_01" text="Bonebreaker"/>
     <string id="ta_guisarme_item_02" text="Highland Watch Guisarme"/>
     <string id="ta_guisarme_item_03" text="Skirmisher's Hooped Guisarme"/>
     <string id="ta_guisarme_item_04" text="Forest Warden's Guisarme"/>
@@ -248,7 +248,7 @@
     <string id="ta_halberd_handle_03" text="Reinforced Leather-Gripped Halberd Shaft"/>
     <string id="ta_halberd_pommel_01" text="Conical Iron Halberd Butt-Spike"/>
     <string id="ta_halberd_pommel_02" text="Heavy Faceted Steel Butt-Cap"/>
-    <string id="ta_halberd_item_01" text="Canton Militia Swiss Halberd"/>
+    <string id="ta_halberd_item_01" text="Bastion Warden"/>
     <string id="ta_halberd_item_02" text="Vlandian Town Watch Halberd"/>
     <string id="ta_halberd_item_03" text="Long-Shafted Alpine Pike-Halberd"/>
     <string id="ta_halberd_item_04" text="Northern Garrison Slanted Halberd"/>
@@ -284,7 +284,7 @@
     <string id="ta_kilij_handle_03" text="Ribbed Leather Cavalry Kilij Handle"/>
     <string id="ta_kilij_pommel_01" text="Riveted Lanyard Kilij Buttcap"/>
     <string id="ta_kilij_pommel_02" text="Faceted Ottoman Cap Pommel"/>
-    <string id="ta_kilij_item_01" text="Frontier Scout's Kilij"/>
+    <string id="ta_kilij_item_01" text="Kilij"/>
     <string id="ta_kilij_item_02" text="Desert Raider's Early Kilij"/>
     <string id="ta_kilij_item_03" text="Imperial Auxiliary Sabre-Kilij"/>
     <string id="ta_kilij_item_04" text="Steppe Rider's Curved Kilij"/>
@@ -317,7 +317,7 @@
     <string id="ta_poleaxe_handle_03" text="Steel-Banded Reinforced Poleaxe Shaft"/>
     <string id="ta_poleaxe_pommel_01" text="Faceted Conical Butt-Spike"/>
     <string id="ta_poleaxe_pommel_02" text="Heavy Steel Butt-Cap with Knob"/>
-    <string id="ta_poleaxe_item_01" text="Vlandian Knight's Poleaxe"/>
+    <string id="ta_poleaxe_item_01" text="Trebuchet"/>
     <string id="ta_poleaxe_item_02" text="Vlandian Sergeant's Poleaxe"/>
     <string id="ta_poleaxe_item_03" text="Vlandian Rondel-Guard Poleaxe"/>
     <string id="ta_poleaxe_item_04" text="Vlandian Duelist's Poleaxe"/>
@@ -353,7 +353,7 @@
     <string id="ta_shamshir_handle_03" text="Royal Faceted Pale-Wood Shamshir Handle"/>
     <string id="ta_shamshir_pommel_01" text="Riveted Metal Beak Buttcap"/>
     <string id="ta_shamshir_pommel_02" text="Faceted Persian Cap Pommel"/>
-    <string id="ta_shamshir_item_01" text="Steppe Rider Shamshir"/>
+    <string id="ta_shamshir_item_01" text="Burr"/>
     <string id="ta_shamshir_item_02" text="Desert Outrider Shamshir"/>
     <string id="ta_shamshir_item_03" text="Khuzait Light Horseman Shamshir"/>
     <string id="ta_shamshir_item_04" text="Caravan Guard Shamshir"/>
@@ -386,7 +386,7 @@
     <string id="ta_warhammer_handle_03" text="Two-Handed Oak Polehammer Haft"/>
     <string id="ta_warhammer_pommel_01" text="Flat Steel Butt-Cap with Button"/>
     <string id="ta_warhammer_pommel_02" text="Conical Spiked Butt-Ferrule"/>
-    <string id="ta_warhammer_item_01" text="Footman's Compact Warhammer"/>
+    <string id="ta_warhammer_item_01" text="Ironclad"/>
     <string id="ta_warhammer_item_02" text="Imperial Horseman's Warhammer"/>
     <string id="ta_warhammer_item_03" text="Cataphract's Spiked Warhammer"/>
     <string id="ta_warhammer_item_04" text="Legionary Trench Hammer"/>
@@ -426,7 +426,7 @@
     <string id="ta_zweihander_item_04" text="Vlandian Captain's S-Guard Zweihander"/>
     <string id="ta_zweihander_item_05" text="Imperial Vanguard Zweihander"/>
     <string id="ta_zweihander_item_06" text="Imperial Standard-Bearer's Greatsword"/>
-    <string id="ta_zweihander_item_07" text="Masterwork Landsknecht Flamberge"/>
+    <string id="ta_zweihander_item_07" text="Flagship"/>
     <string id="ta_zweihander_item_08" text="Palatine Guard Flamberge"/>
     <string id="ta_zweihander_item_09" text="Battlefield Flammenschwert"/>
     <string id="ta_zweihander_item_10" text="Baron's Heavy Flamberge"/>
