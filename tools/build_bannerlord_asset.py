@@ -146,19 +146,23 @@ def build_procedural_material(mat):
         nt.links.new(bump.outputs["Normal"], bsdf.inputs["Normal"])
 
     else:
-        # Forged medieval steel (default)
-        mapping.inputs["Scale"].default_value = (14.0, 14.0, 14.0)
+        # Forged medieval steel with dark scale in crevices & worn bright edges
+        mapping.inputs["Scale"].default_value = (18.0, 18.0, 18.0)
 
         noise_hammer = nt.nodes.new("ShaderNodeTexNoise")
-        noise_hammer.inputs["Scale"].default_value = 7.5
-        noise_hammer.inputs["Detail"].default_value = 10.0
-        noise_hammer.inputs["Roughness"].default_value = 0.6
+        noise_hammer.inputs["Scale"].default_value = 9.0
+        noise_hammer.inputs["Detail"].default_value = 12.0
+        noise_hammer.inputs["Roughness"].default_value = 0.65
         nt.links.new(mapping.outputs["Vector"], noise_hammer.inputs["Vector"])
 
         noise_fine = nt.nodes.new("ShaderNodeTexNoise")
-        noise_fine.inputs["Scale"].default_value = 32.0
-        noise_fine.inputs["Detail"].default_value = 6.0
+        noise_fine.inputs["Scale"].default_value = 48.0
+        noise_fine.inputs["Detail"].default_value = 8.0
         nt.links.new(mapping.outputs["Vector"], noise_fine.inputs["Vector"])
+
+        ao_node = nt.nodes.new("ShaderNodeAmbientOcclusion")
+        ao_node.samples = 8
+        ao_node.inputs["Distance"].default_value = 0.035
 
         mix_fac = nt.nodes.new("ShaderNodeMix")
         mix_fac.data_type = "FLOAT"
@@ -167,23 +171,30 @@ def build_procedural_material(mat):
         nt.links.new(noise_fine.outputs["Fac"], mix_fac.inputs["B"])
 
         ramp = nt.nodes.new("ShaderNodeValToRGB")
-        # Bright neutral forged steel albedo (never black for metals in PBR!)
-        ramp.color_ramp.elements[0].color = (0.34, 0.35, 0.38, 1.0)
-        ramp.color_ramp.elements[1].color = (0.64, 0.66, 0.69, 1.0)
+        ramp.color_ramp.elements[0].color = (0.26, 0.27, 0.30, 1.0)
+        ramp.color_ramp.elements[1].color = (0.68, 0.70, 0.74, 1.0)
         nt.links.new(mix_fac.outputs["Result"], ramp.inputs["Fac"])
-        nt.links.new(ramp.outputs["Color"], bsdf.inputs["Base Color"])
+
+        # Multiply slight forge-scale darkening into crevices
+        mix_ao = nt.nodes.new("ShaderNodeMix")
+        mix_ao.data_type = "RGBA"
+        mix_ao.blend_type = "MULTIPLY"
+        mix_ao.inputs["Factor"].default_value = 0.55
+        nt.links.new(ramp.outputs["Color"], mix_ao.inputs["A"])
+        nt.links.new(ao_node.outputs["Color"], mix_ao.inputs["B"])
+        nt.links.new(mix_ao.outputs["Result"], bsdf.inputs["Base Color"])
 
         rough_map = nt.nodes.new("ShaderNodeMapRange")
-        rough_map.inputs["To Min"].default_value = 0.24
-        rough_map.inputs["To Max"].default_value = 0.44
+        rough_map.inputs["To Min"].default_value = 0.22
+        rough_map.inputs["To Max"].default_value = 0.45
         nt.links.new(mix_fac.outputs["Result"], rough_map.inputs["Value"])
         nt.links.new(rough_map.outputs["Result"], bsdf.inputs["Roughness"])
 
-        bsdf.inputs["Metallic"].default_value = 0.92
+        bsdf.inputs["Metallic"].default_value = 0.93
 
         bump = nt.nodes.new("ShaderNodeBump")
-        bump.inputs["Strength"].default_value = 0.12
-        bump.inputs["Distance"].default_value = 0.0015
+        bump.inputs["Strength"].default_value = 0.22
+        bump.inputs["Distance"].default_value = 0.002
         nt.links.new(mix_fac.outputs["Result"], bump.inputs["Height"])
         nt.links.new(bump.outputs["Normal"], bsdf.inputs["Normal"])
 
@@ -371,10 +382,19 @@ def main():
     bpy.ops.mesh.normals_make_consistent(inside=False)
     bpy.ops.uv.smart_project(
         angle_limit=math.radians(66.0),
-        island_margin=0.02,
+        island_margin=0.015,
         correct_aspect=True,
     )
     bpy.ops.object.mode_set(mode="OBJECT")
+
+    # Smooth shading by angle (38 deg) so forged rounds/collars/beaks look sleek while sharp edges stay crisp!
+    bpy.ops.object.select_all(action="DESELECT")
+    obj.select_set(True)
+    bpy.context.view_layer.objects.active = obj
+    try:
+        bpy.ops.object.shade_smooth_by_angle(angle=math.radians(38.0))
+    except Exception:
+        bpy.ops.object.shade_smooth()
 
     # Upgrade materials to procedural PBR for baking
     if len(obj.material_slots) == 0:

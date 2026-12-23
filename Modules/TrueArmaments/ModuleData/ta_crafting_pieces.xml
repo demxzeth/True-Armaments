@@ -10,8 +10,8 @@
     piece_type="Blade"
     mesh="ta_warhammer_1h_head"
     culture="Culture.vlandia"
-    length="8.0"
-    weight="0.92"
+    length="6.5"
+    weight="0.95"
     full_scale="true"
     excluded_item_usage_features="thrust">
     <BuildData previous_piece_offset="0" />
@@ -33,10 +33,10 @@
     piece_type="Handle"
     mesh="ta_warhammer_1h_handle"
     culture="Culture.vlandia"
-    length="62.0"
-    weight="0.52"
+    length="82.0"
+    weight="0.58"
     CraftingCost="75">
-    <BuildData piece_offset="17.0" next_piece_offset="0" previous_piece_offset="0" />
+    <BuildData piece_offset="24.0" next_piece_offset="0" previous_piece_offset="0" />
     <Materials>
       <Material id="Wood" count="1" />
       <Material id="Iron4" count="1" />
@@ -50,8 +50,8 @@
     piece_type="Pommel"
     mesh="ta_warhammer_1h_pommel"
     culture="Culture.vlandia"
-    length="4.0"
-    weight="0.18"
+    length="2.5"
+    weight="0.14"
     full_scale="true">
     <BuildData next_piece_offset="0" />
     <Materials>
@@ -69,8 +69,8 @@
     piece_type="Blade"
     mesh="ta_warhammer_2h_head"
     culture="Culture.vlandia"
-    length="24.0"
-    weight="1.35"
+    length="27.0"
+    weight="1.38"
     full_scale="true">
     <BuildData previous_piece_offset="0" />
     <BladeData

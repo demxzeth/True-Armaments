@@ -16,6 +16,7 @@ venv/
 build/
 dist/
 tmp/
+previews/
 *.tmp
 *.log
 *.bak
