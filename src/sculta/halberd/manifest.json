@@ -333,8 +333,8 @@
     },
     {
       "id": "ta_halberd_item_07",
-      "name_en": "Halberd",
-      "name_ru": "Алебарда",
+      "name_en": "Infantry Halberd",
+      "name_ru": "Пехотная алебарда",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.vlandia",
       "modifier_group": "polearm",

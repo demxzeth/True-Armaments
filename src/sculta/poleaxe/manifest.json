@@ -339,8 +339,8 @@
     },
     {
       "id": "ta_poleaxe_item_07",
-      "name_en": "Poleaxe",
-      "name_ru": "Полэкс",
+      "name_en": "Knightly Poleaxe",
+      "name_ru": "Рыцарский полэкс",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.vlandia",
       "modifier_group": "polearm",

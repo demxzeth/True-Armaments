@@ -271,8 +271,8 @@
     },
     {
       "id": "ta_bardiche_item_03",
-      "name_en": "Bardiche",
-      "name_ru": "Бердыш",
+      "name_en": "Northern Bardiche",
+      "name_ru": "Северный бердыш",
       "crafting_template": "TwoHandedAxe",
       "culture": "Culture.sturgia",
       "modifier_group": "axe",

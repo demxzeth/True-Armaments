@@ -423,8 +423,8 @@
     },
     {
       "id": "ta_falchion_item_07",
-      "name_en": "Falchion",
-      "name_ru": "Фальшион",
+      "name_en": "War Falchion",
+      "name_ru": "Боевой фальшион",
       "crafting_template": "OneHandedSword",
       "culture": "Culture.battania",
       "modifier_group": "sword",

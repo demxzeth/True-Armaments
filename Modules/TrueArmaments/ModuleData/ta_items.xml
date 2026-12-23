@@ -7,7 +7,7 @@
       <Piece id="ta_bardiche_pommel_01" Type="Pommel" scale_factor="100"/>
     </Pieces>
   </CraftedItem>
-  <CraftedItem id="ta_bardiche_item_03" name="{=ta_bardiche_item_03}Bardiche" crafting_template="TwoHandedAxe" culture="Culture.sturgia" modifier_group="axe" is_merchandise="true">
+  <CraftedItem id="ta_bardiche_item_03" name="{=ta_bardiche_item_03}Northern Bardiche" crafting_template="TwoHandedAxe" culture="Culture.sturgia" modifier_group="axe" is_merchandise="true">
     <Pieces>
       <Piece id="ta_bardiche_blade_01" Type="Blade" scale_factor="100"/>
       <Piece id="ta_bardiche_handle_01" Type="Handle" scale_factor="100"/>
@@ -50,7 +50,7 @@
       <Piece id="ta_falchion_pommel_01" Type="Pommel" scale_factor="100"/>
     </Pieces>
   </CraftedItem>
-  <CraftedItem id="ta_falchion_item_07" name="{=ta_falchion_item_07}Falchion" crafting_template="OneHandedSword" culture="Culture.battania" modifier_group="sword" is_merchandise="true">
+  <CraftedItem id="ta_falchion_item_07" name="{=ta_falchion_item_07}War Falchion" crafting_template="OneHandedSword" culture="Culture.battania" modifier_group="sword" is_merchandise="true">
     <Pieces>
       <Piece id="ta_falchion_blade_02" Type="Blade" scale_factor="100"/>
       <Piece id="ta_falchion_guard_01" Type="Guard" scale_factor="100"/>
@@ -79,7 +79,7 @@
       <Piece id="ta_glaive_pommel_01" Type="Pommel" scale_factor="100"/>
     </Pieces>
   </CraftedItem>
-  <CraftedItem id="ta_glaive_item_07" name="{=ta_glaive_item_07}Glaive" crafting_template="TwoHandedPolearm" culture="Culture.vlandia" modifier_group="polearm" is_merchandise="true">
+  <CraftedItem id="ta_glaive_item_07" name="{=ta_glaive_item_07}Guard Glaive" crafting_template="TwoHandedPolearm" culture="Culture.vlandia" modifier_group="polearm" is_merchandise="true">
     <Pieces>
       <Piece id="ta_glaive_blade_01" Type="Blade" scale_factor="100"/>
       <Piece id="ta_glaive_handle_01" Type="Handle" scale_factor="100"/>
@@ -107,7 +107,7 @@
       <Piece id="ta_halberd_pommel_01" Type="Pommel" scale_factor="100"/>
     </Pieces>
   </CraftedItem>
-  <CraftedItem id="ta_halberd_item_07" name="{=ta_halberd_item_07}Halberd" crafting_template="TwoHandedPolearm" culture="Culture.vlandia" modifier_group="polearm" is_merchandise="true">
+  <CraftedItem id="ta_halberd_item_07" name="{=ta_halberd_item_07}Infantry Halberd" crafting_template="TwoHandedPolearm" culture="Culture.vlandia" modifier_group="polearm" is_merchandise="true">
     <Pieces>
       <Piece id="ta_halberd_blade_02" Type="Blade" scale_factor="100"/>
       <Piece id="ta_halberd_handle_01" Type="Handle" scale_factor="100"/>
@@ -122,7 +122,7 @@
       <Piece id="ta_kilij_pommel_01" Type="Pommel" scale_factor="100"/>
     </Pieces>
   </CraftedItem>
-  <CraftedItem id="ta_kilij_item_05" name="{=ta_kilij_item_05}Saber" crafting_template="OneHandedSword" culture="Culture.aserai" modifier_group="sword" is_merchandise="true">
+  <CraftedItem id="ta_kilij_item_05" name="{=ta_kilij_item_05}Curved Saber" crafting_template="OneHandedSword" culture="Culture.aserai" modifier_group="sword" is_merchandise="true">
     <Pieces>
       <Piece id="ta_kilij_blade_01" Type="Blade" scale_factor="100"/>
       <Piece id="ta_kilij_guard_02" Type="Guard" scale_factor="100"/>
@@ -137,7 +137,7 @@
       <Piece id="ta_poleaxe_pommel_01" Type="Pommel" scale_factor="100"/>
     </Pieces>
   </CraftedItem>
-  <CraftedItem id="ta_poleaxe_item_07" name="{=ta_poleaxe_item_07}Poleaxe" crafting_template="TwoHandedPolearm" culture="Culture.vlandia" modifier_group="polearm" is_merchandise="true">
+  <CraftedItem id="ta_poleaxe_item_07" name="{=ta_poleaxe_item_07}Knightly Poleaxe" crafting_template="TwoHandedPolearm" culture="Culture.vlandia" modifier_group="polearm" is_merchandise="true">
     <Pieces>
       <Piece id="ta_poleaxe_blade_02" Type="Blade" scale_factor="100"/>
       <Piece id="ta_poleaxe_handle_01" Type="Handle" scale_factor="100"/>

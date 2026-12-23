@@ -330,8 +330,8 @@
     },
     {
       "id": "ta_glaive_item_07",
-      "name_en": "Glaive",
-      "name_ru": "Глефа",
+      "name_en": "Guard Glaive",
+      "name_ru": "Гвардейская глефа",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.vlandia",
       "modifier_group": "polearm",

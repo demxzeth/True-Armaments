@@ -14,7 +14,7 @@
     <string id="ta_bardiche_pommel_01" text="Conical Iron Butt-Spike"/>
     <string id="ta_bardiche_pommel_02" text="Faceted Steel Butt-Cap"/>
     <string id="ta_bardiche_item_01" text="Druzhinnik"/>
-    <string id="ta_bardiche_item_03" text="Bardiche"/>
+    <string id="ta_bardiche_item_03" text="Northern Bardiche"/>
     <string id="ta_billhook_blade_01" text="Classic English Billhook Head"/>
     <string id="ta_billhook_blade_02" text="Italian Guard Roncone Head"/>
     <string id="ta_billhook_blade_03" text="Infantry Cleaver-Bill Head"/>
@@ -50,7 +50,7 @@
     <string id="ta_falchion_pommel_01" text="Chamfered Wheel Disc Pommel"/>
     <string id="ta_falchion_pommel_02" text="Faceted Fishtail Beak Pommel"/>
     <string id="ta_falchion_item_01" text="Butcher"/>
-    <string id="ta_falchion_item_07" text="Falchion"/>
+    <string id="ta_falchion_item_07" text="War Falchion"/>
     <string id="ta_flanged_mace_blade_01" text="Six-Flanged Gothic Mace Head"/>
     <string id="ta_flanged_mace_blade_02" text="Seven-Flanged Armor-Piercing Head"/>
     <string id="ta_flanged_mace_blade_03" text="Eight-Flanged Eastern Buzdygan Head"/>
@@ -73,7 +73,7 @@
     <string id="ta_glaive_pommel_01" text="Conical Iron Glaive Butt-Spike"/>
     <string id="ta_glaive_pommel_02" text="Faceted Steel Glaive Butt-Socket"/>
     <string id="ta_glaive_item_01" text="Reaver"/>
-    <string id="ta_glaive_item_07" text="Glaive"/>
+    <string id="ta_glaive_item_07" text="Guard Glaive"/>
     <string id="ta_guisarme_blade_01" text="Classical Hooked Guisarme Head"/>
     <string id="ta_guisarme_blade_02" text="Elongated Double-Hooked Guisarme Head"/>
     <string id="ta_guisarme_blade_03" text="Broad Anti-Cavalry Guisarme Head"/>
@@ -95,7 +95,7 @@
     <string id="ta_halberd_pommel_01" text="Conical Iron Halberd Butt-Spike"/>
     <string id="ta_halberd_pommel_02" text="Heavy Faceted Steel Butt-Cap"/>
     <string id="ta_halberd_item_01" text="Bastion"/>
-    <string id="ta_halberd_item_07" text="Halberd"/>
+    <string id="ta_halberd_item_07" text="Infantry Halberd"/>
     <string id="ta_kilij_blade_01" text="Classic Ottoman Kilij Blade"/>
     <string id="ta_kilij_blade_02" text="Early Curved Kilij Blade"/>
     <string id="ta_kilij_blade_03" text="Deeply-Curved Wootz Kilij Blade"/>
@@ -109,7 +109,7 @@
     <string id="ta_kilij_pommel_01" text="Riveted Lanyard Kilij Buttcap"/>
     <string id="ta_kilij_pommel_02" text="Faceted Ottoman Cap Pommel"/>
     <string id="ta_kilij_item_01" text="Kilij"/>
-    <string id="ta_kilij_item_05" text="Saber"/>
+    <string id="ta_kilij_item_05" text="Curved Saber"/>
     <string id="ta_poleaxe_blade_01" text="Classic Knightly Poleaxe Head"/>
     <string id="ta_poleaxe_blade_02" text="Armor-Piercing Bec-de-Corbin Head"/>
     <string id="ta_poleaxe_blade_03" text="Heavy Infantry Poleaxe Head"/>
@@ -120,7 +120,7 @@
     <string id="ta_poleaxe_pommel_01" text="Faceted Conical Butt-Spike"/>
     <string id="ta_poleaxe_pommel_02" text="Heavy Steel Butt-Cap with Knob"/>
     <string id="ta_poleaxe_item_01" text="Trebuchet"/>
-    <string id="ta_poleaxe_item_07" text="Poleaxe"/>
+    <string id="ta_poleaxe_item_07" text="Knightly Poleaxe"/>
     <string id="ta_shamshir_blade_01" text="Classic Persian Shamshir Blade"/>
     <string id="ta_shamshir_blade_02" text="Slender Long Cavalry Shamshir Blade"/>
     <string id="ta_shamshir_blade_03" text="Fullered-Spine Shamshir Blade"/>
