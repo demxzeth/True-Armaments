@@ -1,0 +1,26 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+.vscode/
+.idea/
+
+# Python / Scripts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build / Temp / Previews
+build/
+dist/
+tmp/
+*.tmp
+*.log
+*.bak
+
+# Heavy intermediate 3D / Modding Kit caches (keep final AssetPackages and source scripts)
+*.blend1
+*.blend2
+Modules/TrueArmaments/AssetPackages/*.tmp
