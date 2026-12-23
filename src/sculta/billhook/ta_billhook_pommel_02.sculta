@@ -1,0 +1,32 @@
+# Flat Iron Butt-Cap Ferrule (ta_billhook_pommel_02)
+# Length: 6.0 cm (z from 0.000 down to -0.060), Origin at top joint plane z=0
+# Single material: ta_steel
+
+def oval12(rx, ry) = [
+  (rx * cos(2 * pi * i / 12), ry * sin(2 * pi * i / 12)) for i in range(12)
+]
+
+# Forged cup ferrule with subtle waist and heavy flat-domed iron end-cap
+_cup = loft([
+  (-0.060, oval12(0.0110, 0.0115)),
+  (-0.056, oval12(0.0158, 0.0166)),
+  (-0.048, oval12(0.0176, 0.0184)),
+  (-0.032, oval12(0.0164, 0.0172)),
+  (-0.012, oval12(0.0172, 0.0180)),
+  ( 0.000, oval12(0.0176, 0.0184))
+])
+
+# Forged rim band at upper mouth
+_rim = loft([
+  (-0.012, oval12(0.0173, 0.0181)),
+  (-0.008, oval12(0.0192, 0.0200)),
+  (-0.003, oval12(0.0192, 0.0200)),
+  ( 0.000, oval12(0.0176, 0.0184))
+])
+
+# Two forged side rivets securing the ferrule to the ash shaft
+_riv_l = sphere(0.0032, segs=10, rings=6) | scale(0.55, 1.0, 1.0) | move(-0.0168, 0.0, -0.026)
+_riv_r = sphere(0.0032, segs=10, rings=6) | scale(0.55, 1.0, 1.0) | move( 0.0168, 0.0, -0.026)
+
+ta_billhook_pommel_02 = _cup | add(_rim) | add(_riv_l) | add(_riv_r)
+  | mat("ta_steel", color=(0.48, 0.50, 0.54), metallic=0.89, roughness=0.36)

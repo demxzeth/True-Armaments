@@ -1,0 +1,76 @@
+# Classic Italian Curved Glaive Blade with Parrying Hook (ta_glaive_blade_01)
+# Length: 58.0 cm (z from 0.0 to +0.580), Origin at socket base z=0
+# Cutting edge faces +Y, spine & parrying hook face -Y
+
+def oct_g1(rx, ry, c=0.28) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Single-edged blade cross-section (CCW, 6 pts): flat spine at yb, bevel shoulder at ym, sharp edge at ye
+def g1_sec(yb, ym, ye, tb, tm) = [
+  (-tb, yb), (tb, yb), (tm, ym), (0.0005, ye), (-0.0005, ye), (-tm, ym)
+]
+
+# Conical 8-sided socket with forged transition collar at base of blade
+_sock = loft([
+  (0.000, oct_g1(0.0185, 0.0205, 0.28)),
+  (0.020, oct_g1(0.0176, 0.0195, 0.28)),
+  (0.088, oct_g1(0.0142, 0.0160, 0.28)),
+  (0.098, oct_g1(0.0165, 0.0188, 0.26)),
+  (0.110, oct_g1(0.0165, 0.0188, 0.26)),
+  (0.118, oct_g1(0.0120, 0.0155, 0.26))
+])
+
+# Socket rivets (left and right)
+_riv_r = sphere(0.0032, segs=10, rings=6) | scale(0.55, 1.0, 1.0) | move( 0.0168, 0.0, 0.036)
+_riv_l = sphere(0.0032, segs=10, rings=6) | scale(0.55, 1.0, 1.0) | move(-0.0168, 0.0, 0.036)
+
+# Forged lateral parrying lugs at base of blade (+Y and -Y)
+_lug_fwd = loft([
+  (0.010, oct_g1(0.0046, 0.0062, 0.28)),
+  (0.032, oct_g1(0.0034, 0.0048, 0.28)),
+  (0.056, oct_g1(0.0018, 0.0024, 0.30)),
+  (0.064, oct_g1(0.0008, 0.0010, 0.30))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.122)
+
+_lug_back = loft([
+  (0.010, oct_g1(0.0046, 0.0062, 0.28)),
+  (0.030, oct_g1(0.0034, 0.0048, 0.28)),
+  (0.052, oct_g1(0.0018, 0.0024, 0.30)),
+  (0.060, oct_g1(0.0008, 0.0010, 0.30))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.122)
+
+# Classic Italian curved glaive blade: slight sweep, widening to upper belly, long acute point
+_blade = loft([
+  (0.112, g1_sec(-0.014,  0.004,  0.016, 0.0046, 0.0038)),
+  (0.155, g1_sec(-0.014,  0.012,  0.030, 0.0044, 0.0036)),
+  (0.215, g1_sec(-0.013,  0.018,  0.040, 0.0042, 0.0034)),
+  (0.285, g1_sec(-0.011,  0.024,  0.048, 0.0040, 0.0032)),
+  (0.355, g1_sec(-0.009,  0.028,  0.053, 0.0038, 0.0030)),
+  (0.415, g1_sec(-0.007,  0.026,  0.049, 0.0034, 0.0026)),
+  (0.470, g1_sec(-0.005,  0.018,  0.036, 0.0028, 0.0021)),
+  (0.525, g1_sec(-0.003,  0.010,  0.020, 0.0020, 0.0014)),
+  (0.562, g1_sec(-0.001,  0.003,  0.008, 0.0012, 0.0008)),
+  (0.580, g1_sec(-0.0008,  0.000,  0.001, 0.0005, 0.0004))
+])
+
+# Characteristic slender upward-sweeping parrying hook on the spine (-Y)
+_hook_stem = loft([
+  (0.006, oct_g1(0.0034, 0.0065, 0.28)),
+  (0.024, oct_g1(0.0030, 0.0058, 0.28)),
+  (0.040, oct_g1(0.0028, 0.0052, 0.28))
+]) | rot(90, 0, 0) | move(0.0, -0.008, 0.215)
+
+_hook_prong = loft([
+  (0.210, oct_g1(0.0028, 0.0055, 0.28)),
+  (0.245, oct_g1(0.0025, 0.0048, 0.28)),
+  (0.285, oct_g1(0.0021, 0.0040, 0.28)),
+  (0.320, oct_g1(0.0016, 0.0030, 0.30)),
+  (0.345, oct_g1(0.0009, 0.0015, 0.30))
+]) | rot(-4, 0, 0) | move(0.0, -0.044, 0.0)
+
+ta_glaive_blade_01 = _sock | add(_riv_r) | add(_riv_l)
+  | add(_lug_fwd) | add(_lug_back) | add(_blade)
+  | add(_hook_stem) | add(_hook_prong)
+  | mat("ta_steel", color=(0.60, 0.62, 0.66), metallic=0.92, roughness=0.26)

@@ -1,0 +1,517 @@
+{
+  "category": "bardiche",
+  "crafting_template": "TwoHandedAxe",
+  "pieces": [
+    {
+      "id": "ta_bardiche_blade_01",
+      "type": "Blade",
+      "mesh": "ta_bardiche_blade_01",
+      "sculta_file": "src/sculta/bardiche/ta_bardiche_blade_01.sculta",
+      "name_en": "Streltsy Crescent Bardiche Blade",
+      "name_ru": "Классическое стрелецкое полотно бердыша",
+      "tier": 4,
+      "culture": "Culture.sturgia",
+      "length_cm": 44.0,
+      "weight_kg": 1.35,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_axe_two_handed",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.8
+      },
+      "excluded_features": "thrust",
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron4", "count": 3}
+      ]
+    },
+    {
+      "id": "ta_bardiche_blade_02",
+      "type": "Blade",
+      "mesh": "ta_bardiche_blade_02",
+      "sculta_file": "src/sculta/bardiche/ta_bardiche_blade_02.sculta",
+      "name_en": "Heavy Pierced Streltsy Bardiche Blade",
+      "name_ru": "Тяжёлое прорезное полотно бердыша",
+      "tier": 6,
+      "culture": "Culture.sturgia",
+      "length_cm": 52.0,
+      "weight_kg": 1.65,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_axe_two_handed",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 4.3
+      },
+      "excluded_features": "thrust",
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron6", "count": 4}
+      ]
+    },
+    {
+      "id": "ta_bardiche_blade_03",
+      "type": "Blade",
+      "mesh": "ta_bardiche_blade_03",
+      "sculta_file": "src/sculta/bardiche/ta_bardiche_blade_03.sculta",
+      "name_en": "Compact Frontier Bardiche Blade",
+      "name_ru": "Компактное польско-литовское полотно бердыша",
+      "tier": 3,
+      "culture": "Culture.vlandia",
+      "length_cm": 34.0,
+      "weight_kg": 1.10,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_axe_two_handed",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.4
+      },
+      "excluded_features": "thrust",
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron3", "count": 3}
+      ]
+    },
+    {
+      "id": "ta_bardiche_blade_04",
+      "type": "Blade",
+      "mesh": "ta_bardiche_blade_04",
+      "sculta_file": "src/sculta/bardiche/ta_bardiche_blade_04.sculta",
+      "name_en": "Northern Broad Faceted Bardiche Blade",
+      "name_ru": "Северное широкое полотно бердыша с гранёной косицей",
+      "tier": 5,
+      "culture": "Culture.sturgia",
+      "length_cm": 46.0,
+      "weight_kg": 1.48,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_axe_two_handed",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 4.1
+      },
+      "excluded_features": "thrust",
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron5", "count": 4}
+      ]
+    },
+    {
+      "id": "ta_bardiche_handle_01",
+      "type": "Handle",
+      "mesh": "ta_bardiche_handle_01",
+      "sculta_file": "src/sculta/bardiche/ta_bardiche_handle_01.sculta",
+      "name_en": "Straight Ash Bardiche Shaft",
+      "name_ru": "Прямое ясеневое древко бердыша",
+      "tier": 2,
+      "culture": "Culture.sturgia",
+      "length_cm": 115.0,
+      "weight_kg": 0.75,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_axe_two_handed",
+      "materials": [
+        {"id": "Wood", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_bardiche_handle_02",
+      "type": "Handle",
+      "mesh": "ta_bardiche_handle_02",
+      "sculta_file": "src/sculta/bardiche/ta_bardiche_handle_02.sculta",
+      "name_en": "Curved Streltsy Wrapped Shaft",
+      "name_ru": "Изогнутое стрелецкое древко с кожаной обмоткой",
+      "tier": 4,
+      "culture": "Culture.sturgia",
+      "length_cm": 125.0,
+      "weight_kg": 0.85,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_axe_two_handed",
+      "materials": [
+        {"id": "Wood", "count": 2},
+        {"id": "Iron2", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_bardiche_handle_03",
+      "type": "Handle",
+      "mesh": "ta_bardiche_handle_03",
+      "sculta_file": "src/sculta/bardiche/ta_bardiche_handle_03.sculta",
+      "name_en": "Iron-Banded Dark Oak Shaft",
+      "name_ru": "Усиленное тёмное дубовое древко с хомутами",
+      "tier": 5,
+      "culture": "Culture.vlandia",
+      "length_cm": 110.0,
+      "weight_kg": 1.05,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_axe_two_handed",
+      "materials": [
+        {"id": "Wood", "count": 2},
+        {"id": "Iron4", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_bardiche_pommel_01",
+      "type": "Pommel",
+      "mesh": "ta_bardiche_pommel_01",
+      "sculta_file": "src/sculta/bardiche/ta_bardiche_pommel_01.sculta",
+      "name_en": "Conical Iron Butt-Spike",
+      "name_ru": "Конусный железный подток-сошка",
+      "tier": 3,
+      "culture": "Culture.sturgia",
+      "length_cm": 12.0,
+      "weight_kg": 0.28,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_axe_two_handed",
+      "materials": [
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_bardiche_pommel_02",
+      "type": "Pommel",
+      "mesh": "ta_bardiche_pommel_02",
+      "sculta_file": "src/sculta/bardiche/ta_bardiche_pommel_02.sculta",
+      "name_en": "Faceted Steel Butt-Cap",
+      "name_ru": "Гранёный стальной стакан-подток",
+      "tier": 4,
+      "culture": "Culture.vlandia",
+      "length_cm": 7.5,
+      "weight_kg": 0.22,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_axe_two_handed",
+      "materials": [
+        {"id": "Iron4", "count": 1}
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ta_bardiche_item_01",
+      "name_en": "Militia Ash Bardiche",
+      "name_ru": "Ополченский ясеневый бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.sturgia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_03",
+        "Handle": "ta_bardiche_handle_01",
+        "Pommel": "ta_bardiche_pommel_01"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_02",
+      "name_en": "Frontier Levy Bardiche",
+      "name_ru": "Пограничный ратный бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.vlandia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_03",
+        "Handle": "ta_bardiche_handle_01",
+        "Pommel": "ta_bardiche_pommel_02"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_03",
+      "name_en": "Streltsy Garrison Bardiche",
+      "name_ru": "Стрелецкий гарнизонный бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.sturgia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_01",
+        "Handle": "ta_bardiche_handle_01",
+        "Pommel": "ta_bardiche_pommel_01"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_04",
+      "name_en": "Town Watch Crescent Bardiche",
+      "name_ru": "Городовой полумесячный бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.sturgia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_01",
+        "Handle": "ta_bardiche_handle_01",
+        "Pommel": "ta_bardiche_pommel_02"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_05",
+      "name_en": "Steppe Mercenary Short Bardiche",
+      "name_ru": "Степной наёмнический бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.khuzait",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_03",
+        "Handle": "ta_bardiche_handle_02",
+        "Pommel": "ta_bardiche_pommel_01"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_06",
+      "name_en": "Commonwealth Horseman's Bardiche",
+      "name_ru": "Польско-литовский конный бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.vlandia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_03",
+        "Handle": "ta_bardiche_handle_02",
+        "Pommel": "ta_bardiche_pommel_02"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_07",
+      "name_en": "Classic Streltsy Rest-Bardiche",
+      "name_ru": "Классический стрелецкий бердыш-сошка",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.sturgia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_01",
+        "Handle": "ta_bardiche_handle_02",
+        "Pommel": "ta_bardiche_pommel_01"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_08",
+      "name_en": "Streltsy Captain's Curved Bardiche",
+      "name_ru": "Сотничий изогнутый бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.sturgia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_01",
+        "Handle": "ta_bardiche_handle_02",
+        "Pommel": "ta_bardiche_pommel_02"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_09",
+      "name_en": "Siege Pioneer Oak Bardiche",
+      "name_ru": "Осадный дубовый бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.vlandia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_03",
+        "Handle": "ta_bardiche_handle_03",
+        "Pommel": "ta_bardiche_pommel_01"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_10",
+      "name_en": "Iron-Banded Mercenary Bardiche",
+      "name_ru": "Окованный наёмнический бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.vlandia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_03",
+        "Handle": "ta_bardiche_handle_03",
+        "Pommel": "ta_bardiche_pommel_02"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_11",
+      "name_en": "Fortress Guard Reinforced Bardiche",
+      "name_ru": "Крепостной усиленный бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.sturgia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_01",
+        "Handle": "ta_bardiche_handle_03",
+        "Pommel": "ta_bardiche_pommel_01"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_12",
+      "name_en": "Eastern Border Heavy Bardiche",
+      "name_ru": "Восточно-пограничный тяжёлый бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.khuzait",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_01",
+        "Handle": "ta_bardiche_handle_03",
+        "Pommel": "ta_bardiche_pommel_02"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_13",
+      "name_en": "Northern Raider Broad Bardiche",
+      "name_ru": "Северный широкий бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.sturgia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_04",
+        "Handle": "ta_bardiche_handle_01",
+        "Pommel": "ta_bardiche_pommel_01"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_14",
+      "name_en": "Novgorod Footman's Bardiche",
+      "name_ru": "Новгородский пеший бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.sturgia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_04",
+        "Handle": "ta_bardiche_handle_01",
+        "Pommel": "ta_bardiche_pommel_02"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_15",
+      "name_en": "Varangian Long Swept Bardiche",
+      "name_ru": "Варяжский длинный бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.sturgia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_04",
+        "Handle": "ta_bardiche_handle_02",
+        "Pommel": "ta_bardiche_pommel_01"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_16",
+      "name_en": "Steppe Guard Saber-Bardiche",
+      "name_ru": "Степной стражевой сабельный бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.khuzait",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_04",
+        "Handle": "ta_bardiche_handle_02",
+        "Pommel": "ta_bardiche_pommel_02"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_17",
+      "name_en": "Druzhina Oak-Shafted Bardiche",
+      "name_ru": "Дружинный дубовый бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.sturgia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_04",
+        "Handle": "ta_bardiche_handle_03",
+        "Pommel": "ta_bardiche_pommel_01"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_18",
+      "name_en": "Northern Huscarl's Heavy Bardiche",
+      "name_ru": "Северный тяжёлый бердыш хускарла",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.vlandia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_04",
+        "Handle": "ta_bardiche_handle_03",
+        "Pommel": "ta_bardiche_pommel_02"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_19",
+      "name_en": "Long Pierced Streltsy Bardiche",
+      "name_ru": "Длинный прорезной стрелецкий бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.sturgia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_02",
+        "Handle": "ta_bardiche_handle_01",
+        "Pommel": "ta_bardiche_pommel_01"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_20",
+      "name_en": "Palace Guard Pierced Bardiche",
+      "name_ru": "Дворцовый прорезной бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.sturgia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_02",
+        "Handle": "ta_bardiche_handle_01",
+        "Pommel": "ta_bardiche_pommel_02"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_21",
+      "name_en": "Boyar's Grand Streltsy Bardiche",
+      "name_ru": "Боярский большой стрелецкий бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.sturgia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_02",
+        "Handle": "ta_bardiche_handle_02",
+        "Pommel": "ta_bardiche_pommel_01"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_22",
+      "name_en": "Khanate Auxilia Great Bardiche",
+      "name_ru": "Великий бердыш ханской пехоты",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.khuzait",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_02",
+        "Handle": "ta_bardiche_handle_02",
+        "Pommel": "ta_bardiche_pommel_02"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_23",
+      "name_en": "Voivode's Iron-Clad Great Bardiche",
+      "name_ru": "Воеводский окованный великий бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.sturgia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_02",
+        "Handle": "ta_bardiche_handle_03",
+        "Pommel": "ta_bardiche_pommel_01"
+      }
+    },
+    {
+      "id": "ta_bardiche_item_24",
+      "name_en": "Masterwork Heavy Siege Bardiche",
+      "name_ru": "Мастерский тяжёлый осадный бердыш",
+      "crafting_template": "TwoHandedAxe",
+      "culture": "Culture.vlandia",
+      "modifier_group": "axe",
+      "pieces": {
+        "Blade": "ta_bardiche_blade_02",
+        "Handle": "ta_bardiche_handle_03",
+        "Pommel": "ta_bardiche_pommel_02"
+      }
+    }
+  ]
+}

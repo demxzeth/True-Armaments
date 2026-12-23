@@ -1,0 +1,77 @@
+# Zweihander Guard 02 - S-Curved Landsknecht Guard with Double Side Rings (16th c.)
+# Origin at (0,0,0), Z collar thickness: 2.6 cm (0.026 m), Quillon span: 42.0 cm along Y
+# Inspired by ornate Flamberge Zweihander ref 4.jpg
+# Material: Dark burnished forged iron
+
+def zg2_oct(rx, ry, c=0.25) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+_core = loft([
+  (-0.0135, zg2_oct(0.0140, 0.0290, 0.26)),
+  (-0.0065, zg2_oct(0.0160, 0.0325, 0.24)),
+  ( 0.0000, zg2_oct(0.0170, 0.0340, 0.22)),
+  ( 0.0065, zg2_oct(0.0160, 0.0325, 0.24)),
+  ( 0.0135, zg2_oct(0.0140, 0.0290, 0.26))
+])
+
+def zg2_lang(rx, ry) = [
+  (0.0, -ry), (rx, 0.0), (0.0, ry), (-rx, 0.0)
+]
+
+_langets = loft([
+  (-0.0380, zg2_lang(0.0102, 0.0028)),
+  (-0.0220, zg2_lang(0.0150, 0.0115)),
+  ( 0.0000, zg2_lang(0.0195, 0.0230)),
+  ( 0.0220, zg2_lang(0.0150, 0.0115)),
+  ( 0.0380, zg2_lang(0.0102, 0.0028))
+])
+
+# S-curved +Y quillon arm sweeping upward (+Z) and curling into a scroll terminal
+_q_pos_pts = [
+  (0.0, 0.018, 0.000),
+  (0.0, 0.048, 0.003),
+  (0.0, 0.078, 0.011),
+  (0.0, 0.112, 0.024),
+  (0.0, 0.148, 0.042),
+  (0.0, 0.180, 0.058),
+  (0.0, 0.202, 0.068),
+  (0.0, 0.212, 0.062),
+  (0.0, 0.210, 0.048),
+  (0.0, 0.198, 0.042),
+  (0.0, 0.188, 0.048)
+]
+_q_pos_arm = tube(_q_pos_pts, r=0.0060)
+_q_pos_collar = sphere(0.0092, segs=12, rings=8) | move(0.0, 0.112, 0.024)
+_q_pos_tip = sphere(0.0080, segs=12, rings=8) | move(0.0, 0.188, 0.048)
+_q_pos = _q_pos_arm | add(_q_pos_collar) | add(_q_pos_tip)
+
+# 180-degree rotation around X creates true S-guard: -Y arm sweeps downward (-Z)
+_q_neg = _q_pos | rot(180, 0, 0)
+
+# Double concentric protective side rings on +X face
+# Outer ring joins quillons at y=+-0.072 (z=+-0.009 matching quillon curve)
+_outer_ring_pts = [
+  (0.058 * sin(pi * i / 12), -0.072 * cos(pi * i / 12), -0.009 * cos(pi * i / 12))
+  for i in range(13)
+]
+_outer_ring_pos = tube(_outer_ring_pts, r=0.0046)
+
+# Inner decorative ring joins quillons at y=+-0.044 (z=+-0.003)
+_inner_ring_pts = [
+  (0.034 * sin(pi * i / 10), -0.044 * cos(pi * i / 10), -0.003 * cos(pi * i / 10))
+  for i in range(11)
+]
+_inner_ring_pos = tube(_inner_ring_pts, r=0.0038)
+
+# Forged radial bridge strut & central boss connecting inner and outer rings
+_ring_strut_pos = tube([(0.008, 0.0, 0.0012), (0.058, 0.0, 0.0012)], r=0.0044)
+_ring_boss_pos = sphere(0.0074, segs=12, rings=8) | move(0.058, 0.0, 0.0012)
+
+_rings_pos = _outer_ring_pos | add(_inner_ring_pos) | add(_ring_strut_pos) | add(_ring_boss_pos)
+_rings_neg = _rings_pos | mirror(x)
+
+ta_zweihander_guard_02 = _core | add(_langets) | add(_q_pos) | add(_q_neg)
+  | add(_rings_pos) | add(_rings_neg)
+  | mat("ta_steel", color=(0.30, 0.31, 0.34), metallic=0.92, roughness=0.32)

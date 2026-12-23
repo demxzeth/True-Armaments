@@ -1,0 +1,34 @@
+# Zweihander Pommel 01 - Faceted Pear / Scent-Stopper Counterweight Pommel (16th c.)
+# Length: 7.6 cm (0.076 m), Top mating plane at z=0, extends down to z=-0.076
+# Classic 8-faceted Landsknecht pear pommel with neck ferrule and peen button
+
+def zp1_oct(r) = [
+  ( r * cos(2 * pi * i / 8), r * sin(2 * pi * i / 8) )
+  for i in range(8)
+]
+
+# 8-faceted sculpted pear body (z=-0.068..0.000)
+_pear_body = loft([
+  (-0.068, zp1_oct(0.0065)),
+  (-0.060, zp1_oct(0.0165)),
+  (-0.048, zp1_oct(0.0245)),
+  (-0.036, zp1_oct(0.0265)),
+  (-0.024, zp1_oct(0.0225)),
+  (-0.014, zp1_oct(0.0155)),
+  (-0.007, zp1_oct(0.0132)),
+  (-0.003, zp1_oct(0.0148)),
+  ( 0.000, zp1_oct(0.0134))
+])
+
+# Turned peen block / finial button at base (z=-0.076..-0.064)
+_peen = revolve([
+  (0.0000, -0.0760),
+  (0.0042, -0.0748),
+  (0.0078, -0.0715),
+  (0.0082, -0.0680),
+  (0.0068, -0.0640),
+  (0.0000, -0.0640)
+], segs=16)
+
+ta_zweihander_pommel_01 = _pear_body | add(_peen)
+  | mat("ta_steel", color=(0.26, 0.27, 0.30), metallic=0.90, roughness=0.36)

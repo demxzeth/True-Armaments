@@ -1,0 +1,527 @@
+{
+  "category": "glaive",
+  "crafting_template": "TwoHandedPolearm",
+  "pieces": [
+    {
+      "id": "ta_glaive_blade_01",
+      "type": "Blade",
+      "mesh": "ta_glaive_blade_01",
+      "sculta_file": "src/sculta/glaive/ta_glaive_blade_01.sculta",
+      "name_en": "Italian Curved Glaive Blade",
+      "name_ru": "Классический итальянский клинок глефы",
+      "tier": 4,
+      "culture": "Culture.vlandia",
+      "length_cm": 58.0,
+      "weight_kg": 1.15,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.9
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 2.6
+      },
+      "materials": [
+        {"id": "Iron4", "count": 3}
+      ]
+    },
+    {
+      "id": "ta_glaive_blade_02",
+      "type": "Blade",
+      "mesh": "ta_glaive_blade_02",
+      "sculta_file": "src/sculta/glaive/ta_glaive_blade_02.sculta",
+      "name_en": "Narrow Armor-Piercing Glaive Blade",
+      "name_ru": "Узкий бронебойный клинок глефы с гранёным обухом",
+      "tier": 5,
+      "culture": "Culture.empire",
+      "length_cm": 56.0,
+      "weight_kg": 1.10,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.6
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 3.2
+      },
+      "materials": [
+        {"id": "Iron5", "count": 3}
+      ]
+    },
+    {
+      "id": "ta_glaive_blade_03",
+      "type": "Blade",
+      "mesh": "ta_glaive_blade_03",
+      "sculta_file": "src/sculta/glaive/ta_glaive_blade_03.sculta",
+      "name_en": "Broad Cleaving Glaive Blade",
+      "name_ru": "Широкий рубящий клинок глефы",
+      "tier": 3,
+      "culture": "Culture.vlandia",
+      "length_cm": 52.0,
+      "weight_kg": 1.32,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 4.3
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 2.1
+      },
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron3", "count": 3}
+      ]
+    },
+    {
+      "id": "ta_glaive_blade_04",
+      "type": "Blade",
+      "mesh": "ta_glaive_blade_04",
+      "sculta_file": "src/sculta/glaive/ta_glaive_blade_04.sculta",
+      "name_en": "Venetian Guard Glaive Blade",
+      "name_ru": "Элитный гвардейский клинок глефы с рожком",
+      "tier": 6,
+      "culture": "Culture.empire",
+      "length_cm": 68.0,
+      "weight_kg": 1.28,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 4.4
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 3.0
+      },
+      "materials": [
+        {"id": "Iron6", "count": 4}
+      ]
+    },
+    {
+      "id": "ta_glaive_handle_01",
+      "type": "Handle",
+      "mesh": "ta_glaive_handle_01",
+      "sculta_file": "src/sculta/glaive/ta_glaive_handle_01.sculta",
+      "name_en": "Ash Glaive Shaft with Langets",
+      "name_ru": "Ясеневое древко глефы с металлическими лангетами",
+      "tier": 3,
+      "culture": "Culture.vlandia",
+      "length_cm": 185.0,
+      "weight_kg": 0.95,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Wood", "count": 2},
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_glaive_handle_02",
+      "type": "Handle",
+      "mesh": "ta_glaive_handle_02",
+      "sculta_file": "src/sculta/glaive/ta_glaive_handle_02.sculta",
+      "name_en": "Reinforced Oak Glaive Shaft with Rings",
+      "name_ru": "Усиленное дубовое древко глефы с кольцами",
+      "tier": 5,
+      "culture": "Culture.empire",
+      "length_cm": 195.0,
+      "weight_kg": 1.22,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Wood", "count": 2},
+        {"id": "Iron4", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_glaive_handle_03",
+      "type": "Handle",
+      "mesh": "ta_glaive_handle_03",
+      "sculta_file": "src/sculta/glaive/ta_glaive_handle_03.sculta",
+      "name_en": "Combat Glaive Shaft with Leather Grips",
+      "name_ru": "Боевое древко глефы с кожаным хватом",
+      "tier": 4,
+      "culture": "Culture.battania",
+      "length_cm": 170.0,
+      "weight_kg": 0.88,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Wood", "count": 2},
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_glaive_pommel_01",
+      "type": "Pommel",
+      "mesh": "ta_glaive_pommel_01",
+      "sculta_file": "src/sculta/glaive/ta_glaive_pommel_01.sculta",
+      "name_en": "Conical Iron Glaive Butt-Spike",
+      "name_ru": "Конусный железный подток глефы",
+      "tier": 2,
+      "culture": "Culture.vlandia",
+      "length_cm": 12.0,
+      "weight_kg": 0.24,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Iron2", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_glaive_pommel_02",
+      "type": "Pommel",
+      "mesh": "ta_glaive_pommel_02",
+      "sculta_file": "src/sculta/glaive/ta_glaive_pommel_02.sculta",
+      "name_en": "Faceted Steel Glaive Butt-Socket",
+      "name_ru": "Гранёный стальной стакан-подток с шипом",
+      "tier": 5,
+      "culture": "Culture.empire",
+      "length_cm": 15.0,
+      "weight_kg": 0.32,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Iron5", "count": 1}
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ta_glaive_item_01",
+      "name_en": "Levy Cleaver Glaive",
+      "name_ru": "Ополченская рубящая глефа",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_03",
+        "Handle": "ta_glaive_handle_01",
+        "Pommel": "ta_glaive_pommel_01"
+      }
+    },
+    {
+      "id": "ta_glaive_item_02",
+      "name_en": "Highland War Cleaver Glaive",
+      "name_ru": "Горская боевая рубящая глефа",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.battania",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_03",
+        "Handle": "ta_glaive_handle_03",
+        "Pommel": "ta_glaive_pommel_01"
+      }
+    },
+    {
+      "id": "ta_glaive_item_03",
+      "name_en": "Breach-Knife Polearm",
+      "name_ru": "Проломная глефа-тесак",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_03",
+        "Handle": "ta_glaive_handle_01",
+        "Pommel": "ta_glaive_pommel_02"
+      }
+    },
+    {
+      "id": "ta_glaive_item_04",
+      "name_en": "Battanian Vanguard Cleaver Glaive",
+      "name_ru": "Баттанская авангардная глефа-тесак",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.battania",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_03",
+        "Handle": "ta_glaive_handle_03",
+        "Pommel": "ta_glaive_pommel_02"
+      }
+    },
+    {
+      "id": "ta_glaive_item_05",
+      "name_en": "Heavy Oak Cleaver Glaive",
+      "name_ru": "Тяжёлая дубовая рубящая глефа",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_03",
+        "Handle": "ta_glaive_handle_02",
+        "Pommel": "ta_glaive_pommel_01"
+      }
+    },
+    {
+      "id": "ta_glaive_item_06",
+      "name_en": "Siege-Wall Broad Glaive",
+      "name_ru": "Осадная широкая глефа",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_03",
+        "Handle": "ta_glaive_handle_02",
+        "Pommel": "ta_glaive_pommel_02"
+      }
+    },
+    {
+      "id": "ta_glaive_item_07",
+      "name_en": "Vlandian Footman Glaive",
+      "name_ru": "Вландская пехотная глефа",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_01",
+        "Handle": "ta_glaive_handle_01",
+        "Pommel": "ta_glaive_pommel_01"
+      }
+    },
+    {
+      "id": "ta_glaive_item_08",
+      "name_en": "Skirmisher Hooked Glaive",
+      "name_ru": "Боевая глефа с парирующим крюком",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.battania",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_01",
+        "Handle": "ta_glaive_handle_03",
+        "Pommel": "ta_glaive_pommel_01"
+      }
+    },
+    {
+      "id": "ta_glaive_item_09",
+      "name_en": "Vlandian Sergeant Glaive",
+      "name_ru": "Вландская сержантская глефа",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_01",
+        "Handle": "ta_glaive_handle_01",
+        "Pommel": "ta_glaive_pommel_02"
+      }
+    },
+    {
+      "id": "ta_glaive_item_10",
+      "name_en": "Oathsworn Leather-Wrapped Glaive",
+      "name_ru": "Глефа клятвопреступников с кожаным хватом",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.battania",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_01",
+        "Handle": "ta_glaive_handle_03",
+        "Pommel": "ta_glaive_pommel_02"
+      }
+    },
+    {
+      "id": "ta_glaive_item_11",
+      "name_en": "Lombard Garrison Glaive",
+      "name_ru": "Ломбардская гарнизонная глефа",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_01",
+        "Handle": "ta_glaive_handle_02",
+        "Pommel": "ta_glaive_pommel_01"
+      }
+    },
+    {
+      "id": "ta_glaive_item_12",
+      "name_en": "Condottiere Masterwork Glaive",
+      "name_ru": "Мастерская глефа кондотьера",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_01",
+        "Handle": "ta_glaive_handle_02",
+        "Pommel": "ta_glaive_pommel_02"
+      }
+    },
+    {
+      "id": "ta_glaive_item_13",
+      "name_en": "Imperial Menavlion-Glaive",
+      "name_ru": "Имперская бронебойная глефа",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_02",
+        "Handle": "ta_glaive_handle_01",
+        "Pommel": "ta_glaive_pommel_01"
+      }
+    },
+    {
+      "id": "ta_glaive_item_14",
+      "name_en": "Wildling Piercing Glaive",
+      "name_ru": "Узкая бронебойная глефа следопыта",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.battania",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_02",
+        "Handle": "ta_glaive_handle_03",
+        "Pommel": "ta_glaive_pommel_01"
+      }
+    },
+    {
+      "id": "ta_glaive_item_15",
+      "name_en": "Cataphract Anti-Armor Glaive",
+      "name_ru": "Бронебойная глефа катафрактария",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_02",
+        "Handle": "ta_glaive_handle_01",
+        "Pommel": "ta_glaive_pommel_02"
+      }
+    },
+    {
+      "id": "ta_glaive_item_16",
+      "name_en": "Falxman Piercing Glaive",
+      "name_ru": "Баттанская бронебойная глефа с кожаным хватом",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.battania",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_02",
+        "Handle": "ta_glaive_handle_03",
+        "Pommel": "ta_glaive_pommel_02"
+      }
+    },
+    {
+      "id": "ta_glaive_item_17",
+      "name_en": "Imperial Legionary Piercing Glaive",
+      "name_ru": "Имперская легионная бронебойная глефа",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_02",
+        "Handle": "ta_glaive_handle_02",
+        "Pommel": "ta_glaive_pommel_01"
+      }
+    },
+    {
+      "id": "ta_glaive_item_18",
+      "name_en": "Palatine Mail-Breaker Glaive",
+      "name_ru": "Палатинская бронебойная глефа",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_02",
+        "Handle": "ta_glaive_handle_02",
+        "Pommel": "ta_glaive_pommel_02"
+      }
+    },
+    {
+      "id": "ta_glaive_item_19",
+      "name_en": "Ducal Retinue Glaive",
+      "name_ru": "Герцогская дружинная глефа",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_04",
+        "Handle": "ta_glaive_handle_01",
+        "Pommel": "ta_glaive_pommel_01"
+      }
+    },
+    {
+      "id": "ta_glaive_item_20",
+      "name_en": "Chieftain Guard Glaive",
+      "name_ru": "Гвардейская глефа вождя",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.battania",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_04",
+        "Handle": "ta_glaive_handle_03",
+        "Pommel": "ta_glaive_pommel_01"
+      }
+    },
+    {
+      "id": "ta_glaive_item_21",
+      "name_en": "Knightly Banneret Glaive",
+      "name_ru": "Рыцарская гвардейская глефа",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_04",
+        "Handle": "ta_glaive_handle_01",
+        "Pommel": "ta_glaive_pommel_02"
+      }
+    },
+    {
+      "id": "ta_glaive_item_22",
+      "name_en": "High King's Champion Glaive",
+      "name_ru": "Глефа витязя Верховного короля",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.battania",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_04",
+        "Handle": "ta_glaive_handle_03",
+        "Pommel": "ta_glaive_pommel_02"
+      }
+    },
+    {
+      "id": "ta_glaive_item_23",
+      "name_en": "Venetian Senate Guard Glaive",
+      "name_ru": "Сенатская гвардейская глефа",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_04",
+        "Handle": "ta_glaive_handle_02",
+        "Pommel": "ta_glaive_pommel_01"
+      }
+    },
+    {
+      "id": "ta_glaive_item_24",
+      "name_en": "Imperial Praetorian Ceremonial Glaive",
+      "name_ru": "Имперская преторианская гвардейская глефа",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_glaive_blade_04",
+        "Handle": "ta_glaive_handle_02",
+        "Pommel": "ta_glaive_pommel_02"
+      }
+    }
+  ]
+}

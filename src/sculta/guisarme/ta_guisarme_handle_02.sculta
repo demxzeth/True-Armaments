@@ -1,0 +1,47 @@
+# Reinforced Octagonal Oak Guisarme Shaft with Forged Steel Langets (ta_guisarme_handle_02)
+# Length: 210.0 cm (z from -1.050 to +1.050), Origin at center z=0
+# Multi-material parts: ta_guisarme_handle_02_wood (ta_dark_wood), ta_guisarme_handle_02_metal (ta_steel)
+
+def oct_sec(rx, ry) = [
+  (rx * cos(2 * pi * i / 8 + pi / 8), ry * sin(2 * pi * i / 8 + pi / 8)) for i in range(8)
+]
+
+# Octagonal dark oak shaft
+ta_guisarme_handle_02_wood = loft([
+  (-1.050, oct_sec(0.0155, 0.0160)),
+  (-0.920, oct_sec(0.0165, 0.0172)),
+  (-0.450, oct_sec(0.0170, 0.0180)),
+  ( 0.000, oct_sec(0.0174, 0.0184)),
+  ( 0.450, oct_sec(0.0172, 0.0182)),
+  ( 0.850, oct_sec(0.0168, 0.0178)),
+  ( 1.010, oct_sec(0.0162, 0.0172)),
+  ( 1.050, oct_sec(0.0156, 0.0165))
+]) | mat("ta_dark_wood", color=(0.24, 0.16, 0.10), metallic=0.0, roughness=0.68)
+
+# Pair of long 44 cm forged steel langets along +-X (z: +0.605 .. +1.048)
+_langet_l = loft([
+  (0.605, [(0.0145, -0.0040), (0.0185, -0.0020), (0.0185, 0.0020), (0.0145, 0.0040)]),
+  (0.625, [(0.0145, -0.0068), (0.0196, -0.0052), (0.0196, 0.0052), (0.0145, 0.0068)]),
+  (0.850, [(0.0142, -0.0072), (0.0194, -0.0055), (0.0194, 0.0055), (0.0142, 0.0072)]),
+  (1.048, [(0.0135, -0.0076), (0.0188, -0.0058), (0.0188, 0.0058), (0.0135, 0.0076)])
+])
+_langet_r = _langet_l | mirror(x)
+
+# Upper reinforcement collar band at z=1.032
+_collar = revolve([
+  (0.0145, 1.018),
+  (0.0196, 1.022),
+  (0.0196, 1.044),
+  (0.0145, 1.048)
+], segs=16)
+
+# Rivet studs along both langets
+_rivets_l = [sphere(0.0036, segs=8, rings=6) | move( 0.0196, 0.0, z) for z in [0.650, 0.740, 0.830, 0.920, 0.995]]
+_rivets_r = [sphere(0.0036, segs=8, rings=6) | move(-0.0196, 0.0, z) for z in [0.650, 0.740, 0.830, 0.920, 0.995]]
+
+ta_guisarme_handle_02_metal = _langet_l
+  | add(_langet_r)
+  | add(_collar)
+  | add(_rivets_l)
+  | add(_rivets_r)
+  | mat("ta_steel", color=(0.44, 0.46, 0.50), metallic=0.86, roughness=0.40)

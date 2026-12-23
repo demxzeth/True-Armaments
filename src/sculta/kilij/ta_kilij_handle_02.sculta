@@ -1,0 +1,66 @@
+# Kilij Handle 02 - Ergonomic Finger-Grooved Noble Pistol Grip (ref 3.jpg)
+# Length: 12.5 cm (0.125 m), Origin at center z=0 (extends -0.0625 to +0.0625)
+# Features: 3 sculpted finger recesses on +Y side, prominent pistol beak, diamond rivet plates
+# Multi-material: ta_kilij_handle_02_wood + ta_kilij_handle_02_metal
+
+def h2_oval(yc, rx, ry) = [
+  (0.0,        yc - ry),
+  (rx * 0.72,  yc - ry * 0.72),
+  (rx,         yc),
+  (rx * 0.72,  yc + ry * 0.72),
+  (0.0,        yc + ry),
+  (-rx * 0.72, yc + ry * 0.72),
+  (-rx,        yc),
+  (-rx * 0.72, yc - ry * 0.72)
+]
+
+_grip_raw = loft([
+  (-0.0625, h2_oval( 0.0070, 0.0110, 0.0160)),
+  (-0.0540, h2_oval( 0.0125, 0.0120, 0.0195)),
+  (-0.0430, h2_oval( 0.0115, 0.0118, 0.0190)),
+  (-0.0310, h2_oval( 0.0050, 0.0106, 0.0165)),
+  (-0.0150, h2_oval( 0.0018, 0.0104, 0.0165)),
+  ( 0.0050, h2_oval( 0.0010, 0.0104, 0.0170)),
+  ( 0.0250, h2_oval( 0.0005, 0.0106, 0.0175)),
+  ( 0.0460, h2_oval( 0.0000, 0.0108, 0.0182)),
+  ( 0.0625, h2_oval( 0.0000, 0.0110, 0.0190))
+])
+
+# Prominent curved pistol-grip beak on +Y
+_beak = loft([
+  (-0.0600, h2_oval( 0.0200, 0.0098, 0.0125)),
+  (-0.0530, h2_oval( 0.0285, 0.0116, 0.0150)),
+  (-0.0445, h2_oval( 0.0315, 0.0122, 0.0156)),
+  (-0.0365, h2_oval( 0.0280, 0.0112, 0.0140)),
+  (-0.0305, h2_oval( 0.0195, 0.0094, 0.0102))
+])
+
+# Carve 3 smooth finger grooves along +Y edge (matching ref 3.jpg)
+_fg1 = cyl(0.0095, 0.032, segs=18) | rot(0, 90, 0) | move(0.0, 0.0240,  0.032)
+_fg2 = cyl(0.0095, 0.032, segs=18) | rot(0, 90, 0) | move(0.0, 0.0235,  0.008)
+_fg3 = cyl(0.0095, 0.032, segs=18) | rot(0, 90, 0) | move(0.0, 0.0235, -0.016)
+
+ta_kilij_handle_02_wood = _grip_raw | add(_beak) | cut(_fg1) | cut(_fg2) | cut(_fg3)
+  | mat("ta_dark_wood", color=(0.14, 0.09, 0.07), metallic=0.05, roughness=0.38)
+
+# Tang seam strap + decorative oval/diamond silver rivet plates (ref 3.jpg)
+_strap = loft([
+  (-0.0620, h2_oval( 0.0070, 0.0024, 0.0166)),
+  (-0.0540, h2_oval( 0.0125, 0.0024, 0.0202)),
+  (-0.0430, h2_oval( 0.0115, 0.0024, 0.0196)),
+  (-0.0310, h2_oval( 0.0050, 0.0024, 0.0170)),
+  (-0.0150, h2_oval( 0.0018, 0.0024, 0.0160)),
+  ( 0.0050, h2_oval( 0.0010, 0.0024, 0.0165)),
+  ( 0.0250, h2_oval( 0.0005, 0.0024, 0.0172)),
+  ( 0.0460, h2_oval( 0.0000, 0.0024, 0.0186)),
+  ( 0.0620, h2_oval( 0.0000, 0.0024, 0.0196))
+])
+
+_plate1 = sphere(0.0050, segs=14, rings=10) | scale(0.45, 0.85, 1.50) | move( 0.0102, 0.000,  0.018)
+_plate2 = sphere(0.0050, segs=14, rings=10) | scale(0.45, 0.85, 1.50) | move(-0.0102, 0.000,  0.018)
+_plate3 = sphere(0.0050, segs=14, rings=10) | scale(0.45, 0.85, 1.50) | move( 0.0102, 0.001, -0.012)
+_plate4 = sphere(0.0050, segs=14, rings=10) | scale(0.45, 0.85, 1.50) | move(-0.0102, 0.001, -0.012)
+_beak_eye = cyl(0.0042, 0.0250, segs=16) | rot(0, 90, 0) | move(0.0, 0.0260, -0.046)
+
+ta_kilij_handle_02_metal = _strap | add(_plate1) | add(_plate2) | add(_plate3) | add(_plate4) | add(_beak_eye)
+  | mat("ta_steel", color=(0.78, 0.76, 0.72), metallic=0.94, roughness=0.22)

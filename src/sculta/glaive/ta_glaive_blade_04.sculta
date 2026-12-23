@@ -1,0 +1,76 @@
+# Elite Venetian Guard Glaive Blade with Ornate Back Horn & Spear Tip (ta_glaive_blade_04)
+# Length: 68.0 cm (z from 0.0 to +0.680), Origin at socket base z=0
+# Cutting edge faces +Y, ornate pierced back-horn & stepped spine face -Y
+
+def oct_g4(rx, ry, c=0.28) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Guard glaive blade cross-section (CCW, 6 pts)
+def g4_sec(yb, ym, ye, tb, tm) = [
+  (-tb, yb), (tb, yb), (tm, ym), (0.0005, ye), (-0.0005, ye), (-tm, ym)
+]
+
+# Elongated 8-sided ornate socket with turned molding collar
+_sock = loft([
+  (0.000, oct_g4(0.0188, 0.0208, 0.28)),
+  (0.022, oct_g4(0.0178, 0.0196, 0.28)),
+  (0.112, oct_g4(0.0138, 0.0155, 0.28)),
+  (0.120, oct_g4(0.0182, 0.0205, 0.25)),
+  (0.132, oct_g4(0.0182, 0.0205, 0.25)),
+  (0.140, oct_g4(0.0125, 0.0160, 0.26))
+])
+
+_riv_r = sphere(0.0032, segs=10, rings=6) | scale(0.55, 1.0, 1.0) | move( 0.0162, 0.0, 0.055)
+_riv_l = sphere(0.0032, segs=10, rings=6) | scale(0.55, 1.0, 1.0) | move(-0.0162, 0.0, 0.055)
+
+# Decorative trefoil-style base lugs (+Y and -Y)
+_lug_f = loft([
+  (0.008, oct_g4(0.0048, 0.0105, 0.26)),
+  (0.028, oct_g4(0.0038, 0.0130, 0.26)),
+  (0.048, oct_g4(0.0026, 0.0075, 0.28)),
+  (0.062, oct_g4(0.0012, 0.0025, 0.30))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.155)
+
+_lug_b = loft([
+  (0.008, oct_g4(0.0048, 0.0105, 0.26)),
+  (0.028, oct_g4(0.0038, 0.0130, 0.26)),
+  (0.048, oct_g4(0.0026, 0.0075, 0.28)),
+  (0.062, oct_g4(0.0012, 0.0025, 0.30))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.155)
+
+# Main Venetian guard blade: wide lower forte, stepped spine tooth at z=0.45, long spear-like point to z=0.68
+_blade = loft([
+  (0.135, g4_sec(-0.016,  0.006, 0.020, 0.0048, 0.0040)),
+  (0.195, g4_sec(-0.018,  0.016, 0.036, 0.0046, 0.0038)),
+  (0.275, g4_sec(-0.020,  0.024, 0.048, 0.0044, 0.0036)),
+  (0.365, g4_sec(-0.022,  0.028, 0.056, 0.0042, 0.0034)),
+  (0.435, g4_sec(-0.020,  0.026, 0.052, 0.0038, 0.0030)),
+  (0.452, g4_sec(-0.026,  0.024, 0.049, 0.0036, 0.0028)),
+  (0.470, g4_sec(-0.014,  0.022, 0.046, 0.0034, 0.0026)),
+  (0.535, g4_sec(-0.010,  0.015, 0.034, 0.0028, 0.0021)),
+  (0.600, g4_sec(-0.006,  0.008, 0.020, 0.0020, 0.0015)),
+  (0.652, g4_sec(-0.003,  0.003, 0.008, 0.0012, 0.0008)),
+  (0.680, g4_sec(-0.0008,  0.000, 0.001, 0.0005, 0.0004))
+])
+
+# Ornate Venetian back-horn / flanged parrying spike on spine (-Y)
+_horn_base = loft([
+  (0.012, oct_g4(0.0040, 0.0260, 0.28)),
+  (0.036, oct_g4(0.0036, 0.0340, 0.28)),
+  (0.062, oct_g4(0.0030, 0.0240, 0.28)),
+  (0.088, oct_g4(0.0022, 0.0100, 0.30)),
+  (0.118, oct_g4(0.0010, 0.0018, 0.30))
+]) | rot(90, 0, 0) | move(0.0, -0.014, 0.315)
+
+# Decorative pierced quatrefoil / circular cutouts in the ornate horn & lower forte
+_hole_horn = cyl(0.0085, 0.030, segs=16) | rot(0, 90, 0) | move(0.0, -0.052, 0.315)
+_hole_top  = cyl(0.0045, 0.030, segs=12) | rot(0, 90, 0) | move(0.0,  0.012, 0.405)
+_hole_mid1 = cyl(0.0040, 0.030, segs=12) | rot(0, 90, 0) | move(0.0, -0.044, 0.335)
+_hole_mid2 = cyl(0.0040, 0.030, segs=12) | rot(0, 90, 0) | move(0.0, -0.044, 0.295)
+
+ta_glaive_blade_04 = (_sock | add(_riv_r) | add(_riv_l)
+  | add(_lug_f) | add(_lug_b) | add(_blade) | add(_horn_base))
+  | cut([_hole_horn, _hole_top, _hole_mid1, _hole_mid2])
+  | mat("ta_steel", color=(0.66, 0.68, 0.72), metallic=0.94, roughness=0.20)

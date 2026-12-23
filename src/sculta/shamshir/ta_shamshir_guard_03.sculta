@@ -1,0 +1,57 @@
+# Shamshir Guard 03 - Ornate Royal Crossguard with Elongated Faceted Quillons
+# Origin at (0,0,0), Z collar thickness: 1.4 cm (0.014 m), Quillon span: 15.2 cm along Y
+# Octagonal elongated Persian quillons with double collars, faceted lozenge finials, and stepped langets
+
+def sg3_oct(rx, ry, c=0.24) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+_core = loft([
+  (-0.0074, sg3_oct(0.0102, 0.0205, 0.26)),
+  (-0.0042, sg3_oct(0.0116, 0.0228, 0.24)),
+  ( 0.0000, sg3_oct(0.0124, 0.0242, 0.22)),
+  ( 0.0042, sg3_oct(0.0116, 0.0228, 0.24)),
+  ( 0.0074, sg3_oct(0.0102, 0.0205, 0.26))
+])
+
+# Stepped royal ecusson & elongated faceted langets
+def sg3_lang(rx, ry, b=0.35) = [
+  (0.0, -ry), (rx*b, -ry*0.60), (rx, 0.0), (rx*b, ry*0.60),
+  (0.0, ry), (-rx*b, ry*0.60), (-rx, 0.0), (-rx*b, -ry*0.60)
+]
+_langets = loft([
+  (-0.0340, sg3_lang(0.0070, 0.0016, 0.35)),
+  (-0.0240, sg3_lang(0.0098, 0.0050, 0.38)),
+  (-0.0140, sg3_lang(0.0122, 0.0105, 0.42)),
+  (-0.0060, sg3_lang(0.0138, 0.0155, 0.44)),
+  ( 0.0000, sg3_lang(0.0152, 0.0190, 0.45)),
+  ( 0.0060, sg3_lang(0.0138, 0.0155, 0.44)),
+  ( 0.0150, sg3_lang(0.0120, 0.0102, 0.42)),
+  ( 0.0270, sg3_lang(0.0094, 0.0048, 0.38)),
+  ( 0.0400, sg3_lang(0.0066, 0.0015, 0.35))
+])
+
+# Elongated 8-faceted (segs=8) Persian quillon with double decorative rings & faceted diamond finial
+_quillon_prof = revolve([
+  (0.0000, 0.0150),
+  (0.0062, 0.0150),
+  (0.0052, 0.0260),
+  (0.0060, 0.0285),
+  (0.0048, 0.0305),
+  (0.0038, 0.0480),
+  (0.0034, 0.0580),
+  (0.0052, 0.0605),
+  (0.0038, 0.0625),
+  (0.0064, 0.0675),
+  (0.0068, 0.0705),
+  (0.0048, 0.0740),
+  (0.0020, 0.0760),
+  (0.0000, 0.0768)
+], segs=8)
+
+_q_pos = _quillon_prof | rot(-90, 0, 0)
+_q_neg = _quillon_prof | rot( 90, 0, 0)
+
+ta_shamshir_guard_03 = _core | add(_langets) | add(_q_pos) | add(_q_neg)
+  | mat("ta_steel", color=(0.80, 0.68, 0.38), metallic=0.94, roughness=0.22)

@@ -1,0 +1,78 @@
+# Compact Infantry Cleaver Billhook Blade (ta_billhook_blade_03)
+# Length: 44.0 cm (z from 0.000 to +0.440), Origin at socket base z=0
+# Broad cleaver belly and sturdy hook (+Y), short back-spur (-Y), broad spear tip (+Z)
+
+def oct8(rx, ry, c=0.30) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+def clv_sec(yb, ym, ye, tb, tm) = [
+  (-tb, yb), (tb, yb), (tm, ym), (0.0005, ye), (-0.0005, ye), (-tm, ym)
+]
+
+def dia4(rx, ry, cy=0.0) = [
+  (0.0, cy - ry), (rx, cy), (0.0, cy + ry), (-rx, cy)
+]
+
+# Stout cylindrical-octagonal peasant/infantry forged socket (z = -0.022 .. +0.088)
+_sock = loft([
+  (-0.022, oct8(0.0200, 0.0208, 0.30)),
+  ( 0.000, oct8(0.0196, 0.0204, 0.30)),
+  ( 0.040, oct8(0.0180, 0.0190, 0.30)),
+  ( 0.074, oct8(0.0160, 0.0172, 0.28)),
+  ( 0.088, oct8(0.0138, 0.0162, 0.26))
+])
+
+# Compact base lugs at blade shoulder
+_lug_f = loft([
+  (0.005, dia4(0.0060, 0.0085)),
+  (0.024, dia4(0.0038, 0.0055)),
+  (0.036, dia4(0.0012, 0.0016))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.086)
+
+_lug_b = loft([
+  (0.005, dia4(0.0060, 0.0085)),
+  (0.022, dia4(0.0036, 0.0052)),
+  (0.032, dia4(0.0012, 0.0016))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.086)
+
+# Wide heavy cleaver-bill body (z = 0.076 .. 0.305)
+_body = loft([
+  (0.076, clv_sec(-0.015, 0.008, 0.020, 0.0090, 0.0064)),
+  (0.105, clv_sec(-0.018, 0.026, 0.056, 0.0072, 0.0052)),
+  (0.145, clv_sec(-0.020, 0.044, 0.086, 0.0068, 0.0050)),
+  (0.190, clv_sec(-0.020, 0.054, 0.100, 0.0065, 0.0048)),
+  (0.235, clv_sec(-0.018, 0.056, 0.102, 0.0062, 0.0046)),
+  (0.275, clv_sec(-0.014, 0.052, 0.096, 0.0058, 0.0044)),
+  (0.305, clv_sec(-0.008, 0.056, 0.104, 0.0052, 0.0040))
+])
+
+# Thick, heavy chopping hook beak (+Y)
+_hook = loft([
+  (0.052, clv_sec(-0.028, -0.002, 0.022, 0.0052, 0.0040)),
+  (0.080, clv_sec(-0.036, -0.008, 0.016, 0.0050, 0.0038)),
+  (0.108, clv_sec(-0.032, -0.006, 0.018, 0.0044, 0.0032)),
+  (0.130, clv_sec(-0.018,  0.006, 0.026, 0.0032, 0.0024)),
+  (0.146, clv_sec( 0.004,  0.020, 0.034, 0.0014, 0.0010))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.296)
+
+# Short stout rear shield-hooking spur (-Y)
+_spur = loft([
+  (0.010, dia4(0.0065, 0.0155)),
+  (0.032, dia4(0.0046, 0.0098)),
+  (0.052, dia4(0.0012, 0.0018))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.200)
+
+# Broad leaf-shaped upper thrusting/cutting tip (z = 0.275 .. 0.440)
+_tip = loft([
+  (0.275, clv_sec(-0.018, 0.004, 0.024, 0.0060, 0.0044)),
+  (0.315, clv_sec(-0.016, 0.004, 0.022, 0.0054, 0.0040)),
+  (0.360, clv_sec(-0.012, 0.003, 0.018, 0.0044, 0.0032)),
+  (0.405, clv_sec(-0.007, 0.002, 0.011, 0.0028, 0.0020)),
+  (0.440, clv_sec(-0.001, 0.000, 0.002, 0.0009, 0.0007))
+])
+
+ta_billhook_blade_03 = _sock | add(_lug_f) | add(_lug_b)
+  | add(_body) | add(_hook) | add(_spur) | add(_tip)
+  | mat("ta_steel", color=(0.45, 0.47, 0.50), metallic=0.88, roughness=0.40)

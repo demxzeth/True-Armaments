@@ -1,0 +1,40 @@
+# Flanged Mace Blade 04 - Compact Heavy Head with Thickened Flanges
+# Type: Blade | Length: 13.2 cm | Origin: z=0..0.132 | Diameter: 8.6 cm
+# Material: ta_steel
+
+# Stout heavy-walled central core with thick base collar and domed cap
+_core = revolve([
+  (0.0000, 0.000), (0.0130, 0.000), (0.0158, 0.004), (0.0158, 0.012),
+  (0.0138, 0.016), (0.0152, 0.022), (0.0156, 0.105), (0.0168, 0.110),
+  (0.0168, 0.116), (0.0135, 0.121), (0.0095, 0.127), (0.0045, 0.131),
+  (0.0000, 0.132)
+], segs=24)
+
+# Heavy thickened blunt-wedge flange cross-section (CCW in XY, root thickness 9mm)
+def flg4_sec(x_out, hy_r, hy_m, hy_e) = [
+  (0.0100, -hy_r), (0.0100 + (x_out - 0.0100)*0.58, -hy_m),
+  (x_out, -hy_e), (x_out, hy_e),
+  (0.0100 + (x_out - 0.0100)*0.58, hy_m), (0.0100, hy_r)
+]
+
+# Muscular compact trapezoidal flange concentrating heavy crushing mass
+_flange = loft([
+  (0.016, flg4_sec(0.0185, 0.0042, 0.0032, 0.0018)),
+  (0.026, flg4_sec(0.0285, 0.0045, 0.0034, 0.0019)),
+  (0.042, flg4_sec(0.0395, 0.0048, 0.0036, 0.0020)),
+  (0.058, flg4_sec(0.0430, 0.0049, 0.0037, 0.0020)),
+  (0.076, flg4_sec(0.0430, 0.0049, 0.0037, 0.0020)),
+  (0.092, flg4_sec(0.0390, 0.0047, 0.0035, 0.0019)),
+  (0.104, flg4_sec(0.0295, 0.0044, 0.0032, 0.0018)),
+  (0.114, flg4_sec(0.0185, 0.0040, 0.0029, 0.0017))
+])
+
+# 6 thick heavy flanges
+ta_flanged_mace_blade_04 = _core
+  | add(_flange)
+  | add(_flange | rot(0, 0, 60))
+  | add(_flange | rot(0, 0, 120))
+  | add(_flange | rot(0, 0, 180))
+  | add(_flange | rot(0, 0, 240))
+  | add(_flange | rot(0, 0, 300))
+  | mat("ta_steel", color=(0.48, 0.50, 0.53), metallic=0.91, roughness=0.35)

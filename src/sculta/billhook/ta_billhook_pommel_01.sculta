@@ -1,0 +1,28 @@
+# Conical Iron Butt Spike (ta_billhook_pommel_01)
+# Length: 12.0 cm (z from 0.000 down to -0.120), Origin at top joint plane z=0
+# Single material: ta_steel
+
+def oct8(rx, ry, c=0.28) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Faceted conical iron butt-spike tapering from shaft collar to ground-planting point
+_body = loft([
+  (-0.120, oct8(0.0014, 0.0014, 0.28)),
+  (-0.088, oct8(0.0062, 0.0064, 0.28)),
+  (-0.052, oct8(0.0124, 0.0130, 0.28)),
+  (-0.018, oct8(0.0168, 0.0176, 0.28)),
+  ( 0.000, oct8(0.0176, 0.0184, 0.28))
+])
+
+# Raised forged reinforcement lip ring at top mouth
+_lip = loft([
+  (-0.016, oct8(0.0170, 0.0178, 0.28)),
+  (-0.011, oct8(0.0196, 0.0204, 0.28)),
+  (-0.004, oct8(0.0196, 0.0204, 0.28)),
+  ( 0.000, oct8(0.0176, 0.0184, 0.28))
+])
+
+ta_billhook_pommel_01 = _body | add(_lip)
+  | mat("ta_steel", color=(0.50, 0.52, 0.56), metallic=0.90, roughness=0.34)

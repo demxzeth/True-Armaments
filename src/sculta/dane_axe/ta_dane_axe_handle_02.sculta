@@ -1,0 +1,52 @@
+# Dane Axe Handle 02 - Faceted Dark Oak Shaft with Forged Iron Langets
+# Category: dane_axe | Piece: Handle | Length: 144.0 cm (z = -0.720 .. +0.720)
+# Origin: center at z=0, octagonal cross-section, side iron langets with rivets in upper section
+
+def oct_oval(rx, ry, c=0.28) = [
+  (-rx*(1-c), -ry), ( rx*(1-c), -ry), ( rx, -ry*(1-c)), ( rx,  ry*(1-c)),
+  ( rx*(1-c),  ry), (-rx*(1-c),  ry), (-rx,  ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Faceted dark oak shaft
+ta_dane_axe_handle_02_wood = loft([
+  (-0.720, oct_oval(0.0155, 0.0186, 0.28)),
+  (-0.675, oct_oval(0.0172, 0.0204, 0.28)),
+  (-0.580, oct_oval(0.0152, 0.0182, 0.28)),
+  (-0.150, oct_oval(0.0146, 0.0176, 0.28)),
+  ( 0.300, oct_oval(0.0150, 0.0182, 0.28)),
+  ( 0.660, oct_oval(0.0158, 0.0192, 0.28)),
+  ( 0.720, oct_oval(0.0154, 0.0188, 0.28))
+]) | mat("ta_dark_wood", color=(0.28, 0.20, 0.13), metallic=0.0, roughness=0.64)
+
+# Forged upper reinforcement collar + twin flush iron langets along +-X sides
+_collar = loft([
+  (0.670, oct_oval(0.0176, 0.0210, 0.26)),
+  (0.676, oct_oval(0.0186, 0.0220, 0.26)),
+  (0.714, oct_oval(0.0184, 0.0218, 0.26)),
+  (0.720, oct_oval(0.0176, 0.0210, 0.26))
+]) | cut(loft([
+  (0.665, oct_oval(0.0150, 0.0184, 0.28)),
+  (0.725, oct_oval(0.0150, 0.0184, 0.28))
+]))
+
+# Tapered spear-tipped side langet profile (along +X, mirrored to -X)
+def lang_sec(tx, ry) = [
+  (0.0, -ry), (tx, -ry*0.75), (tx, ry*0.75), (0.0, ry)
+]
+_lang_r = loft([
+  (0.320, lang_sec(0.0020, 0.0018)),
+  (0.345, lang_sec(0.0032, 0.0072)),
+  (0.450, lang_sec(0.0034, 0.0080)),
+  (0.675, lang_sec(0.0036, 0.0092)),
+  (0.715, lang_sec(0.0036, 0.0095))
+]) | move(0.0146, 0.0, 0.0)
+_lang_l = _lang_r | mirror(x)
+
+# 4 through-rivets securing the langets
+_rivets = [
+  cyl(0.0024, 0.0390, segs=12) | rot(0, 90, 0) | move(0.0, 0.0, 0.375 + i * 0.088)
+  for i in range(4)
+]
+
+ta_dane_axe_handle_02_metal = _collar | add(_lang_r) | add(_lang_l) | add(_rivets)
+  | mat("ta_steel", color=(0.50, 0.52, 0.56), metallic=0.92, roughness=0.32)

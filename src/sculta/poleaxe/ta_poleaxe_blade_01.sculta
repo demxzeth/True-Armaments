@@ -1,0 +1,103 @@
+# Classic Knightly Poleaxe Head — Axe Blade + 4-Pronged Hammer + Faceted Dague Spike (ta_poleaxe_blade_01)
+# Length: 36.0 cm (z from 0.000 to +0.360), Origin at socket base z=0
+# Cutting axe blade faces +Y, 4-pronged hammer faces -Y, thrusting spike rises along +Z
+
+def oct_s(rx, ry, c=0.22) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Central octagonal forged socket
+_sock = loft([
+  (0.000, oct_s(0.0185, 0.0220, 0.20)),
+  (0.064, oct_s(0.0185, 0.0220, 0.20)),
+  (0.072, oct_s(0.0155, 0.0185, 0.24)),
+  (0.080, oct_s(0.0125, 0.0148, 0.28)),
+  (0.086, oct_s(0.0105, 0.0120, 0.30))
+])
+
+# Pyramidal through-bolt bosses on left/right sides of socket
+def pyr_s(w) = [(-w, -w), (w, -w), (w, w), (-w, w)]
+_bolt_r = loft([(0.000, pyr_s(0.0082)), (0.0025, pyr_s(0.0078)), (0.0068, pyr_s(0.0018))])
+  | rot(0, 90, 0) | move(0.0175, 0.0, 0.036)
+_bolt_l = loft([(0.000, pyr_s(0.0082)), (0.0025, pyr_s(0.0078)), (0.0068, pyr_s(0.0018))])
+  | rot(0, -90, 0) | move(-0.0175, 0.0, 0.036)
+
+# Turned decorative collar at base of top spike
+_collar = revolve([
+  (0.0000, 0.082), (0.0110, 0.082), (0.0145, 0.086), (0.0168, 0.091),
+  (0.0168, 0.095), (0.0132, 0.100), (0.0150, 0.104), (0.0140, 0.108),
+  (0.0108, 0.112), (0.0000, 0.112)
+], segs=24)
+
+# Rigid 4-sided hollow-ground thrusting spike (dague)
+def hollow_d(rx, ry, c=0.38) = [
+  (0.0, -ry), (rx * c, -ry * c), (rx, 0.0), (rx * c, ry * c),
+  (0.0,  ry), (-rx * c, ry * c), (-rx, 0.0), (-rx * c, -ry * c)
+]
+_spike = loft([
+  (0.108, hollow_d(0.0095, 0.0112, 0.44)),
+  (0.120, hollow_d(0.0118, 0.0145, 0.41)),
+  (0.145, hollow_d(0.0124, 0.0158, 0.38)),
+  (0.180, hollow_d(0.0114, 0.0144, 0.37)),
+  (0.220, hollow_d(0.0096, 0.0120, 0.37)),
+  (0.260, hollow_d(0.0074, 0.0092, 0.38)),
+  (0.300, hollow_d(0.0050, 0.0062, 0.40)),
+  (0.335, hollow_d(0.0026, 0.0032, 0.42)),
+  (0.360, hollow_d(0.0006, 0.0008, 0.45))
+])
+
+# Compact forged axe blade facing +Y
+# Built along +Z then rotated -90 around X: (x, y_local, z_local) -> (x, z_local, -y_local)
+# So negative y_local maps to +Z (upward), positive y_local maps to -Z (downward)
+def axe_sec(tx, y_top, y_bot) = [
+  (0.0, y_top), (tx * 0.72, y_top * 0.85 + y_bot * 0.15), (tx, (y_top + y_bot) * 0.5),
+  (tx * 0.72, y_top * 0.15 + y_bot * 0.85), (0.0, y_bot),
+  (-tx * 0.72, y_top * 0.15 + y_bot * 0.85), (-tx, (y_top + y_bot) * 0.5),
+  (-tx * 0.72, y_top * 0.85 + y_bot * 0.15)
+]
+
+_axe_raw = loft([
+  (0.014, axe_sec(0.0105, -0.024,  0.024)),
+  (0.032, axe_sec(0.0085, -0.023,  0.023)),
+  (0.052, axe_sec(0.0070, -0.030,  0.031)),
+  (0.072, axe_sec(0.0058, -0.044,  0.046)),
+  (0.092, axe_sec(0.0044, -0.062,  0.066)),
+  (0.108, axe_sec(0.0028, -0.076,  0.078)),
+  (0.118, axe_sec(0.0014, -0.080,  0.078)),
+  (0.123, axe_sec(0.0005, -0.074,  0.070))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.036)
+
+# Decorative quatrefoil piercing in axe blade
+_q_c = cyl(0.0042, 0.040, segs=12) | rot(0, 90, 0)
+_quatrefoil = (_q_c | move(0.0, 0.078, 0.041))
+  | add(_q_c | move(0.0, 0.078, 0.031))
+  | add(_q_c | move(0.0, 0.083, 0.036))
+  | add(_q_c | move(0.0, 0.073, 0.036))
+_axe = _axe_raw | cut(_quatrefoil)
+
+# Rear 4-pronged armor-crushing hammer facing -Y
+# Built along +Z then rotated +90 around X: (x, y_local, z_local) -> (x, -z_local, y_local)
+_h_neck = revolve([
+  (0.0000, 0.014), (0.0145, 0.014), (0.0122, 0.024), (0.0108, 0.034),
+  (0.0148, 0.040), (0.0154, 0.044), (0.0145, 0.048), (0.0114, 0.054),
+  (0.0142, 0.062), (0.0170, 0.068), (0.0000, 0.068)
+], segs=24) | rot(90, 0, 0) | move(0.0, 0.0, 0.036)
+
+_h_crown_solid = loft([
+  (0.062, oct_s(0.0150, 0.0165, 0.28)),
+  (0.074, oct_s(0.0195, 0.0215, 0.24)),
+  (0.088, oct_s(0.0220, 0.0240, 0.20)),
+  (0.102, oct_s(0.0190, 0.0205, 0.18))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.036)
+
+# U-arch channels carved into hammer face to form 4 monolithic prongs
+_u_cyl_h = cyl(0.0080, 0.060, segs=18) | rot(0, 90, 0) | move(0.0, -0.094, 0.036)
+_u_box_h = box(0.060, 0.022, 0.0160, at=(0.0, -0.105, 0.036))
+_u_cyl_v = cyl(0.0074, 0.060, segs=18) | move(0.0, -0.094, 0.036)
+_u_box_v = box(0.0148, 0.022, 0.060, at=(0.0, -0.105, 0.036))
+_h_crown = _h_crown_solid | cut(_u_cyl_h) | cut(_u_box_h) | cut(_u_cyl_v) | cut(_u_box_v)
+
+ta_poleaxe_blade_01 = _sock | add(_bolt_r) | add(_bolt_l) | add(_collar) | add(_spike)
+  | add(_axe) | add(_h_neck) | add(_h_crown)
+  | mat("ta_steel", color=(0.62, 0.64, 0.67), metallic=0.92, roughness=0.26)

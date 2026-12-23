@@ -1,0 +1,91 @@
+# Classic English Billhook Blade (ta_billhook_blade_01)
+# Length: 52.0 cm (z from 0.000 to +0.520), Origin at socket base z=0
+# Cutting hook faces +Y, rear fluke faces -Y, top thrusting spike along +Z
+
+def oct8(rx, ry, c=0.28) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# 6-point forged blade cross-section (spine at yb, mid-ridge at ym, sharp edge at ye)
+def bill_sec(yb, ym, ye, tb, tm) = [
+  (-tb, yb), (tb, yb), (tm, ym), (0.0005, ye), (-0.0005, ye), (-tm, ym)
+]
+
+# 4-point diamond cross-section for armor-piercing spikes
+def dia4(rx, ry, cy=0.0) = [
+  (0.0, cy - ry), (rx, cy), (0.0, cy + ry), (-rx, cy)
+]
+
+# Conical forged iron socket (z = -0.020 .. +0.095)
+_sock = loft([
+  (-0.020, oct8(0.0195, 0.0205, 0.30)),
+  ( 0.000, oct8(0.0192, 0.0202, 0.30)),
+  ( 0.040, oct8(0.0176, 0.0186, 0.30)),
+  ( 0.075, oct8(0.0155, 0.0168, 0.28)),
+  ( 0.095, oct8(0.0130, 0.0155, 0.26))
+])
+
+# Raised forged reinforcement ring at socket mouth
+_sock_ring = loft([
+  (-0.018, oct8(0.0198, 0.0208, 0.30)),
+  (-0.012, oct8(0.0218, 0.0228, 0.28)),
+  (-0.004, oct8(0.0218, 0.0228, 0.28)),
+  ( 0.002, oct8(0.0196, 0.0206, 0.30))
+])
+
+# Small forged base lugs (wings) at neck (z = 0.088 .. 0.104)
+_lug_f = loft([
+  (0.005, dia4(0.0065, 0.0095)),
+  (0.028, dia4(0.0045, 0.0068)),
+  (0.042, dia4(0.0012, 0.0016))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.095)
+
+_lug_b = loft([
+  (0.005, dia4(0.0065, 0.0095)),
+  (0.026, dia4(0.0042, 0.0065)),
+  (0.038, dia4(0.0012, 0.0016))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.095)
+
+# Main English billhook body sweeping up and curving into a heavy forward hook (+Y)
+_body = loft([
+  (0.082, bill_sec(-0.013, 0.006, 0.016, 0.0085, 0.0060)),
+  (0.115, bill_sec(-0.015, 0.020, 0.044, 0.0065, 0.0048)),
+  (0.155, bill_sec(-0.016, 0.034, 0.068, 0.0062, 0.0046)),
+  (0.200, bill_sec(-0.015, 0.044, 0.082, 0.0058, 0.0044)),
+  (0.245, bill_sec(-0.012, 0.046, 0.084, 0.0055, 0.0042)),
+  (0.285, bill_sec(-0.008, 0.042, 0.080, 0.0052, 0.0040)),
+  (0.320, bill_sec(-0.004, 0.044, 0.086, 0.0048, 0.0038)),
+  (0.350, bill_sec( 0.004, 0.056, 0.104, 0.0045, 0.0036))
+])
+
+# Sweeping forward crescent hook (+Y) arching forward and dipping down at the beak
+_hook = loft([
+  (0.045, bill_sec(-0.028, -0.004, 0.016, 0.0048, 0.0036)),
+  (0.072, bill_sec(-0.038, -0.012, 0.010, 0.0046, 0.0034)),
+  (0.100, bill_sec(-0.036, -0.010, 0.014, 0.0042, 0.0030)),
+  (0.125, bill_sec(-0.024,  0.000, 0.022, 0.0034, 0.0024)),
+  (0.145, bill_sec(-0.006,  0.014, 0.032, 0.0024, 0.0017)),
+  (0.160, bill_sec( 0.018,  0.030, 0.040, 0.0012, 0.0009))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.342)
+
+# Stout rear armor-piercing fluke (-Y)
+_fluke = loft([
+  (0.006, dia4(0.0068, 0.0160)),
+  (0.035, dia4(0.0055, 0.0115)),
+  (0.068, dia4(0.0034, 0.0065)),
+  (0.095, dia4(0.0010, 0.0014))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.228)
+
+# Top four-sided diamond thrusting spike (z = 0.305 .. 0.520)
+_spire = loft([
+  (0.305, dia4(0.0068, 0.0145,  0.002)),
+  (0.355, dia4(0.0062, 0.0115,  0.000)),
+  (0.420, dia4(0.0048, 0.0082,  0.000)),
+  (0.475, dia4(0.0030, 0.0050,  0.000)),
+  (0.520, dia4(0.0008, 0.0012,  0.000))
+])
+
+ta_billhook_blade_01 = _sock | add(_sock_ring) | add(_lug_f) | add(_lug_b)
+  | add(_body) | add(_hook) | add(_fluke) | add(_spire)
+  | mat("ta_steel", color=(0.50, 0.52, 0.55), metallic=0.90, roughness=0.34)

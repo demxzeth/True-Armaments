@@ -1,0 +1,43 @@
+# Flanged Mace Blade 01 - 6-Flanged Classic Gothic Head (Rounded Ribs)
+# Type: Blade | Length: 15.5 cm | Origin: z=0..0.155 | Diameter: 8.8 cm
+# Material: ta_steel
+
+# Stepped forged central sleeve with base collar rings and upper crown
+_core = revolve([
+  (0.0000, 0.000), (0.0122, 0.000), (0.0126, 0.003), (0.0142, 0.005),
+  (0.0142, 0.009), (0.0118, 0.012), (0.0136, 0.015), (0.0136, 0.019),
+  (0.0122, 0.022), (0.0128, 0.065), (0.0132, 0.115), (0.0145, 0.122),
+  (0.0145, 0.128), (0.0115, 0.132), (0.0092, 0.135), (0.0098, 0.141),
+  (0.0062, 0.149), (0.0020, 0.154), (0.0000, 0.155)
+], segs=24)
+
+# Wedge-profiled gothic flange cross-section (CCW in XY, embedded inside core at x_in=0.0085)
+def flg1_sec(x_out, hy_r, hy_m, hy_e) = [
+  (0.0085, -hy_r), (0.0085 + (x_out - 0.0085)*0.55, -hy_m),
+  (x_out, -hy_e), (x_out, hy_e),
+  (0.0085 + (x_out - 0.0085)*0.55, hy_m), (0.0085, hy_r)
+]
+
+# Single classic gothic flange with smooth rounded sweeping profile
+_flange = loft([
+  (0.018, flg1_sec(0.0145, 0.0030, 0.0022, 0.0011)),
+  (0.026, flg1_sec(0.0205, 0.0032, 0.0023, 0.0011)),
+  (0.040, flg1_sec(0.0275, 0.0034, 0.0024, 0.0012)),
+  (0.056, flg1_sec(0.0355, 0.0035, 0.0025, 0.0012)),
+  (0.072, flg1_sec(0.0418, 0.0036, 0.0025, 0.0012)),
+  (0.086, flg1_sec(0.0440, 0.0036, 0.0025, 0.0012)),
+  (0.098, flg1_sec(0.0422, 0.0035, 0.0024, 0.0012)),
+  (0.110, flg1_sec(0.0358, 0.0033, 0.0023, 0.0011)),
+  (0.120, flg1_sec(0.0255, 0.0030, 0.0021, 0.0011)),
+  (0.128, flg1_sec(0.0155, 0.0026, 0.0019, 0.0010))
+])
+
+# 6 radial flanges (Shestopyor)
+ta_flanged_mace_blade_01 = _core
+  | add(_flange)
+  | add(_flange | rot(0, 0, 60))
+  | add(_flange | rot(0, 0, 120))
+  | add(_flange | rot(0, 0, 180))
+  | add(_flange | rot(0, 0, 240))
+  | add(_flange | rot(0, 0, 300))
+  | mat("ta_steel", color=(0.56, 0.58, 0.61), metallic=0.92, roughness=0.29)

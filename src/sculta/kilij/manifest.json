@@ -1,0 +1,619 @@
+{
+  "category": "kilij",
+  "crafting_template": "OneHandedSword",
+  "pieces": [
+    {
+      "id": "ta_kilij_blade_01",
+      "type": "Blade",
+      "mesh": "ta_kilij_blade_01",
+      "sculta_file": "src/sculta/kilij/ta_kilij_blade_01.sculta",
+      "name_en": "Classic Ottoman Kilij Blade",
+      "name_ru": "Классический османский клинок клыча",
+      "tier": 4,
+      "culture": "Culture.aserai",
+      "length_cm": 78.0,
+      "weight_kg": 0.62,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "holster_mesh": "ta_kilij_blade_01_scabbard",
+      "scabbard_file": "src/sculta/kilij/ta_kilij_blade_01_scabbard.sculta",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.7
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 1.5
+      },
+      "materials": [
+        {"id": "Iron4", "count": 3},
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_kilij_blade_02",
+      "type": "Blade",
+      "mesh": "ta_kilij_blade_02",
+      "sculta_file": "src/sculta/kilij/ta_kilij_blade_02.sculta",
+      "name_en": "Early Curved Kilij Blade",
+      "name_ru": "Ранний клинок клыча с плавной дугой",
+      "tier": 3,
+      "culture": "Culture.khuzait",
+      "length_cm": 80.0,
+      "weight_kg": 0.60,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "holster_mesh": "ta_kilij_blade_02_scabbard",
+      "scabbard_file": "src/sculta/kilij/ta_kilij_blade_02_scabbard.sculta",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.3
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 1.8
+      },
+      "materials": [
+        {"id": "Iron3", "count": 3},
+        {"id": "Iron2", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_kilij_blade_03",
+      "type": "Blade",
+      "mesh": "ta_kilij_blade_03",
+      "sculta_file": "src/sculta/kilij/ta_kilij_blade_03.sculta",
+      "name_en": "Deeply-Curved Wootz Kilij Blade",
+      "name_ru": "Булатный сильно изогнутый клинок клыча",
+      "tier": 6,
+      "culture": "Culture.aserai",
+      "length_cm": 76.0,
+      "weight_kg": 0.56,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "holster_mesh": "ta_kilij_blade_03_scabbard",
+      "scabbard_file": "src/sculta/kilij/ta_kilij_blade_03_scabbard.sculta",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 4.2
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 1.3
+      },
+      "materials": [
+        {"id": "Iron6", "count": 3},
+        {"id": "Iron5", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_kilij_blade_04",
+      "type": "Blade",
+      "mesh": "ta_kilij_blade_04",
+      "sculta_file": "src/sculta/kilij/ta_kilij_blade_04.sculta",
+      "name_en": "Heavy Cavalry Yelman Kilij Blade",
+      "name_ru": "Тяжёлый кавалерийский клинок клыча с широкой елманью",
+      "tier": 5,
+      "culture": "Culture.khuzait",
+      "length_cm": 84.0,
+      "weight_kg": 0.72,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "holster_mesh": "ta_kilij_blade_04_scabbard",
+      "scabbard_file": "src/sculta/kilij/ta_kilij_blade_04_scabbard.sculta",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 4.0
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 1.4
+      },
+      "materials": [
+        {"id": "Iron5", "count": 3},
+        {"id": "Iron4", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_kilij_guard_01",
+      "type": "Guard",
+      "mesh": "ta_kilij_guard_01",
+      "sculta_file": "src/sculta/kilij/ta_kilij_guard_01.sculta",
+      "name_en": "Classic Diamond Kilij Crossguard",
+      "name_ru": "Классическая крестовина клыча с ромбовидным щитком",
+      "tier": 4,
+      "culture": "Culture.aserai",
+      "length_cm": 1.4,
+      "weight_kg": 0.14,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron4", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_kilij_guard_02",
+      "type": "Guard",
+      "mesh": "ta_kilij_guard_02",
+      "sculta_file": "src/sculta/kilij/ta_kilij_guard_02.sculta",
+      "name_en": "Compact Knobbed Kilij Crossguard",
+      "name_ru": "Укороченная крестовина клыча с «копытцами»",
+      "tier": 2,
+      "culture": "Culture.khuzait",
+      "length_cm": 1.3,
+      "weight_kg": 0.12,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron2", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_kilij_guard_03",
+      "type": "Guard",
+      "mesh": "ta_kilij_guard_03",
+      "sculta_file": "src/sculta/kilij/ta_kilij_guard_03.sculta",
+      "name_en": "Ornate Long-Langet Kilij Crossguard",
+      "name_ru": "Богатая крестовина клыча с длинными лангетами",
+      "tier": 6,
+      "culture": "Culture.aserai",
+      "length_cm": 1.6,
+      "weight_kg": 0.17,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron5", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_kilij_handle_01",
+      "type": "Handle",
+      "mesh": "ta_kilij_handle_01",
+      "sculta_file": "src/sculta/kilij/ta_kilij_handle_01.sculta",
+      "name_en": "Classic Horn Pistol-Grip Kilij Handle",
+      "name_ru": "Классическая роговая рукоять клыча с клювом",
+      "tier": 4,
+      "culture": "Culture.aserai",
+      "length_cm": 12.0,
+      "weight_kg": 0.14,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Wood", "count": 1},
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_kilij_handle_02",
+      "type": "Handle",
+      "mesh": "ta_kilij_handle_02",
+      "sculta_file": "src/sculta/kilij/ta_kilij_handle_02.sculta",
+      "name_en": "Finger-Grooved Noble Kilij Handle",
+      "name_ru": "Эргономичная благородная рукоять клыча",
+      "tier": 5,
+      "culture": "Culture.aserai",
+      "length_cm": 12.5,
+      "weight_kg": 0.15,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Wood", "count": 1},
+        {"id": "Iron4", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_kilij_handle_03",
+      "type": "Handle",
+      "mesh": "ta_kilij_handle_03",
+      "sculta_file": "src/sculta/kilij/ta_kilij_handle_03.sculta",
+      "name_en": "Ribbed Leather Cavalry Kilij Handle",
+      "name_ru": "Кавалерийская рукоять клыча с кожаной обмоткой",
+      "tier": 2,
+      "culture": "Culture.khuzait",
+      "length_cm": 11.8,
+      "weight_kg": 0.13,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Wood", "count": 1},
+        {"id": "Iron2", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_kilij_pommel_01",
+      "type": "Pommel",
+      "mesh": "ta_kilij_pommel_01",
+      "sculta_file": "src/sculta/kilij/ta_kilij_pommel_01.sculta",
+      "name_en": "Riveted Lanyard Kilij Buttcap",
+      "name_ru": "Компактное навершие клыча с заклёпкой и ушком",
+      "tier": 3,
+      "culture": "Culture.aserai",
+      "length_cm": 1.6,
+      "weight_kg": 0.06,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_kilij_pommel_02",
+      "type": "Pommel",
+      "mesh": "ta_kilij_pommel_02",
+      "sculta_file": "src/sculta/kilij/ta_kilij_pommel_02.sculta",
+      "name_en": "Faceted Ottoman Cap Pommel",
+      "name_ru": "Гранёная шапочка-навершие клыча",
+      "tier": 5,
+      "culture": "Culture.empire",
+      "length_cm": 2.0,
+      "weight_kg": 0.08,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron4", "count": 1}
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ta_kilij_item_01",
+      "name_en": "Frontier Scout's Kilij",
+      "name_ru": "Клыч пограничного разведчика",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_02",
+        "Guard": "ta_kilij_guard_02",
+        "Handle": "ta_kilij_handle_03",
+        "Pommel": "ta_kilij_pommel_01"
+      }
+    },
+    {
+      "id": "ta_kilij_item_02",
+      "name_en": "Desert Raider's Early Kilij",
+      "name_ru": "Ранний клыч пустынного налётчика",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_02",
+        "Guard": "ta_kilij_guard_02",
+        "Handle": "ta_kilij_handle_01",
+        "Pommel": "ta_kilij_pommel_01"
+      }
+    },
+    {
+      "id": "ta_kilij_item_03",
+      "name_en": "Imperial Auxiliary Sabre-Kilij",
+      "name_ru": "Трофейный клыч имперского наёмника",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_02",
+        "Guard": "ta_kilij_guard_02",
+        "Handle": "ta_kilij_handle_03",
+        "Pommel": "ta_kilij_pommel_02"
+      }
+    },
+    {
+      "id": "ta_kilij_item_04",
+      "name_en": "Steppe Rider's Curved Kilij",
+      "name_ru": "Степной конный клыч",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_02",
+        "Guard": "ta_kilij_guard_01",
+        "Handle": "ta_kilij_handle_03",
+        "Pommel": "ta_kilij_pommel_01"
+      }
+    },
+    {
+      "id": "ta_kilij_item_05",
+      "name_en": "Garrison Janissary Kilij",
+      "name_ru": "Гарнизонный клыч янычара",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_01",
+        "Guard": "ta_kilij_guard_02",
+        "Handle": "ta_kilij_handle_03",
+        "Pommel": "ta_kilij_pommel_01"
+      }
+    },
+    {
+      "id": "ta_kilij_item_06",
+      "name_en": "Eastern Borderland Kilij",
+      "name_ru": "Клыч восточного порубежья",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_02",
+        "Guard": "ta_kilij_guard_01",
+        "Handle": "ta_kilij_handle_01",
+        "Pommel": "ta_kilij_pommel_02"
+      }
+    },
+    {
+      "id": "ta_kilij_item_07",
+      "name_en": "Classic Ottoman Kilij",
+      "name_ru": "Классический османский клыч",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_01",
+        "Guard": "ta_kilij_guard_01",
+        "Handle": "ta_kilij_handle_01",
+        "Pommel": "ta_kilij_pommel_01"
+      }
+    },
+    {
+      "id": "ta_kilij_item_08",
+      "name_en": "Mamluk Trooper's Kilij",
+      "name_ru": "Клыч мамлюкского всадника",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_01",
+        "Guard": "ta_kilij_guard_01",
+        "Handle": "ta_kilij_handle_03",
+        "Pommel": "ta_kilij_pommel_02"
+      }
+    },
+    {
+      "id": "ta_kilij_item_09",
+      "name_en": "Anatolian Sipahi Kilij",
+      "name_ru": "Клыч анатолийского сипаха",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_01",
+        "Guard": "ta_kilij_guard_01",
+        "Handle": "ta_kilij_handle_02",
+        "Pommel": "ta_kilij_pommel_01"
+      }
+    },
+    {
+      "id": "ta_kilij_item_10",
+      "name_en": "Noyan's Guard Kilij",
+      "name_ru": "Клыч гвардии нойона",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_01",
+        "Guard": "ta_kilij_guard_01",
+        "Handle": "ta_kilij_handle_01",
+        "Pommel": "ta_kilij_pommel_02"
+      }
+    },
+    {
+      "id": "ta_kilij_item_11",
+      "name_en": "Imperial Cataphract Trophy Kilij",
+      "name_ru": "Трофейный клыч имперского катафрактария",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_01",
+        "Guard": "ta_kilij_guard_02",
+        "Handle": "ta_kilij_handle_02",
+        "Pommel": "ta_kilij_pommel_02"
+      }
+    },
+    {
+      "id": "ta_kilij_item_12",
+      "name_en": "Crimean Horseman's Heavy Kilij",
+      "name_ru": "Тяжёлый крымский конный клыч",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_04",
+        "Guard": "ta_kilij_guard_02",
+        "Handle": "ta_kilij_handle_03",
+        "Pommel": "ta_kilij_pommel_01"
+      }
+    },
+    {
+      "id": "ta_kilij_item_13",
+      "name_en": "Deli Shock-Cavalry Kilij",
+      "name_ru": "Ударный кавалерийский клыч дели",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_04",
+        "Guard": "ta_kilij_guard_01",
+        "Handle": "ta_kilij_handle_03",
+        "Pommel": "ta_kilij_pommel_02"
+      }
+    },
+    {
+      "id": "ta_kilij_item_14",
+      "name_en": "Faris Heavy Yelman Kilij",
+      "name_ru": "Тяжёлый клыч фариса с широкой елманью",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_04",
+        "Guard": "ta_kilij_guard_01",
+        "Handle": "ta_kilij_handle_01",
+        "Pommel": "ta_kilij_pommel_01"
+      }
+    },
+    {
+      "id": "ta_kilij_item_15",
+      "name_en": "Balkan Stradiot War Kilij",
+      "name_ru": "Боевой клыч балканского страдиота",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_04",
+        "Guard": "ta_kilij_guard_01",
+        "Handle": "ta_kilij_handle_02",
+        "Pommel": "ta_kilij_pommel_02"
+      }
+    },
+    {
+      "id": "ta_kilij_item_16",
+      "name_en": "Beg's Noble Horn Kilij",
+      "name_ru": "Благородный клыч бея",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_01",
+        "Guard": "ta_kilij_guard_03",
+        "Handle": "ta_kilij_handle_01",
+        "Pommel": "ta_kilij_pommel_01"
+      }
+    },
+    {
+      "id": "ta_kilij_item_17",
+      "name_en": "Pasha's Long-Langet Kilij",
+      "name_ru": "Парадный клыч паши с длинными лангетами",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_01",
+        "Guard": "ta_kilij_guard_03",
+        "Handle": "ta_kilij_handle_02",
+        "Pommel": "ta_kilij_pommel_02"
+      }
+    },
+    {
+      "id": "ta_kilij_item_18",
+      "name_en": "Khanate Warlord's Broad Kilij",
+      "name_ru": "Широкий клыч ханского полководца",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_04",
+        "Guard": "ta_kilij_guard_03",
+        "Handle": "ta_kilij_handle_01",
+        "Pommel": "ta_kilij_pommel_02"
+      }
+    },
+    {
+      "id": "ta_kilij_item_19",
+      "name_en": "Shamshir-Curved Duellist's Kilij",
+      "name_ru": "Дуэльный сильно изогнутый клыч",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_03",
+        "Guard": "ta_kilij_guard_02",
+        "Handle": "ta_kilij_handle_01",
+        "Pommel": "ta_kilij_pommel_01"
+      }
+    },
+    {
+      "id": "ta_kilij_item_20",
+      "name_en": "Damascus Wootz Cavalry Kilij",
+      "name_ru": "Дамасский кавалерийский клыч",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_03",
+        "Guard": "ta_kilij_guard_01",
+        "Handle": "ta_kilij_handle_02",
+        "Pommel": "ta_kilij_pommel_01"
+      }
+    },
+    {
+      "id": "ta_kilij_item_21",
+      "name_en": "Imperial Strategos's Eastern Kilij",
+      "name_ru": "Восточный булатный клыч стратега",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_03",
+        "Guard": "ta_kilij_guard_03",
+        "Handle": "ta_kilij_handle_01",
+        "Pommel": "ta_kilij_pommel_02"
+      }
+    },
+    {
+      "id": "ta_kilij_item_22",
+      "name_en": "Steppe Khan's Wootz Kilij",
+      "name_ru": "Булатный клыч степного хана",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_03",
+        "Guard": "ta_kilij_guard_01",
+        "Handle": "ta_kilij_handle_01",
+        "Pommel": "ta_kilij_pommel_02"
+      }
+    },
+    {
+      "id": "ta_kilij_item_23",
+      "name_en": "Grand Vizier's Heavy Kilij",
+      "name_ru": "Тяжёлый булатный клыч великого визиря",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_04",
+        "Guard": "ta_kilij_guard_03",
+        "Handle": "ta_kilij_handle_02",
+        "Pommel": "ta_kilij_pommel_01"
+      }
+    },
+    {
+      "id": "ta_kilij_item_24",
+      "name_en": "Sultan's Imperial Wootz Kilij",
+      "name_ru": "Султанский булатный клыч",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_kilij_blade_03",
+        "Guard": "ta_kilij_guard_03",
+        "Handle": "ta_kilij_handle_02",
+        "Pommel": "ta_kilij_pommel_02"
+      }
+    }
+  ]
+}

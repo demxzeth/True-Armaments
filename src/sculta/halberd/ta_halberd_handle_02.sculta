@@ -1,0 +1,71 @@
+# Riveted Dark Oak Halberd Shaft (ta_halberd_handle_02)
+# Length: 215.0 cm (z from -1.075 to +1.075), Origin at center z=0
+# Multi-material parts: ta_halberd_handle_02_wood (ta_dark_wood), ta_halberd_handle_02_metal (ta_steel)
+
+def oct8(rx, ry, c=0.26) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Long straight dark oak shaft (~32x37 mm)
+ta_halberd_handle_02_wood = loft([
+  (-1.075, oct8(0.0155, 0.0170, 0.28)),
+  (-1.020, oct8(0.0165, 0.0182, 0.26)),
+  (-0.500, oct8(0.0172, 0.0190, 0.25)),
+  ( 0.000, oct8(0.0174, 0.0192, 0.25)),
+  ( 0.500, oct8(0.0174, 0.0192, 0.25)),
+  ( 1.020, oct8(0.0168, 0.0186, 0.26)),
+  ( 1.075, oct8(0.0160, 0.0180, 0.28))
+]) | mat("ta_dark_wood", color=(0.24, 0.16, 0.10), metallic=0.0, roughness=0.62)
+
+# Extra-long side langets (70 cm) on -X and +X faces
+_langet_r = loft([
+  (0.375, oct8(0.0018, 0.0036, 0.25)),
+  (0.405, oct8(0.0030, 0.0080, 0.22)),
+  (1.045, oct8(0.0030, 0.0084, 0.22)),
+  (1.075, oct8(0.0024, 0.0072, 0.24))
+]) | move(0.0168, 0.0, 0.0)
+
+_langet_l = _langet_r | mirror(x)
+
+# Shorter front/back reinforcement straps near the top (36 cm)
+_strap_f = loft([
+  (0.715, oct8(0.0034, 0.0018, 0.25)),
+  (0.740, oct8(0.0070, 0.0028, 0.22)),
+  (1.050, oct8(0.0072, 0.0028, 0.22)),
+  (1.075, oct8(0.0062, 0.0022, 0.24))
+]) | move(0.0, 0.0186, 0.0)
+
+_strap_b = _strap_f | mirror(y)
+
+# Two forged iron clamping bands
+def clamp_band(zm, rx, ry) = loft([
+  (zm - 0.012, oct8(rx, ry, 0.26)),
+  (zm - 0.008, oct8(rx + 0.0020, ry + 0.0020, 0.24)),
+  (zm + 0.008, oct8(rx + 0.0020, ry + 0.0020, 0.24)),
+  (zm + 0.012, oct8(rx, ry, 0.26))
+])
+
+_band1 = clamp_band(0.420, 0.0182, 0.0198)
+_band2 = clamp_band(0.760, 0.0182, 0.0198)
+
+# Dense rows of heavy dome-headed rivets along side langets & upper straps
+_riv_x = sphere(0.0032, segs=10, rings=6) | scale(0.6, 1.0, 1.0)
+_riv_y = sphere(0.0030, segs=10, rings=6) | scale(1.0, 0.6, 1.0)
+
+_rivets = union([
+  _riv_x | move( 0.0196, 0.0, 0.480), _riv_x | move(-0.0196, 0.0, 0.480),
+  _riv_x | move( 0.0196, 0.0, 0.560), _riv_x | move(-0.0196, 0.0, 0.560),
+  _riv_x | move( 0.0196, 0.0, 0.640), _riv_x | move(-0.0196, 0.0, 0.640),
+  _riv_x | move( 0.0196, 0.0, 0.720), _riv_x | move(-0.0196, 0.0, 0.720),
+  _riv_x | move( 0.0196, 0.0, 0.830), _riv_x | move(-0.0196, 0.0, 0.830),
+  _riv_x | move( 0.0196, 0.0, 0.910), _riv_x | move(-0.0196, 0.0, 0.910),
+  _riv_x | move( 0.0194, 0.0, 0.990), _riv_x | move(-0.0194, 0.0, 0.990),
+  _riv_y | move(0.0,  0.0212, 0.810), _riv_y | move(0.0, -0.0212, 0.810),
+  _riv_y | move(0.0,  0.0212, 0.920), _riv_y | move(0.0, -0.0212, 0.920),
+  _riv_y | move(0.0,  0.0210, 1.010), _riv_y | move(0.0, -0.0210, 1.010)
+])
+
+ta_halberd_handle_02_metal = _langet_r | add(_langet_l) | add(_strap_f) | add(_strap_b)
+  | add(_band1) | add(_band2) | add(_rivets)
+  | mat("ta_steel", color=(0.44, 0.46, 0.49), metallic=0.90, roughness=0.38)

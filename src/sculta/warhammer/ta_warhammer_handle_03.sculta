@@ -1,0 +1,90 @@
+# 2H Warhammer Handle 03 - 140cm Oak Polearm Shaft with Long Langets & Dual Leather Grips
+# Type: Handle | Length: 140.0 cm | Origin: center z=0 (z = -0.700 .. +0.700)
+# Multi-material parts: _wood (ta_ash_wood), _metal (ta_steel), _leather (ta_leather)
+
+def oct_h3(rx, ry, c=0.24) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# 1. Heavy 140cm oak/ash pole shaft
+ta_warhammer_handle_03_wood = loft([
+  (-0.700, oct_h3(0.0158, 0.0178, 0.24)),
+  (-0.350, oct_h3(0.0164, 0.0184, 0.24)),
+  ( 0.050, oct_h3(0.0168, 0.0190, 0.22)),
+  ( 0.450, oct_h3(0.0172, 0.0194, 0.22)),
+  ( 0.700, oct_h3(0.0178, 0.0200, 0.22))
+]) | mat("ta_ash_wood", color=(0.30, 0.20, 0.12), metallic=0.0, roughness=0.74)
+
+# 2. Long 36cm spear-tipped forged steel langets (z=+0.340..+0.700) + 5 rivets/side + grip bands
+def lang3_r(x_in, x_out, hy) = [
+  (x_in, -hy), (x_out, -hy*0.72), (x_out, hy*0.72), (x_in, hy)
+]
+_lang_r = loft([
+  (0.340, lang3_r(0.0130, 0.0192, 0.0016)),
+  (0.362, lang3_r(0.0130, 0.0198, 0.0095)),
+  (0.410, lang3_r(0.0130, 0.0202, 0.0130)),
+  (0.660, lang3_r(0.0130, 0.0204, 0.0140)),
+  (0.700, lang3_r(0.0130, 0.0206, 0.0144))
+])
+_lang_l = _lang_r | mirror(x)
+
+def riv3(z_pos) = revolve([
+  (0.0, 0.0), (0.0040, 0.0), (0.0040, 0.0014), (0.0026, 0.0026), (0.0, 0.0032)
+], segs=12) | rot(0, 90, 0) | move(0.0196, 0.0, z_pos)
+
+_rivs_r = riv3(0.388) | add(riv3(0.458)) | add(riv3(0.528)) | add(riv3(0.598)) | add(riv3(0.662))
+_rivs_l = _rivs_r | mirror(x)
+
+# Forged grip-border steel bands
+_band_top = loft([
+  (0.072, oct_h3(0.0184, 0.0206, 0.24)),
+  (0.076, oct_h3(0.0192, 0.0214, 0.24)),
+  (0.092, oct_h3(0.0192, 0.0214, 0.24)),
+  (0.096, oct_h3(0.0180, 0.0202, 0.24))
+])
+_band_bot = loft([
+  (-0.448, oct_h3(0.0178, 0.0200, 0.24)),
+  (-0.444, oct_h3(0.0186, 0.0208, 0.24)),
+  (-0.428, oct_h3(0.0186, 0.0208, 0.24)),
+  (-0.424, oct_h3(0.0174, 0.0196, 0.24))
+])
+
+ta_warhammer_handle_03_metal = _lang_r | add(_lang_l) | add(_rivs_r) | add(_rivs_l)
+  | add(_band_top) | add(_band_bot)
+  | mat("ta_steel", color=(0.55, 0.57, 0.60), metallic=0.92, roughness=0.32)
+
+# 3. Dual leather grip wraps (upper front hand + lower rear hand)
+_grip_up = loft([
+  (-0.120, oct_h3(0.0176, 0.0198, 0.28)),
+  (-0.104, oct_h3(0.0188, 0.0210, 0.28)),
+  (-0.086, oct_h3(0.0180, 0.0202, 0.28)),
+  (-0.068, oct_h3(0.0189, 0.0211, 0.28)),
+  (-0.050, oct_h3(0.0181, 0.0203, 0.28)),
+  (-0.032, oct_h3(0.0190, 0.0212, 0.28)),
+  (-0.014, oct_h3(0.0181, 0.0203, 0.28)),
+  ( 0.004, oct_h3(0.0190, 0.0212, 0.28)),
+  ( 0.022, oct_h3(0.0182, 0.0204, 0.28)),
+  ( 0.040, oct_h3(0.0190, 0.0212, 0.28)),
+  ( 0.058, oct_h3(0.0182, 0.0204, 0.28)),
+  ( 0.075, oct_h3(0.0178, 0.0200, 0.28))
+])
+
+_grip_lo = loft([
+  (-0.696, oct_h3(0.0170, 0.0190, 0.28)),
+  (-0.678, oct_h3(0.0182, 0.0204, 0.28)),
+  (-0.656, oct_h3(0.0174, 0.0195, 0.28)),
+  (-0.634, oct_h3(0.0183, 0.0205, 0.28)),
+  (-0.612, oct_h3(0.0175, 0.0196, 0.28)),
+  (-0.590, oct_h3(0.0184, 0.0206, 0.28)),
+  (-0.568, oct_h3(0.0176, 0.0197, 0.28)),
+  (-0.546, oct_h3(0.0184, 0.0206, 0.28)),
+  (-0.524, oct_h3(0.0176, 0.0197, 0.28)),
+  (-0.502, oct_h3(0.0184, 0.0206, 0.28)),
+  (-0.480, oct_h3(0.0177, 0.0198, 0.28)),
+  (-0.460, oct_h3(0.0184, 0.0205, 0.28)),
+  (-0.445, oct_h3(0.0172, 0.0194, 0.28))
+])
+
+ta_warhammer_handle_03_leather = _grip_up | add(_grip_lo)
+  | mat("ta_leather", color=(0.19, 0.14, 0.11), metallic=0.0, roughness=0.78)

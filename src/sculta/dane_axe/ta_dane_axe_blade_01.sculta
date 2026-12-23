@@ -1,0 +1,78 @@
+# Dane Axe Blade 01 - Classic Petersen Type M Broadaxe Head
+# Category: dane_axe | Piece: Blade | Length: 17.5 cm (from z=0 to upper horn, 24.5 cm edge span)
+# Origin: z=0 at bottom of socket, cutting edge along +Y, poll along -Y
+
+# 1. Forged blade disc with authentic thickness taper, welded steel ridge, and curved bevel
+# Revolved around X after rot(0,90,0); arc center at (0, -0.065, 0.045), R_edge = 0.270 m
+_disc = revolve([
+  (0.0000, -0.0085), (0.0880, -0.0080), (0.1120, -0.0042), (0.1450, -0.0022),
+  (0.2150, -0.0018), (0.2420, -0.0025), (0.2520, -0.0023), (0.2640, -0.0010),
+  (0.2700, -0.0003), (0.2700,  0.0003), (0.2640,  0.0010), (0.2520,  0.0023),
+  (0.2420,  0.0025), (0.2150,  0.0018), (0.1450,  0.0022), (0.1120,  0.0042),
+  (0.0880,  0.0080), (0.0000,  0.0085)
+], segs=48) | rot(0, 90, 0) | move(0.0, -0.065, 0.045)
+
+# 2. 2D silhouette mask in (x_2d = -z_world, y_2d = y_world), extruded across X
+# Concave upper/lower sweeps flaring from narrow neck to wide sweeping horns
+_mask = extrude2d([
+  (-0.012, 0.015), (-0.008, 0.042), ( 0.002, 0.072), ( 0.018, 0.102),
+  ( 0.038, 0.130), ( 0.060, 0.156), ( 0.075, 0.177), ( 0.085, 0.218),
+  (-0.185, 0.218), (-0.170, 0.174), (-0.142, 0.144), (-0.112, 0.114),
+  (-0.084, 0.084), (-0.064, 0.054), (-0.054, 0.028), (-0.052, 0.015)
+], -0.025, 0.025) | rot(0, 90, 0)
+
+_blade_body = _disc | intersect(_mask)
+
+# 3. Reinforced neck bridge connecting socket to blade smoothly
+def neck_sec(rx, z_bot, z_top) = [
+  (0.0, -z_top), (rx*0.85, -(z_top - (z_top-z_bot)*0.15)), (rx, -(z_top+z_bot)*0.5),
+  (rx*0.85, -(z_bot + (z_top-z_bot)*0.15)), (0.0, -z_bot),
+  (-rx*0.85, -(z_bot + (z_top-z_bot)*0.15)), (-rx, -(z_top+z_bot)*0.5),
+  (-rx*0.85, -(z_top - (z_top-z_bot)*0.15))
+]
+_neck = loft([
+  (0.010, neck_sec(0.0135, 0.012, 0.054)),
+  (0.028, neck_sec(0.0095, 0.012, 0.053)),
+  (0.048, neck_sec(0.0062, 0.008, 0.058)),
+  (0.068, neck_sec(0.0036, 0.000, 0.070))
+]) | rot(-90, 0, 0)
+
+# 4. Oval-teardrop Scandinavian socket (eye) with cheek lugs (z = 0.000..0.068)
+def eye_sec(rx, ry_back, ry_front, flat=0.45) = [
+  (-rx*flat, -ry_back), ( rx*flat, -ry_back), ( rx, -ry_back*0.40), ( rx, ry_front*0.35),
+  ( rx*0.58,  ry_front), (-rx*0.58,  ry_front), (-rx, ry_front*0.35), (-rx, -ry_back*0.40)
+]
+_eye = loft([
+  (0.008, eye_sec(0.0205, 0.0245, 0.0230, 0.50)),
+  (0.016, eye_sec(0.0218, 0.0255, 0.0240, 0.48)),
+  (0.034, eye_sec(0.0215, 0.0250, 0.0240, 0.48)),
+  (0.052, eye_sec(0.0218, 0.0255, 0.0240, 0.48)),
+  (0.060, eye_sec(0.0205, 0.0245, 0.0230, 0.50))
+])
+
+# Classic triangular Viking cheek lugs (top & bottom on both sides)
+def lug_sec(rx, ry) = [
+  (-rx, -ry*0.45), (rx, -ry*0.45), (rx, ry*0.45), (-rx, ry*0.45)
+]
+_lug_bot = loft([
+  (0.000, lug_sec(0.0200, 0.0040)),
+  (0.005, lug_sec(0.0206, 0.0095)),
+  (0.012, lug_sec(0.0212, 0.0160))
+]) | move(0.0, -0.002, 0.0)
+
+_lug_top = loft([
+  (0.056, lug_sec(0.0212, 0.0160)),
+  (0.063, lug_sec(0.0206, 0.0095)),
+  (0.068, lug_sec(0.0200, 0.0040))
+]) | move(0.0, -0.002, 0.0)
+
+# Subtle top socket recess (4 mm deep, solid interior for flush Bannerlord Handle mating at z=0)
+_eye_bore = loft([
+  (0.056, eye_sec(0.0138, 0.0172, 0.0168, 0.40)),
+  (0.070, eye_sec(0.0145, 0.0180, 0.0175, 0.40))
+])
+
+_socket = _eye | add(_lug_bot) | add(_lug_top) | cut(_eye_bore)
+
+ta_dane_axe_blade_01 = _socket | add(_neck) | add(_blade_body)
+  | mat("ta_steel", color=(0.54, 0.56, 0.60), metallic=0.92, roughness=0.30)

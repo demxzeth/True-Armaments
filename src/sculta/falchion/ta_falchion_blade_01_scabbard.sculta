@@ -1,0 +1,62 @@
+# Falchion Scabbard 01 - Conyers / Cleaver Scabbard matching ta_falchion_blade_01
+# Mouth at z=0, length 69.0 cm (0.690 m), +4.0 mm clearance around blade_01
+# Multi-material: ta_falchion_blade_01_scabbard_leather + ta_falchion_blade_01_scabbard_metal
+
+def fsc1_sec(yc, we, ws, tx) = [
+  (0.0,        yc - ws),
+  (tx * 0.78,  yc - ws * 0.72),
+  (tx,         yc),
+  (tx * 0.78,  yc + we * 0.72),
+  (0.0,        yc + we),
+  (-tx * 0.78, yc + we * 0.72),
+  (-tx,        yc),
+  (-tx * 0.78, yc - ws * 0.72)
+]
+
+ta_falchion_blade_01_scabbard_leather = loft([
+  (0.004, fsc1_sec( 0.0000, 0.0265, 0.0235, 0.0076)),
+  (0.060, fsc1_sec(-0.0003, 0.0285, 0.0235, 0.0075)),
+  (0.140, fsc1_sec(-0.0008, 0.0330, 0.0236, 0.0073)),
+  (0.240, fsc1_sec(-0.0014, 0.0400, 0.0240, 0.0071)),
+  (0.340, fsc1_sec(-0.0020, 0.0485, 0.0244, 0.0069)),
+  (0.440, fsc1_sec(-0.0024, 0.0590, 0.0248, 0.0067)),
+  (0.515, fsc1_sec(-0.0026, 0.0672, 0.0252, 0.0065)),
+  (0.560, fsc1_sec(-0.0045, 0.0658, 0.0240, 0.0063)),
+  (0.600, fsc1_sec(-0.0080, 0.0562, 0.0214, 0.0061)),
+  (0.635, fsc1_sec(-0.0125, 0.0402, 0.0176, 0.0058)),
+  (0.665, fsc1_sec(-0.0176, 0.0210, 0.0124, 0.0054)),
+  (0.684, fsc1_sec(-0.0210, 0.0075, 0.0065, 0.0046))
+]) | mat("ta_leather", color=(0.20, 0.12, 0.08), metallic=0.04, roughness=0.76)
+
+# Forged steel locket (throat) at z=0..0.072
+_locket = loft([
+  (0.000, fsc1_sec( 0.0000, 0.0285, 0.0255, 0.0092)),
+  (0.008, fsc1_sec(-0.0001, 0.0280, 0.0250, 0.0088)),
+  (0.064, fsc1_sec(-0.0003, 0.0300, 0.0248, 0.0086)),
+  (0.072, fsc1_sec(-0.0004, 0.0295, 0.0242, 0.0082))
+])
+
+# Suspension band with spine-side ring at z=0.140..0.172
+_band1 = loft([
+  (0.138, fsc1_sec(-0.0008, 0.0342, 0.0248, 0.0084)),
+  (0.144, fsc1_sec(-0.0008, 0.0352, 0.0258, 0.0090)),
+  (0.166, fsc1_sec(-0.0010, 0.0366, 0.0258, 0.0090)),
+  (0.172, fsc1_sec(-0.0010, 0.0358, 0.0248, 0.0084))
+])
+_lug1 = sphere(0.0050, segs=14, rings=10) | move(0.0, -0.0280, 0.155)
+_ring1 = torus(0.0120, 0.0022, segs=18, rings=10) | rot(0, 90, 0) | move(0.0, -0.0395, 0.155)
+
+# Steel chape (tip ferrule) at z=0.610..0.690 with rounded finial
+_chape = loft([
+  (0.610, fsc1_sec(-0.0092, 0.0525, 0.0218, 0.0072)),
+  (0.618, fsc1_sec(-0.0102, 0.0490, 0.0208, 0.0070)),
+  (0.648, fsc1_sec(-0.0148, 0.0335, 0.0165, 0.0066)),
+  (0.674, fsc1_sec(-0.0192, 0.0155, 0.0108, 0.0058)),
+  (0.688, fsc1_sec(-0.0216, 0.0060, 0.0055, 0.0048))
+])
+_finial = sphere(0.0048, segs=14, rings=10) | move(0.0, -0.0218, 0.690)
+
+ta_falchion_blade_01_scabbard_metal = _locket
+  | add(_band1) | add(_lug1) | add(_ring1)
+  | add(_chape) | add(_finial)
+  | mat("ta_steel", color=(0.45, 0.47, 0.50), metallic=0.88, roughness=0.38)

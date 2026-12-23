@@ -1,0 +1,613 @@
+{
+  "category": "shamshir",
+  "crafting_template": "OneHandedSword",
+  "pieces": [
+    {
+      "id": "ta_shamshir_blade_01",
+      "type": "Blade",
+      "mesh": "ta_shamshir_blade_01",
+      "sculta_file": "src/sculta/shamshir/ta_shamshir_blade_01.sculta",
+      "name_en": "Classic Persian Shamshir Blade",
+      "name_ru": "Классический персидский клинок шамшира",
+      "tier": 4,
+      "culture": "Culture.aserai",
+      "length_cm": 82.0,
+      "weight_kg": 0.50,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "holster_mesh": "ta_shamshir_blade_01_scabbard",
+      "scabbard_file": "src/sculta/shamshir/ta_shamshir_blade_01_scabbard.sculta",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.6
+      },
+      "excluded_features": "thrust",
+      "materials": [
+        {"id": "Iron4", "count": 3},
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_shamshir_blade_02",
+      "type": "Blade",
+      "mesh": "ta_shamshir_blade_02",
+      "sculta_file": "src/sculta/shamshir/ta_shamshir_blade_02.sculta",
+      "name_en": "Slender Long Cavalry Shamshir Blade",
+      "name_ru": "Изящный длинный кавалерийский клинок шамшира",
+      "tier": 3,
+      "culture": "Culture.khuzait",
+      "length_cm": 87.0,
+      "weight_kg": 0.48,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "holster_mesh": "ta_shamshir_blade_02_scabbard",
+      "scabbard_file": "src/sculta/shamshir/ta_shamshir_blade_02_scabbard.sculta",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.3
+      },
+      "excluded_features": "thrust",
+      "materials": [
+        {"id": "Iron3", "count": 3},
+        {"id": "Iron2", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_shamshir_blade_03",
+      "type": "Blade",
+      "mesh": "ta_shamshir_blade_03",
+      "sculta_file": "src/sculta/shamshir/ta_shamshir_blade_03.sculta",
+      "name_en": "Fullered-Spine Shamshir Blade",
+      "name_ru": "Клинок шамшира с лёгким долом у обуха",
+      "tier": 5,
+      "culture": "Culture.aserai",
+      "length_cm": 83.0,
+      "weight_kg": 0.52,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "holster_mesh": "ta_shamshir_blade_03_scabbard",
+      "scabbard_file": "src/sculta/shamshir/ta_shamshir_blade_03_scabbard.sculta",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.9
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 1.1
+      },
+      "materials": [
+        {"id": "Iron5", "count": 3},
+        {"id": "Iron4", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_shamshir_blade_04",
+      "type": "Blade",
+      "mesh": "ta_shamshir_blade_04",
+      "sculta_file": "src/sculta/shamshir/ta_shamshir_blade_04.sculta",
+      "name_en": "Heavy Khorasan Wootz Shamshir Blade",
+      "name_ru": "Тяжёлый булатный клинок шамшира с выраженным остриём",
+      "tier": 6,
+      "culture": "Culture.aserai",
+      "length_cm": 80.0,
+      "weight_kg": 0.60,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "holster_mesh": "ta_shamshir_blade_04_scabbard",
+      "scabbard_file": "src/sculta/shamshir/ta_shamshir_blade_04_scabbard.sculta",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 4.2
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 1.3
+      },
+      "materials": [
+        {"id": "Iron6", "count": 3},
+        {"id": "Iron5", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_shamshir_guard_01",
+      "type": "Guard",
+      "mesh": "ta_shamshir_guard_01",
+      "sculta_file": "src/sculta/shamshir/ta_shamshir_guard_01.sculta",
+      "name_en": "Classic Slender Persian Crossguard",
+      "name_ru": "Классическая тонкая крестовина шамшира с лангетами",
+      "tier": 4,
+      "culture": "Culture.aserai",
+      "length_cm": 1.2,
+      "weight_kg": 0.10,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron4", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_shamshir_guard_02",
+      "type": "Guard",
+      "mesh": "ta_shamshir_guard_02",
+      "sculta_file": "src/sculta/shamshir/ta_shamshir_guard_02.sculta",
+      "name_en": "Shortened Teardrop Shamshir Crossguard",
+      "name_ru": "Укороченная крестовина шамшира с каплевидными концами",
+      "tier": 2,
+      "culture": "Culture.khuzait",
+      "length_cm": 1.3,
+      "weight_kg": 0.09,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron2", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_shamshir_guard_03",
+      "type": "Guard",
+      "mesh": "ta_shamshir_guard_03",
+      "sculta_file": "src/sculta/shamshir/ta_shamshir_guard_03.sculta",
+      "name_en": "Ornate Elongated Faceted Shamshir Crossguard",
+      "name_ru": "Богатая крестовина шамшира с гранёными усами",
+      "tier": 6,
+      "culture": "Culture.aserai",
+      "length_cm": 1.4,
+      "weight_kg": 0.13,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron5", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_shamshir_handle_01",
+      "type": "Handle",
+      "mesh": "ta_shamshir_handle_01",
+      "sculta_file": "src/sculta/shamshir/ta_shamshir_handle_01.sculta",
+      "name_en": "Classic Dark-Horn Pistol-Grip Shamshir Handle",
+      "name_ru": "Классическая роговая рукоять шамшира с клювом",
+      "tier": 4,
+      "culture": "Culture.aserai",
+      "length_cm": 11.4,
+      "weight_kg": 0.11,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Wood", "count": 1},
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_shamshir_handle_02",
+      "type": "Handle",
+      "mesh": "ta_shamshir_handle_02",
+      "sculta_file": "src/sculta/shamshir/ta_shamshir_handle_02.sculta",
+      "name_en": "Leather-Wrapped Cavalry Shamshir Handle",
+      "name_ru": "Кавалерийская кожаная рукоять шамшира с клювом",
+      "tier": 2,
+      "culture": "Culture.khuzait",
+      "length_cm": 12.0,
+      "weight_kg": 0.12,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Wood", "count": 1},
+        {"id": "Iron2", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_shamshir_handle_03",
+      "type": "Handle",
+      "mesh": "ta_shamshir_handle_03",
+      "sculta_file": "src/sculta/shamshir/ta_shamshir_handle_03.sculta",
+      "name_en": "Royal Faceted Pale-Wood Shamshir Handle",
+      "name_ru": "Парадная гранёная рукоять шамшира с золочёной обоймой",
+      "tier": 6,
+      "culture": "Culture.aserai",
+      "length_cm": 11.2,
+      "weight_kg": 0.12,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Wood", "count": 1},
+        {"id": "Iron5", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_shamshir_pommel_01",
+      "type": "Pommel",
+      "mesh": "ta_shamshir_pommel_01",
+      "sculta_file": "src/sculta/shamshir/ta_shamshir_pommel_01.sculta",
+      "name_en": "Riveted Metal Beak Buttcap",
+      "name_ru": "Металлическая оковка клюва шамшира с заклёпкой",
+      "tier": 3,
+      "culture": "Culture.aserai",
+      "length_cm": 1.6,
+      "weight_kg": 0.05,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_shamshir_pommel_02",
+      "type": "Pommel",
+      "mesh": "ta_shamshir_pommel_02",
+      "sculta_file": "src/sculta/shamshir/ta_shamshir_pommel_02.sculta",
+      "name_en": "Faceted Persian Cap Pommel",
+      "name_ru": "Гранёная персидская шапочка-навершие шамшира",
+      "tier": 5,
+      "culture": "Culture.aserai",
+      "length_cm": 2.0,
+      "weight_kg": 0.07,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron5", "count": 1}
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ta_shamshir_item_01",
+      "name_en": "Steppe Rider Shamshir",
+      "name_ru": "Степной всаднический шамшир",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_02",
+        "Guard": "ta_shamshir_guard_02",
+        "Handle": "ta_shamshir_handle_02",
+        "Pommel": "ta_shamshir_pommel_01"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_02",
+      "name_en": "Desert Outrider Shamshir",
+      "name_ru": "Шамшир пустынного разведчика",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_02",
+        "Guard": "ta_shamshir_guard_02",
+        "Handle": "ta_shamshir_handle_01",
+        "Pommel": "ta_shamshir_pommel_01"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_03",
+      "name_en": "Khuzait Light Horseman Shamshir",
+      "name_ru": "Хузаитский лёгкий конный шамшир",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_02",
+        "Guard": "ta_shamshir_guard_01",
+        "Handle": "ta_shamshir_handle_02",
+        "Pommel": "ta_shamshir_pommel_01"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_04",
+      "name_en": "Caravan Guard Shamshir",
+      "name_ru": "Шамшир караванного стража",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_01",
+        "Guard": "ta_shamshir_guard_02",
+        "Handle": "ta_shamshir_handle_02",
+        "Pommel": "ta_shamshir_pommel_01"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_05",
+      "name_en": "Steppe Skirmisher Long Shamshir",
+      "name_ru": "Длинный шамшир степного застрельщика",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_02",
+        "Guard": "ta_shamshir_guard_02",
+        "Handle": "ta_shamshir_handle_02",
+        "Pommel": "ta_shamshir_pommel_02"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_06",
+      "name_en": "Frontier Cavalry Shamshir",
+      "name_ru": "Пограничный кавалерийский шамшир",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_02",
+        "Guard": "ta_shamshir_guard_01",
+        "Handle": "ta_shamshir_handle_01",
+        "Pommel": "ta_shamshir_pommel_01"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_07",
+      "name_en": "Classic Persian Shamshir",
+      "name_ru": "Классический персидский шамшир",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_01",
+        "Guard": "ta_shamshir_guard_01",
+        "Handle": "ta_shamshir_handle_01",
+        "Pommel": "ta_shamshir_pommel_01"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_08",
+      "name_en": "Aserai Lion-Tail Shamshir",
+      "name_ru": "Асерайский шамшир «Львиный хвост»",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_01",
+        "Guard": "ta_shamshir_guard_01",
+        "Handle": "ta_shamshir_handle_02",
+        "Pommel": "ta_shamshir_pommel_01"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_09",
+      "name_en": "Mameluke Cavalry Shamshir",
+      "name_ru": "Мамлюкский кавалерийский шамшир",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_01",
+        "Guard": "ta_shamshir_guard_02",
+        "Handle": "ta_shamshir_handle_01",
+        "Pommel": "ta_shamshir_pommel_02"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_10",
+      "name_en": "Noyan Escort Long Shamshir",
+      "name_ru": "Длинный шамшир телохранителя нойона",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_02",
+        "Guard": "ta_shamshir_guard_01",
+        "Handle": "ta_shamshir_handle_01",
+        "Pommel": "ta_shamshir_pommel_02"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_11",
+      "name_en": "Faris Dueling Shamshir",
+      "name_ru": "Дуэльный шамшир фариса",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_01",
+        "Guard": "ta_shamshir_guard_01",
+        "Handle": "ta_shamshir_handle_01",
+        "Pommel": "ta_shamshir_pommel_02"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_12",
+      "name_en": "Steppe Captain Fullered Shamshir",
+      "name_ru": "Шамшир с долом степного сотника",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_03",
+        "Guard": "ta_shamshir_guard_02",
+        "Handle": "ta_shamshir_handle_02",
+        "Pommel": "ta_shamshir_pommel_01"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_13",
+      "name_en": "Shiraz Fullered Shamshir",
+      "name_ru": "Ширазский шамшир с долом",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_03",
+        "Guard": "ta_shamshir_guard_01",
+        "Handle": "ta_shamshir_handle_01",
+        "Pommel": "ta_shamshir_pommel_01"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_14",
+      "name_en": "Isfahan Officer Shamshir",
+      "name_ru": "Исфаханский офицерский шамшир",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_03",
+        "Guard": "ta_shamshir_guard_01",
+        "Handle": "ta_shamshir_handle_01",
+        "Pommel": "ta_shamshir_pommel_02"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_15",
+      "name_en": "Gilded Cavalry Long Shamshir",
+      "name_ru": "Позолоченный кавалерийский шамшир",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_02",
+        "Guard": "ta_shamshir_guard_03",
+        "Handle": "ta_shamshir_handle_03",
+        "Pommel": "ta_shamshir_pommel_02"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_16",
+      "name_en": "Noble Ivory-Hilt Persian Shamshir",
+      "name_ru": "Благородный персидский шамшир с костяной рукоятью",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_01",
+        "Guard": "ta_shamshir_guard_03",
+        "Handle": "ta_shamshir_handle_03",
+        "Pommel": "ta_shamshir_pommel_02"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_17",
+      "name_en": "Khanate Guard Fullered Shamshir",
+      "name_ru": "Шамшир с долом ханской гвардии",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_03",
+        "Guard": "ta_shamshir_guard_03",
+        "Handle": "ta_shamshir_handle_02",
+        "Pommel": "ta_shamshir_pommel_02"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_18",
+      "name_en": "Emir Court Fullered Shamshir",
+      "name_ru": "Придворный шамшир эмира",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_03",
+        "Guard": "ta_shamshir_guard_03",
+        "Handle": "ta_shamshir_handle_03",
+        "Pommel": "ta_shamshir_pommel_02"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_19",
+      "name_en": "Khorasan Wootz War Shamshir",
+      "name_ru": "Боевой хорасанский булатный шамшир",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_04",
+        "Guard": "ta_shamshir_guard_02",
+        "Handle": "ta_shamshir_handle_01",
+        "Pommel": "ta_shamshir_pommel_01"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_20",
+      "name_en": "Dark-Horn Khorasan Wootz Shamshir",
+      "name_ru": "Хорасанский булатный шамшир с роговой рукоятью",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_04",
+        "Guard": "ta_shamshir_guard_01",
+        "Handle": "ta_shamshir_handle_01",
+        "Pommel": "ta_shamshir_pommel_01"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_21",
+      "name_en": "Khuzait Warlord Wootz Shamshir",
+      "name_ru": "Булатный шамшир хузаитского полководца",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.khuzait",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_04",
+        "Guard": "ta_shamshir_guard_01",
+        "Handle": "ta_shamshir_handle_02",
+        "Pommel": "ta_shamshir_pommel_02"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_22",
+      "name_en": "Sultan Guard Masterwork Shamshir",
+      "name_ru": "Мастерский шамшир султанской стражи",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_04",
+        "Guard": "ta_shamshir_guard_03",
+        "Handle": "ta_shamshir_handle_01",
+        "Pommel": "ta_shamshir_pommel_02"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_23",
+      "name_en": "Tabriz Master-Forged Wootz Shamshir",
+      "name_ru": "Тебризский булатный шамшир искусной ковки",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_04",
+        "Guard": "ta_shamshir_guard_01",
+        "Handle": "ta_shamshir_handle_03",
+        "Pommel": "ta_shamshir_pommel_02"
+      }
+    },
+    {
+      "id": "ta_shamshir_item_24",
+      "name_en": "Shah's Royal Khorasan Wootz Shamshir",
+      "name_ru": "Царский хорасанский булатный шамшир шаха",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.aserai",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_shamshir_blade_04",
+        "Guard": "ta_shamshir_guard_03",
+        "Handle": "ta_shamshir_handle_03",
+        "Pommel": "ta_shamshir_pommel_02"
+      }
+    }
+  ]
+}

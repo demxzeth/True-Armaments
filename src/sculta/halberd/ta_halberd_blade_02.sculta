@@ -1,0 +1,94 @@
+# Developed German Pike-Halberd Head with Pierced Blade & Concave Fluke (ta_halberd_blade_02)
+# Length: 68.0 cm (z from -0.025 to +0.680), Origin at socket base z=0
+# Axe blade faces +Y, concave fluke faces -Y, elongated pike along +Z
+
+def oct8(rx, ry, c=0.28) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+def axe6(yb, ym, ye, tb, tm) = [
+  (-tb, yb), (tb, yb), (tm, ym), (0.0004, ye), (-0.0004, ye), (-tm, ym)
+]
+
+def diam4(rx, ry, cy=0.0) = [
+  (0.0, cy - ry), (rx, cy), (0.0, cy + ry), (-rx, cy)
+]
+
+def fluke6(yb, ym, ye, tb, tm) = [
+  (-tb, yb), (-tm, ym), (-0.0005, ye), (0.0005, ye), (tm, ym), (tb, yb)
+]
+
+# Faceted socket with lower reinforcement molding and turned collar below the pike
+_socket = loft([
+  (-0.025, oct8(0.0192, 0.0218, 0.28)),
+  (-0.016, oct8(0.0222, 0.0248, 0.25)),
+  (-0.004, oct8(0.0222, 0.0248, 0.25)),
+  ( 0.006, oct8(0.0202, 0.0228, 0.28)),
+  ( 0.095, oct8(0.0185, 0.0212, 0.28)),
+  ( 0.175, oct8(0.0140, 0.0168, 0.30)),
+  ( 0.215, oct8(0.0108, 0.0120, 0.34))
+])
+
+# Turned decorative neck ring at base of pike (bottom-up for outward normals)
+_collar = revolve([
+  (0.0000, 0.210), (0.0110, 0.210), (0.0115, 0.216),
+  (0.0152, 0.220), (0.0158, 0.226), (0.0135, 0.232),
+  (0.0145, 0.236), (0.0110, 0.240), (0.0000, 0.240)
+], segs=20)
+
+# Long narrow German four-sided armor-piercing pike
+_pike = loft([
+  (0.232, diam4(0.0095, 0.0110, 0.0)),
+  (0.320, diam4(0.0085, 0.0098, 0.0)),
+  (0.440, diam4(0.0074, 0.0086, 0.0)),
+  (0.560, diam4(0.0058, 0.0068, 0.0)),
+  (0.640, diam4(0.0036, 0.0044, 0.0)),
+  (0.680, diam4(0.0006, 0.0008, 0.0))
+])
+
+# Swept slanted German axe blade with concave upper/lower edges
+_axe_raw = loft([
+  (0.008, axe6(0.068, 0.092, 0.112, 0.0026, 0.0018)),
+  (0.032, axe6(0.014, 0.072, 0.120, 0.0065, 0.0042)),
+  (0.078, axe6(0.012, 0.082, 0.132, 0.0072, 0.0046)),
+  (0.130, axe6(0.011, 0.092, 0.146, 0.0068, 0.0044)),
+  (0.175, axe6(0.010, 0.104, 0.160, 0.0060, 0.0038)),
+  (0.205, axe6(0.062, 0.122, 0.172, 0.0046, 0.0030)),
+  (0.238, axe6(0.126, 0.158, 0.184, 0.0030, 0.0020)),
+  (0.258, axe6(0.165, 0.178, 0.188, 0.0014, 0.0009))
+])
+
+# Trefoil piercing cutout through the axe blade (three overlapping cylinders along X)
+_hole1 = cyl(0.0085, 0.040, segs=16) | rot(0, 90, 0) | move(0.0, 0.078, 0.124)
+_hole2 = cyl(0.0085, 0.040, segs=16) | rot(0, 90, 0) | move(0.0, 0.066, 0.109)
+_hole3 = cyl(0.0085, 0.040, segs=16) | rot(0, 90, 0) | move(0.0, 0.086, 0.107)
+_trefoil = _hole1 | add(_hole2) | add(_hole3)
+
+# Subtle concave upper & lower scallops near socket
+_scallop_top = cyl(0.018, 0.040, segs=16) | rot(0, 90, 0) | move(0.0, 0.042, 0.194)
+_scallop_bot = cyl(0.018, 0.040, segs=16) | rot(0, 90, 0) | move(0.0, 0.036, 0.012)
+
+_axe = _axe_raw | cut(_trefoil) | cut(_scallop_top) | cut(_scallop_bot)
+
+# Curved downward-hooking concave German fluke (-Y)
+_fluke_raw = loft([
+  (0.042, fluke6(-0.088, -0.108, -0.128, 0.0022, 0.0014)),
+  (0.062, fluke6(-0.056, -0.092, -0.120, 0.0046, 0.0032)),
+  (0.086, fluke6(-0.012, -0.062, -0.104, 0.0066, 0.0044)),
+  (0.118, fluke6(-0.011, -0.048, -0.084, 0.0070, 0.0046)),
+  (0.148, fluke6(-0.010, -0.032, -0.056, 0.0062, 0.0040)),
+  (0.172, fluke6(-0.010, -0.020, -0.032, 0.0046, 0.0028)),
+  (0.186, fluke6(-0.010, -0.014, -0.018, 0.0030, 0.0018))
+])
+
+# Concave underside notch on the fluke for hooking armor/reins
+_fluke_cut = cyl(0.024, 0.040, segs=16) | rot(0, 90, 0) | move(0.0, -0.048, 0.054)
+_fluke = _fluke_raw | cut(_fluke_cut)
+
+_riv_r = sphere(0.0038, segs=10, rings=6) | scale(0.55, 1.0, 1.0) | move( 0.0200, 0.0, 0.028)
+_riv_l = _riv_r | mirror(x)
+
+ta_halberd_blade_02 = _socket | add(_collar) | add(_pike) | add(_axe) | add(_fluke)
+  | add(_riv_r) | add(_riv_l)
+  | mat("ta_steel", color=(0.60, 0.62, 0.65), metallic=0.93, roughness=0.25)

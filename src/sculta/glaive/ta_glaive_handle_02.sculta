@@ -1,0 +1,69 @@
+# Reinforced Dark Oak Glaive Shaft with Iron Rings (ta_glaive_handle_02)
+# Length: 195.0 cm (z from -0.975 to +0.975), Origin at center z=0
+# Multi-material parts: ta_glaive_handle_02_wood (ta_dark_wood), ta_glaive_handle_02_metal (ta_steel)
+
+def oct_h2(rx, ry, c=0.28) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Octagonal dark oak polearm shaft
+ta_glaive_handle_02_wood = loft([
+  (-0.975, oct_h2(0.0156, 0.0168, 0.28)),
+  (-0.920, oct_h2(0.0168, 0.0180, 0.28)),
+  (-0.450, oct_h2(0.0176, 0.0190, 0.26)),
+  ( 0.000, oct_h2(0.0180, 0.0194, 0.26)),
+  ( 0.450, oct_h2(0.0178, 0.0192, 0.26)),
+  ( 0.920, oct_h2(0.0170, 0.0184, 0.28)),
+  ( 0.975, oct_h2(0.0160, 0.0176, 0.28))
+]) | mat("ta_dark_wood", color=(0.24, 0.16, 0.10), metallic=0.0, roughness=0.60)
+
+# Helper for forged octagonal clamping rings
+def clamp_ring_h2(z_mid, rx, ry) = loft([
+  (z_mid - 0.012, oct_h2(rx, ry, 0.28)),
+  (z_mid - 0.008, oct_h2(rx + 0.0020, ry + 0.0020, 0.26)),
+  (z_mid + 0.008, oct_h2(rx + 0.0020, ry + 0.0020, 0.26)),
+  (z_mid + 0.012, oct_h2(rx, ry, 0.28))
+])
+
+# Five forged iron rings spaced along the reinforced oak shaft
+_r1 = clamp_ring_h2(-0.840, 0.0172, 0.0184)
+_r2 = clamp_ring_h2(-0.360, 0.0180, 0.0194)
+_r3 = clamp_ring_h2( 0.120, 0.0182, 0.0196)
+_r4 = clamp_ring_h2( 0.560, 0.0178, 0.0192)
+_r5 = clamp_ring_h2( 0.900, 0.0174, 0.0188)
+
+# Upper stop-flange collar below the blade socket (also guards hand)
+_flange = loft([
+  (0.928, oct_h2(0.0176, 0.0190, 0.28)),
+  (0.934, oct_h2(0.0240, 0.0255, 0.28)),
+  (0.946, oct_h2(0.0240, 0.0255, 0.28)),
+  (0.952, oct_h2(0.0174, 0.0188, 0.28))
+])
+
+# Heavy 50 cm steel langets along +X and -X
+_langet_r = loft([
+  (0.450, oct_h2(0.0018, 0.0036, 0.28)),
+  (0.475, oct_h2(0.0028, 0.0074, 0.24)),
+  (0.940, oct_h2(0.0030, 0.0078, 0.24)),
+  (0.965, oct_h2(0.0022, 0.0062, 0.26))
+]) | move(0.0176, 0.0, 0.0)
+
+_langet_l = _langet_r | mirror(x)
+
+# Rivets along the langets
+_stud = sphere(0.0028, segs=10, rings=6)
+_studs = union([
+  _stud | move( 0.0202, 0.0, 0.510),
+  _stud | move(-0.0202, 0.0, 0.510),
+  _stud | move( 0.0202, 0.0, 0.640),
+  _stud | move(-0.0202, 0.0, 0.640),
+  _stud | move( 0.0202, 0.0, 0.770),
+  _stud | move(-0.0202, 0.0, 0.770),
+  _stud | move( 0.0200, 0.0, 0.860),
+  _stud | move(-0.0200, 0.0, 0.860)
+])
+
+ta_glaive_handle_02_metal = _r1 | add(_r2) | add(_r3) | add(_r4) | add(_r5)
+  | add(_flange) | add(_langet_r) | add(_langet_l) | add(_studs)
+  | mat("ta_steel", color=(0.54, 0.56, 0.60), metallic=0.92, roughness=0.30)

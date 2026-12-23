@@ -1,17 +1,448 @@
 <?xml version="1.0" encoding="utf-8"?>
 <base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
   <tags>
-    <tag language="English" />
+    <tag language="English"/>
   </tags>
   <strings>
-    <string id="ta_warhammer_1h_head" text="Raven's Beak Warhammer Head" />
-    <string id="ta_warhammer_1h_handle" text="Steel-Langet Ash Warhammer Haft" />
-    <string id="ta_warhammer_1h_pommel" text="Faceted Steel Warhammer Buttcap" />
-    <string id="ta_vlandia_warhammer_1h_t4" text="Knightly Warhammer" />
-
-    <string id="ta_warhammer_2h_head" text="Lucerne Warhammer Head" />
-    <string id="ta_warhammer_2h_handle" text="Reinforced Lucerne Warhammer Shaft" />
-    <string id="ta_warhammer_2h_pommel" text="Spiked Steel Warhammer Pommel" />
-    <string id="ta_vlandia_warhammer_2h_t5" text="Lucerne Warhammer" />
+    <string id="ta_bardiche_blade_01" text="Streltsy Crescent Bardiche Blade"/>
+    <string id="ta_bardiche_blade_02" text="Heavy Pierced Streltsy Bardiche Blade"/>
+    <string id="ta_bardiche_blade_03" text="Compact Frontier Bardiche Blade"/>
+    <string id="ta_bardiche_blade_04" text="Northern Broad Faceted Bardiche Blade"/>
+    <string id="ta_bardiche_handle_01" text="Straight Ash Bardiche Shaft"/>
+    <string id="ta_bardiche_handle_02" text="Curved Streltsy Wrapped Shaft"/>
+    <string id="ta_bardiche_handle_03" text="Iron-Banded Dark Oak Shaft"/>
+    <string id="ta_bardiche_pommel_01" text="Conical Iron Butt-Spike"/>
+    <string id="ta_bardiche_pommel_02" text="Faceted Steel Butt-Cap"/>
+    <string id="ta_bardiche_item_01" text="Militia Ash Bardiche"/>
+    <string id="ta_bardiche_item_02" text="Frontier Levy Bardiche"/>
+    <string id="ta_bardiche_item_03" text="Streltsy Garrison Bardiche"/>
+    <string id="ta_bardiche_item_04" text="Town Watch Crescent Bardiche"/>
+    <string id="ta_bardiche_item_05" text="Steppe Mercenary Short Bardiche"/>
+    <string id="ta_bardiche_item_06" text="Commonwealth Horseman's Bardiche"/>
+    <string id="ta_bardiche_item_07" text="Classic Streltsy Rest-Bardiche"/>
+    <string id="ta_bardiche_item_08" text="Streltsy Captain's Curved Bardiche"/>
+    <string id="ta_bardiche_item_09" text="Siege Pioneer Oak Bardiche"/>
+    <string id="ta_bardiche_item_10" text="Iron-Banded Mercenary Bardiche"/>
+    <string id="ta_bardiche_item_11" text="Fortress Guard Reinforced Bardiche"/>
+    <string id="ta_bardiche_item_12" text="Eastern Border Heavy Bardiche"/>
+    <string id="ta_bardiche_item_13" text="Northern Raider Broad Bardiche"/>
+    <string id="ta_bardiche_item_14" text="Novgorod Footman's Bardiche"/>
+    <string id="ta_bardiche_item_15" text="Varangian Long Swept Bardiche"/>
+    <string id="ta_bardiche_item_16" text="Steppe Guard Saber-Bardiche"/>
+    <string id="ta_bardiche_item_17" text="Druzhina Oak-Shafted Bardiche"/>
+    <string id="ta_bardiche_item_18" text="Northern Huscarl's Heavy Bardiche"/>
+    <string id="ta_bardiche_item_19" text="Long Pierced Streltsy Bardiche"/>
+    <string id="ta_bardiche_item_20" text="Palace Guard Pierced Bardiche"/>
+    <string id="ta_bardiche_item_21" text="Boyar's Grand Streltsy Bardiche"/>
+    <string id="ta_bardiche_item_22" text="Khanate Auxilia Great Bardiche"/>
+    <string id="ta_bardiche_item_23" text="Voivode's Iron-Clad Great Bardiche"/>
+    <string id="ta_bardiche_item_24" text="Masterwork Heavy Siege Bardiche"/>
+    <string id="ta_billhook_blade_01" text="Classic English Billhook Head"/>
+    <string id="ta_billhook_blade_02" text="Italian Guard Roncone Head"/>
+    <string id="ta_billhook_blade_03" text="Infantry Cleaver-Bill Head"/>
+    <string id="ta_billhook_blade_04" text="Anti-Cavalry Double-Hook Bill Head"/>
+    <string id="ta_billhook_handle_01" text="Simple Ash Billhook Shaft"/>
+    <string id="ta_billhook_handle_02" text="Reinforced Langeted Billhook Shaft"/>
+    <string id="ta_billhook_handle_03" text="Guard Leather-Wrapped Iron-Ringed Shaft"/>
+    <string id="ta_billhook_pommel_01" text="Conical Iron Butt Spike"/>
+    <string id="ta_billhook_pommel_02" text="Flat Iron Butt-Cap Ferrule"/>
+    <string id="ta_billhook_item_01" text="Militia Ash Billhook"/>
+    <string id="ta_billhook_item_02" text="Yeoman Spiked Billhook"/>
+    <string id="ta_billhook_item_03" text="Vlandian Footman Bill"/>
+    <string id="ta_billhook_item_04" text="Vlandian Sergeant War Bill"/>
+    <string id="ta_billhook_item_05" text="Royal Watchman Long Bill"/>
+    <string id="ta_billhook_item_06" text="Captain's Ringed English Bill"/>
+    <string id="ta_billhook_item_07" text="City Watch Light Roncone"/>
+    <string id="ta_billhook_item_08" text="Garrison Spiked Roncone"/>
+    <string id="ta_billhook_item_09" text="Imperial Langeted Roncone"/>
+    <string id="ta_billhook_item_10" text="Imperial Veteran Roncone"/>
+    <string id="ta_billhook_item_11" text="Palatine Ceremonial Roncone"/>
+    <string id="ta_billhook_item_12" text="Senate Guard Masterwork Roncone"/>
+    <string id="ta_billhook_item_13" text="Highland Peasant Cleaver-Bill"/>
+    <string id="ta_billhook_item_14" text="Battanian Forester War Billhook"/>
+    <string id="ta_billhook_item_15" text="Clan Infantry Cleaver-Bill"/>
+    <string id="ta_billhook_item_16" text="Battanian Oathsworn Heavy Bill"/>
+    <string id="ta_billhook_item_17" text="Borderland Long Cleaver-Bill"/>
+    <string id="ta_billhook_item_18" text="Chieftain Guard Cleaver-Bill"/>
+    <string id="ta_billhook_item_19" text="Levy Horse-Catcher Bill"/>
+    <string id="ta_billhook_item_20" text="Skirmisher Double-Hook Bill"/>
+    <string id="ta_billhook_item_21" text="Vlandian Anti-Cavalry War Bill"/>
+    <string id="ta_billhook_item_22" text="Knight-Bane Reinforced Bill"/>
+    <string id="ta_billhook_item_23" text="Ducal Guard Double-Hook Bill"/>
+    <string id="ta_billhook_item_24" text="Grand Marshal's Horse-Slayer Bill"/>
+    <string id="ta_dane_axe_blade_01" text="Classic Petersen Type M Dane Axe Head"/>
+    <string id="ta_dane_axe_blade_02" text="Narrow Armor-Piercing Dane Axe Head"/>
+    <string id="ta_dane_axe_blade_03" text="Wide Bearded Broadaxe Head"/>
+    <string id="ta_dane_axe_blade_04" text="Ornate Huscarl Horned Dane Axe Head"/>
+    <string id="ta_dane_axe_handle_01" text="Long Ash Dane Axe Shaft"/>
+    <string id="ta_dane_axe_handle_02" text="Faceted Oak Shaft with Iron Langets"/>
+    <string id="ta_dane_axe_handle_03" text="Combat Ash Shaft with Leather Grip Wrap"/>
+    <string id="ta_dane_axe_pommel_01" text="Conical Iron Butt-Spike"/>
+    <string id="ta_dane_axe_pommel_02" text="Reinforced Flat Iron Butt-Cap"/>
+    <string id="ta_dane_axe_item_01" text="Sturgian Levy Dane Axe"/>
+    <string id="ta_dane_axe_item_02" text="Northman Ash Broadaxe"/>
+    <string id="ta_dane_axe_item_03" text="Shieldwall Skirmisher Dane Axe"/>
+    <string id="ta_dane_axe_item_04" text="Raider Wrapped Dane Axe"/>
+    <string id="ta_dane_axe_item_05" text="Reinforced Petersen Dane Axe"/>
+    <string id="ta_dane_axe_item_06" text="Iron-Langeted Long Dane Axe"/>
+    <string id="ta_dane_axe_item_07" text="Mail-Splitter Battle Axe"/>
+    <string id="ta_dane_axe_item_08" text="Fjord Piercer Dane Axe"/>
+    <string id="ta_dane_axe_item_09" text="Boarding Piercing Broadaxe"/>
+    <string id="ta_dane_axe_item_10" text="Vanguard Spike-Butt Dane Axe"/>
+    <string id="ta_dane_axe_item_11" text="Druzhina Shieldbreaker Axe"/>
+    <string id="ta_dane_axe_item_12" text="Imperial Varangian Piercing Axe"/>
+    <string id="ta_dane_axe_item_13" text="Highland Bearded Broadaxe"/>
+    <string id="ta_dane_axe_item_14" text="Battanian Long Bearded Axe"/>
+    <string id="ta_dane_axe_item_15" text="Wildling Leather-Wrapped Skeggox"/>
+    <string id="ta_dane_axe_item_16" text="Berserker Hooked Broadaxe"/>
+    <string id="ta_dane_axe_item_17" text="Chieftain Oak-Hafted Broadaxe"/>
+    <string id="ta_dane_axe_item_18" text="Heavy Varangian Bearded Dane Axe"/>
+    <string id="ta_dane_axe_item_19" text="Jarl Ornate Ash Dane Axe"/>
+    <string id="ta_dane_axe_item_20" text="Royal Guard Horned Dane Axe"/>
+    <string id="ta_dane_axe_item_21" text="Huscarl Compact Ornate Dane Axe"/>
+    <string id="ta_dane_axe_item_22" text="Sea-King Pierced Broadaxe"/>
+    <string id="ta_dane_axe_item_23" text="Grand Huscarl Langeted Dane Axe"/>
+    <string id="ta_dane_axe_item_24" text="Sovereign Varangian Horned Broadaxe"/>
+    <string id="ta_falchion_blade_01" text="Conyers Cleaver Falchion Blade"/>
+    <string id="ta_falchion_blade_02" text="Thorpe Clip-Point Falchion Blade"/>
+    <string id="ta_falchion_blade_03" text="Heavy Fullered War Falchion Blade"/>
+    <string id="ta_falchion_blade_04" text="Venetian Cusped Messer-Falchion Blade"/>
+    <string id="ta_falchion_guard_01" text="Forged Straight Falchion Crossguard"/>
+    <string id="ta_falchion_guard_02" text="S-Curved Gothic Trefoil Crossguard"/>
+    <string id="ta_falchion_guard_03" text="Venetian Knuckle-Bow &amp; Shell Guard"/>
+    <string id="ta_falchion_handle_01" text="Turned Barrel Ash Falchion Grip"/>
+    <string id="ta_falchion_handle_02" text="Cord-Wrapped Ribbed Leather Grip"/>
+    <string id="ta_falchion_handle_03" text="Riveted Messer Scale Grip"/>
+    <string id="ta_falchion_pommel_01" text="Chamfered Wheel Disc Pommel"/>
+    <string id="ta_falchion_pommel_02" text="Faceted Fishtail Beak Pommel"/>
+    <string id="ta_falchion_item_01" text="Levy Footman's Cleaver Falchion"/>
+    <string id="ta_falchion_item_02" text="Highland Skirmisher's Cleaver"/>
+    <string id="ta_falchion_item_03" text="Vlandian Crossbowman's Sidearm Falchion"/>
+    <string id="ta_falchion_item_04" text="Conyers Man-at-Arms Falchion"/>
+    <string id="ta_falchion_item_05" text="Frontier Woodsman's Chopper"/>
+    <string id="ta_falchion_item_06" text="Mercenary Messer-Cleaver"/>
+    <string id="ta_falchion_item_07" text="Archer's Clip-Point Falchion"/>
+    <string id="ta_falchion_item_08" text="Thorpe Garrison Falchion"/>
+    <string id="ta_falchion_item_09" text="Gothic Sergeant's Thorpe Falchion"/>
+    <string id="ta_falchion_item_10" text="Vlandian Knight's Trefoil Falchion"/>
+    <string id="ta_falchion_item_11" text="Imperial Marine's Boarding Falchion"/>
+    <string id="ta_falchion_item_12" text="Condottiero's Clip-Point Storta"/>
+    <string id="ta_falchion_item_13" text="Battanian Oathsworn's Broad Falchion"/>
+    <string id="ta_falchion_item_14" text="Siege Breacher's Heavy Falchion"/>
+    <string id="ta_falchion_item_15" text="Vlandian Champion's Fullered War Falchion"/>
+    <string id="ta_falchion_item_16" text="Baron's Heavy Cleaver Falchion"/>
+    <string id="ta_falchion_item_17" text="Highland Veteran's Fullered Cleaver"/>
+    <string id="ta_falchion_item_18" text="Iron-Guarded Heavy War Messer"/>
+    <string id="ta_falchion_item_19" text="Imperial Footman's Cusped Falchion"/>
+    <string id="ta_falchion_item_20" text="Duchy Captain's Cusped Messer"/>
+    <string id="ta_falchion_item_21" text="Imperial Tribune's Malchus Falchion"/>
+    <string id="ta_falchion_item_22" text="Venetian Patrician's Storta Falchion"/>
+    <string id="ta_falchion_item_23" text="Palatine Guard's Knuckle-Bow Falchion"/>
+    <string id="ta_falchion_item_24" text="Masterwork Venetian Court Storta"/>
+    <string id="ta_flanged_mace_blade_01" text="Six-Flanged Gothic Mace Head"/>
+    <string id="ta_flanged_mace_blade_02" text="Seven-Flanged Armor-Piercing Head"/>
+    <string id="ta_flanged_mace_blade_03" text="Eight-Flanged Eastern Buzdygan Head"/>
+    <string id="ta_flanged_mace_blade_04" text="Compact Heavy Flanged Head"/>
+    <string id="ta_flanged_mace_blade_05" text="Elite Gothic Pierced-Flange Head"/>
+    <string id="ta_flanged_mace_handle_01" text="Faceted Steel Mace Shaft with Leather Grip"/>
+    <string id="ta_flanged_mace_handle_02" text="Ash Mace Shaft with Iron Hoops and Langets"/>
+    <string id="ta_flanged_mace_handle_03" text="Twisted Fluted Steel Mace Shaft"/>
+    <string id="ta_flanged_mace_pommel_01" text="Faceted Pear Pommel with Lanyard Ring"/>
+    <string id="ta_flanged_mace_pommel_02" text="Conical Spiked Mace Pommel"/>
+    <string id="ta_flanged_mace_item_01" text="Imperial Footman's Heavy Flanged Mace"/>
+    <string id="ta_flanged_mace_item_02" text="Legionary Breacher's Spiked Mace"/>
+    <string id="ta_flanged_mace_item_03" text="Imperial Officer's Compact Mace"/>
+    <string id="ta_flanged_mace_item_04" text="Cataphract's Heavy Iron Mace"/>
+    <string id="ta_flanged_mace_item_05" text="Tribune's Fluted Heavy Mace"/>
+    <string id="ta_flanged_mace_item_06" text="Vlandian Sergeant's Six-Flanged Mace"/>
+    <string id="ta_flanged_mace_item_07" text="Vlandian Man-at-Arms Gothic Mace"/>
+    <string id="ta_flanged_mace_item_08" text="Knight's Classic Gothic Pernach"/>
+    <string id="ta_flanged_mace_item_09" text="Banneret's Spiked Gothic Mace"/>
+    <string id="ta_flanged_mace_item_10" text="Baron's Twisted-Shaft Gothic Mace"/>
+    <string id="ta_flanged_mace_item_11" text="Vlandian Rider's Armor-Piercing Mace"/>
+    <string id="ta_flanged_mace_item_12" text="Vlandian Lancer's Plate-Breaker Mace"/>
+    <string id="ta_flanged_mace_item_13" text="Chivalric Seven-Flanged War Mace"/>
+    <string id="ta_flanged_mace_item_14" text="Paladin's Fluted Armor-Piercing Mace"/>
+    <string id="ta_flanged_mace_item_15" text="Aserai Mameluke Buzdygan"/>
+    <string id="ta_flanged_mace_item_16" text="Aserai Faris Steel-Shafted Buzdygan"/>
+    <string id="ta_flanged_mace_item_17" text="Emir's Twisted Eight-Flanged Buzdygan"/>
+    <string id="ta_flanged_mace_item_18" text="Sultan's Guard Spiked Buzdygan"/>
+    <string id="ta_flanged_mace_item_19" text="Khuzait Steppe Captain's Buzdygan"/>
+    <string id="ta_flanged_mace_item_20" text="Khuzait Noyan's War Pernach"/>
+    <string id="ta_flanged_mace_item_21" text="Khuzait Khan's Guard Armored Mace"/>
+    <string id="ta_flanged_mace_item_22" text="Imperial Strategos Gothic Command Mace"/>
+    <string id="ta_flanged_mace_item_23" text="Vlandian Grand Marshal's Pierced Mace"/>
+    <string id="ta_flanged_mace_item_24" text="Sovereign's Masterwork Gothic Mace"/>
+    <string id="ta_glaive_blade_01" text="Italian Curved Glaive Blade"/>
+    <string id="ta_glaive_blade_02" text="Narrow Armor-Piercing Glaive Blade"/>
+    <string id="ta_glaive_blade_03" text="Broad Cleaving Glaive Blade"/>
+    <string id="ta_glaive_blade_04" text="Venetian Guard Glaive Blade"/>
+    <string id="ta_glaive_handle_01" text="Ash Glaive Shaft with Langets"/>
+    <string id="ta_glaive_handle_02" text="Reinforced Oak Glaive Shaft with Rings"/>
+    <string id="ta_glaive_handle_03" text="Combat Glaive Shaft with Leather Grips"/>
+    <string id="ta_glaive_pommel_01" text="Conical Iron Glaive Butt-Spike"/>
+    <string id="ta_glaive_pommel_02" text="Faceted Steel Glaive Butt-Socket"/>
+    <string id="ta_glaive_item_01" text="Levy Cleaver Glaive"/>
+    <string id="ta_glaive_item_02" text="Highland War Cleaver Glaive"/>
+    <string id="ta_glaive_item_03" text="Breach-Knife Polearm"/>
+    <string id="ta_glaive_item_04" text="Battanian Vanguard Cleaver Glaive"/>
+    <string id="ta_glaive_item_05" text="Heavy Oak Cleaver Glaive"/>
+    <string id="ta_glaive_item_06" text="Siege-Wall Broad Glaive"/>
+    <string id="ta_glaive_item_07" text="Vlandian Footman Glaive"/>
+    <string id="ta_glaive_item_08" text="Skirmisher Hooked Glaive"/>
+    <string id="ta_glaive_item_09" text="Vlandian Sergeant Glaive"/>
+    <string id="ta_glaive_item_10" text="Oathsworn Leather-Wrapped Glaive"/>
+    <string id="ta_glaive_item_11" text="Lombard Garrison Glaive"/>
+    <string id="ta_glaive_item_12" text="Condottiere Masterwork Glaive"/>
+    <string id="ta_glaive_item_13" text="Imperial Menavlion-Glaive"/>
+    <string id="ta_glaive_item_14" text="Wildling Piercing Glaive"/>
+    <string id="ta_glaive_item_15" text="Cataphract Anti-Armor Glaive"/>
+    <string id="ta_glaive_item_16" text="Falxman Piercing Glaive"/>
+    <string id="ta_glaive_item_17" text="Imperial Legionary Piercing Glaive"/>
+    <string id="ta_glaive_item_18" text="Palatine Mail-Breaker Glaive"/>
+    <string id="ta_glaive_item_19" text="Ducal Retinue Glaive"/>
+    <string id="ta_glaive_item_20" text="Chieftain Guard Glaive"/>
+    <string id="ta_glaive_item_21" text="Knightly Banneret Glaive"/>
+    <string id="ta_glaive_item_22" text="High King's Champion Glaive"/>
+    <string id="ta_glaive_item_23" text="Venetian Senate Guard Glaive"/>
+    <string id="ta_glaive_item_24" text="Imperial Praetorian Ceremonial Glaive"/>
+    <string id="ta_guisarme_blade_01" text="Classical Hooked Guisarme Head"/>
+    <string id="ta_guisarme_blade_02" text="Elongated Double-Hooked Guisarme Head"/>
+    <string id="ta_guisarme_blade_03" text="Broad Anti-Cavalry Guisarme Head"/>
+    <string id="ta_guisarme_blade_04" text="Light Infantry Guisarme Head"/>
+    <string id="ta_guisarme_handle_01" text="Oiled Ash Guisarme Shaft"/>
+    <string id="ta_guisarme_handle_02" text="Langeted Octagonal Oak Guisarme Shaft"/>
+    <string id="ta_guisarme_handle_03" text="Leather-Bound Hooped Guisarme Shaft"/>
+    <string id="ta_guisarme_pommel_01" text="Conical Iron Butt-Spike"/>
+    <string id="ta_guisarme_pommel_02" text="Faceted Octagonal Butt-Cap"/>
+    <string id="ta_guisarme_item_01" text="Levy Infantry Guisarme"/>
+    <string id="ta_guisarme_item_02" text="Highland Watch Guisarme"/>
+    <string id="ta_guisarme_item_03" text="Skirmisher's Hooped Guisarme"/>
+    <string id="ta_guisarme_item_04" text="Forest Warden's Guisarme"/>
+    <string id="ta_guisarme_item_05" text="Long-Shafted Infantry Guisarme"/>
+    <string id="ta_guisarme_item_06" text="Garrison Reinforced Guisarme"/>
+    <string id="ta_guisarme_item_07" text="Vlandian Footman's Guisarme"/>
+    <string id="ta_guisarme_item_08" text="Town Guard Hooked Guisarme"/>
+    <string id="ta_guisarme_item_09" text="Sergeant's Wrapped Guisarme"/>
+    <string id="ta_guisarme_item_10" text="Oathsworn Hooked Guisarme"/>
+    <string id="ta_guisarme_item_11" text="Voulge-Line Langeted Guisarme"/>
+    <string id="ta_guisarme_item_12" text="Imperial Cohort Guisarme"/>
+    <string id="ta_guisarme_item_13" text="Horse-Cutter Ash Guisarme"/>
+    <string id="ta_guisarme_item_14" text="Broad-Bladed Legionary Guisarme"/>
+    <string id="ta_guisarme_item_15" text="Cavalry-Breaker Hooped Guisarme"/>
+    <string id="ta_guisarme_item_16" text="Heavy Cleaving War Guisarme"/>
+    <string id="ta_guisarme_item_17" text="Imperial Menavlion-Guisarme"/>
+    <string id="ta_guisarme_item_18" text="Palatine Guard Broad Guisarme"/>
+    <string id="ta_guisarme_item_19" text="Pikeman's Tall-Spike Guisarme"/>
+    <string id="ta_guisarme_item_20" text="Noble Double-Hooked Guisarme"/>
+    <string id="ta_guisarme_item_21" text="Veteran Lancer-Hook Guisarme"/>
+    <string id="ta_guisarme_item_22" text="Captain's Ornate Guisarme"/>
+    <string id="ta_guisarme_item_23" text="Royal Vanguard Langeted Guisarme"/>
+    <string id="ta_guisarme_item_24" text="Grand Ducal Masterwork Guisarme"/>
+    <string id="ta_halberd_blade_01" text="Early Swiss Slanted Halberd Head"/>
+    <string id="ta_halberd_blade_02" text="Developed German Pike-Halberd Head"/>
+    <string id="ta_halberd_blade_03" text="Broad Crescent Guard Halberd Head"/>
+    <string id="ta_halberd_blade_04" text="Heavy Armor-Piercing Halberd Head"/>
+    <string id="ta_halberd_handle_01" text="Faceted Ash Halberd Shaft with Long Langets"/>
+    <string id="ta_halberd_handle_02" text="Riveted Dark Oak Halberd Shaft"/>
+    <string id="ta_halberd_handle_03" text="Reinforced Leather-Gripped Halberd Shaft"/>
+    <string id="ta_halberd_pommel_01" text="Conical Iron Halberd Butt-Spike"/>
+    <string id="ta_halberd_pommel_02" text="Heavy Faceted Steel Butt-Cap"/>
+    <string id="ta_halberd_item_01" text="Canton Militia Swiss Halberd"/>
+    <string id="ta_halberd_item_02" text="Vlandian Town Watch Halberd"/>
+    <string id="ta_halberd_item_03" text="Long-Shafted Alpine Pike-Halberd"/>
+    <string id="ta_halberd_item_04" text="Northern Garrison Slanted Halberd"/>
+    <string id="ta_halberd_item_05" text="Vlandian Sergeant's Halberd"/>
+    <string id="ta_halberd_item_06" text="Imperial Auxilia Short Halberd"/>
+    <string id="ta_halberd_item_07" text="Landsknecht Ash Pike-Halberd"/>
+    <string id="ta_halberd_item_08" text="Free Company Pierced Halberd"/>
+    <string id="ta_halberd_item_09" text="Grand Formation Oak Halberd"/>
+    <string id="ta_halberd_item_10" text="Imperial Borderland Pike-Halberd"/>
+    <string id="ta_halberd_item_11" text="Doppelsoldner Assault Halberd"/>
+    <string id="ta_halberd_item_12" text="Baron's Retinue German Halberd"/>
+    <string id="ta_halberd_item_13" text="Citadel Crescent Guard Halberd"/>
+    <string id="ta_halberd_item_14" text="Senate Honor Guard Halberd"/>
+    <string id="ta_halberd_item_15" text="High Banner Crescent Halberd"/>
+    <string id="ta_halberd_item_16" text="Praetorian Palace Crescent Halberd"/>
+    <string id="ta_halberd_item_17" text="Ducal Bodyguard Crescent Halberd"/>
+    <string id="ta_halberd_item_18" text="Emperor's Palatine Guard Halberd"/>
+    <string id="ta_halberd_item_19" text="Sturgian Heavy Breaching Halberd"/>
+    <string id="ta_halberd_item_20" text="Varangian Armored Line Halberd"/>
+    <string id="ta_halberd_item_21" text="Anti-Cavalry Heavy Oak Halberd"/>
+    <string id="ta_halberd_item_22" text="Boyar Druzhina Great Halberd"/>
+    <string id="ta_halberd_item_23" text="Knight-Buster Reinforced Halberd"/>
+    <string id="ta_halberd_item_24" text="Cataphract-Breaker Siege Halberd"/>
+    <string id="ta_kilij_blade_01" text="Classic Ottoman Kilij Blade"/>
+    <string id="ta_kilij_blade_02" text="Early Curved Kilij Blade"/>
+    <string id="ta_kilij_blade_03" text="Deeply-Curved Wootz Kilij Blade"/>
+    <string id="ta_kilij_blade_04" text="Heavy Cavalry Yelman Kilij Blade"/>
+    <string id="ta_kilij_guard_01" text="Classic Diamond Kilij Crossguard"/>
+    <string id="ta_kilij_guard_02" text="Compact Knobbed Kilij Crossguard"/>
+    <string id="ta_kilij_guard_03" text="Ornate Long-Langet Kilij Crossguard"/>
+    <string id="ta_kilij_handle_01" text="Classic Horn Pistol-Grip Kilij Handle"/>
+    <string id="ta_kilij_handle_02" text="Finger-Grooved Noble Kilij Handle"/>
+    <string id="ta_kilij_handle_03" text="Ribbed Leather Cavalry Kilij Handle"/>
+    <string id="ta_kilij_pommel_01" text="Riveted Lanyard Kilij Buttcap"/>
+    <string id="ta_kilij_pommel_02" text="Faceted Ottoman Cap Pommel"/>
+    <string id="ta_kilij_item_01" text="Frontier Scout's Kilij"/>
+    <string id="ta_kilij_item_02" text="Desert Raider's Early Kilij"/>
+    <string id="ta_kilij_item_03" text="Imperial Auxiliary Sabre-Kilij"/>
+    <string id="ta_kilij_item_04" text="Steppe Rider's Curved Kilij"/>
+    <string id="ta_kilij_item_05" text="Garrison Janissary Kilij"/>
+    <string id="ta_kilij_item_06" text="Eastern Borderland Kilij"/>
+    <string id="ta_kilij_item_07" text="Classic Ottoman Kilij"/>
+    <string id="ta_kilij_item_08" text="Mamluk Trooper's Kilij"/>
+    <string id="ta_kilij_item_09" text="Anatolian Sipahi Kilij"/>
+    <string id="ta_kilij_item_10" text="Noyan's Guard Kilij"/>
+    <string id="ta_kilij_item_11" text="Imperial Cataphract Trophy Kilij"/>
+    <string id="ta_kilij_item_12" text="Crimean Horseman's Heavy Kilij"/>
+    <string id="ta_kilij_item_13" text="Deli Shock-Cavalry Kilij"/>
+    <string id="ta_kilij_item_14" text="Faris Heavy Yelman Kilij"/>
+    <string id="ta_kilij_item_15" text="Balkan Stradiot War Kilij"/>
+    <string id="ta_kilij_item_16" text="Beg's Noble Horn Kilij"/>
+    <string id="ta_kilij_item_17" text="Pasha's Long-Langet Kilij"/>
+    <string id="ta_kilij_item_18" text="Khanate Warlord's Broad Kilij"/>
+    <string id="ta_kilij_item_19" text="Shamshir-Curved Duellist's Kilij"/>
+    <string id="ta_kilij_item_20" text="Damascus Wootz Cavalry Kilij"/>
+    <string id="ta_kilij_item_21" text="Imperial Strategos's Eastern Kilij"/>
+    <string id="ta_kilij_item_22" text="Steppe Khan's Wootz Kilij"/>
+    <string id="ta_kilij_item_23" text="Grand Vizier's Heavy Kilij"/>
+    <string id="ta_kilij_item_24" text="Sultan's Imperial Wootz Kilij"/>
+    <string id="ta_poleaxe_blade_01" text="Classic Knightly Poleaxe Head"/>
+    <string id="ta_poleaxe_blade_02" text="Armor-Piercing Bec-de-Corbin Head"/>
+    <string id="ta_poleaxe_blade_03" text="Heavy Infantry Poleaxe Head"/>
+    <string id="ta_poleaxe_blade_04" text="Elite Gothic Tournament Poleaxe Head"/>
+    <string id="ta_poleaxe_handle_01" text="Faceted Ash Poleaxe Shaft with Langets"/>
+    <string id="ta_poleaxe_handle_02" text="Oak Rondel-Guard Poleaxe Shaft"/>
+    <string id="ta_poleaxe_handle_03" text="Steel-Banded Reinforced Poleaxe Shaft"/>
+    <string id="ta_poleaxe_pommel_01" text="Faceted Conical Butt-Spike"/>
+    <string id="ta_poleaxe_pommel_02" text="Heavy Steel Butt-Cap with Knob"/>
+    <string id="ta_poleaxe_item_01" text="Vlandian Knight's Poleaxe"/>
+    <string id="ta_poleaxe_item_02" text="Vlandian Sergeant's Poleaxe"/>
+    <string id="ta_poleaxe_item_03" text="Vlandian Rondel-Guard Poleaxe"/>
+    <string id="ta_poleaxe_item_04" text="Vlandian Duelist's Poleaxe"/>
+    <string id="ta_poleaxe_item_05" text="Vlandian Vanguard Long Poleaxe"/>
+    <string id="ta_poleaxe_item_06" text="Imperial Guard Classic Poleaxe"/>
+    <string id="ta_poleaxe_item_07" text="Vlandian Bec-de-Corbin"/>
+    <string id="ta_poleaxe_item_08" text="Vlandian Plate-Breaker Poleaxe"/>
+    <string id="ta_poleaxe_item_09" text="Noble Baron's Bec-de-Corbin"/>
+    <string id="ta_poleaxe_item_10" text="Vlandian Champion's War-Beak"/>
+    <string id="ta_poleaxe_item_11" text="Heavy Banded Bec-de-Corbin"/>
+    <string id="ta_poleaxe_item_12" text="Imperial Cataphract Foot-Beak"/>
+    <string id="ta_poleaxe_item_13" text="Vlandian Infantry Battle Poleaxe"/>
+    <string id="ta_poleaxe_item_14" text="Vlandian Garrison Heavy Poleaxe"/>
+    <string id="ta_poleaxe_item_15" text="Siege-Breacher Rondel Poleaxe"/>
+    <string id="ta_poleaxe_item_16" text="Broad-Bladed Knightly Poleaxe"/>
+    <string id="ta_poleaxe_item_17" text="Vlandian Great Assault Poleaxe"/>
+    <string id="ta_poleaxe_item_18" text="Imperial Menavlion-Style Poleaxe"/>
+    <string id="ta_poleaxe_item_19" text="Gothic Field Tournament Poleaxe"/>
+    <string id="ta_poleaxe_item_20" text="Imperial Palace Guard Poleaxe"/>
+    <string id="ta_poleaxe_item_21" text="Royal Gothic Rondel Poleaxe"/>
+    <string id="ta_poleaxe_item_22" text="Grand Tournament Gothic Poleaxe"/>
+    <string id="ta_poleaxe_item_23" text="Imperial Praetorian Gothic Poleaxe"/>
+    <string id="ta_poleaxe_item_24" text="Archon's Ceremonial Gothic Poleaxe"/>
+    <string id="ta_shamshir_blade_01" text="Classic Persian Shamshir Blade"/>
+    <string id="ta_shamshir_blade_02" text="Slender Long Cavalry Shamshir Blade"/>
+    <string id="ta_shamshir_blade_03" text="Fullered-Spine Shamshir Blade"/>
+    <string id="ta_shamshir_blade_04" text="Heavy Khorasan Wootz Shamshir Blade"/>
+    <string id="ta_shamshir_guard_01" text="Classic Slender Persian Crossguard"/>
+    <string id="ta_shamshir_guard_02" text="Shortened Teardrop Shamshir Crossguard"/>
+    <string id="ta_shamshir_guard_03" text="Ornate Elongated Faceted Shamshir Crossguard"/>
+    <string id="ta_shamshir_handle_01" text="Classic Dark-Horn Pistol-Grip Shamshir Handle"/>
+    <string id="ta_shamshir_handle_02" text="Leather-Wrapped Cavalry Shamshir Handle"/>
+    <string id="ta_shamshir_handle_03" text="Royal Faceted Pale-Wood Shamshir Handle"/>
+    <string id="ta_shamshir_pommel_01" text="Riveted Metal Beak Buttcap"/>
+    <string id="ta_shamshir_pommel_02" text="Faceted Persian Cap Pommel"/>
+    <string id="ta_shamshir_item_01" text="Steppe Rider Shamshir"/>
+    <string id="ta_shamshir_item_02" text="Desert Outrider Shamshir"/>
+    <string id="ta_shamshir_item_03" text="Khuzait Light Horseman Shamshir"/>
+    <string id="ta_shamshir_item_04" text="Caravan Guard Shamshir"/>
+    <string id="ta_shamshir_item_05" text="Steppe Skirmisher Long Shamshir"/>
+    <string id="ta_shamshir_item_06" text="Frontier Cavalry Shamshir"/>
+    <string id="ta_shamshir_item_07" text="Classic Persian Shamshir"/>
+    <string id="ta_shamshir_item_08" text="Aserai Lion-Tail Shamshir"/>
+    <string id="ta_shamshir_item_09" text="Mameluke Cavalry Shamshir"/>
+    <string id="ta_shamshir_item_10" text="Noyan Escort Long Shamshir"/>
+    <string id="ta_shamshir_item_11" text="Faris Dueling Shamshir"/>
+    <string id="ta_shamshir_item_12" text="Steppe Captain Fullered Shamshir"/>
+    <string id="ta_shamshir_item_13" text="Shiraz Fullered Shamshir"/>
+    <string id="ta_shamshir_item_14" text="Isfahan Officer Shamshir"/>
+    <string id="ta_shamshir_item_15" text="Gilded Cavalry Long Shamshir"/>
+    <string id="ta_shamshir_item_16" text="Noble Ivory-Hilt Persian Shamshir"/>
+    <string id="ta_shamshir_item_17" text="Khanate Guard Fullered Shamshir"/>
+    <string id="ta_shamshir_item_18" text="Emir Court Fullered Shamshir"/>
+    <string id="ta_shamshir_item_19" text="Khorasan Wootz War Shamshir"/>
+    <string id="ta_shamshir_item_20" text="Dark-Horn Khorasan Wootz Shamshir"/>
+    <string id="ta_shamshir_item_21" text="Khuzait Warlord Wootz Shamshir"/>
+    <string id="ta_shamshir_item_22" text="Sultan Guard Masterwork Shamshir"/>
+    <string id="ta_shamshir_item_23" text="Tabriz Master-Forged Wootz Shamshir"/>
+    <string id="ta_shamshir_item_24" text="Shah's Royal Khorasan Wootz Shamshir"/>
+    <string id="ta_warhammer_blade_01" text="Bec de Corbin Hammer Head"/>
+    <string id="ta_warhammer_blade_02" text="Lucerne Hammer Head"/>
+    <string id="ta_warhammer_blade_03" text="Compact Knightly Hammer Head"/>
+    <string id="ta_warhammer_blade_04" text="Heavy Gothic Polehammer Head"/>
+    <string id="ta_warhammer_handle_01" text="Ash Warhammer Shaft with Langets"/>
+    <string id="ta_warhammer_handle_02" text="Short Leather-Wrapped Horseman's Shaft"/>
+    <string id="ta_warhammer_handle_03" text="Two-Handed Oak Polehammer Haft"/>
+    <string id="ta_warhammer_pommel_01" text="Flat Steel Butt-Cap with Button"/>
+    <string id="ta_warhammer_pommel_02" text="Conical Spiked Butt-Ferrule"/>
+    <string id="ta_warhammer_item_01" text="Footman's Compact Warhammer"/>
+    <string id="ta_warhammer_item_02" text="Imperial Horseman's Warhammer"/>
+    <string id="ta_warhammer_item_03" text="Cataphract's Spiked Warhammer"/>
+    <string id="ta_warhammer_item_04" text="Legionary Trench Hammer"/>
+    <string id="ta_warhammer_item_05" text="Vlandian Bec de Corbin"/>
+    <string id="ta_warhammer_item_06" text="Vlandian Knight's Riding Hammer"/>
+    <string id="ta_warhammer_item_07" text="Baron's Crow-Beak Warhammer"/>
+    <string id="ta_warhammer_item_08" text="Vlandian Sergeant's Armor-Breaker"/>
+    <string id="ta_warhammer_item_09" text="Sturgian Noble Chekan"/>
+    <string id="ta_warhammer_item_10" text="Sturgian Heavy Nadziak"/>
+    <string id="ta_warhammer_item_11" text="Imperial Praetorian Spiked Hammer"/>
+    <string id="ta_warhammer_item_12" text="Tournament Lord's Gothic Hammer"/>
+    <string id="ta_warhammer_item_13" text="Imperial Infantry Polehammer"/>
+    <string id="ta_warhammer_item_14" text="Imperial Guard Spiked Polehammer"/>
+    <string id="ta_warhammer_item_15" text="Vlandian Footman's Long Bec de Corbin"/>
+    <string id="ta_warhammer_item_16" text="Vlandian Siege Crow-Beak"/>
+    <string id="ta_warhammer_item_17" text="Lucerne Hammer"/>
+    <string id="ta_warhammer_item_18" text="Vlandian Knight's Lucerne Hammer"/>
+    <string id="ta_warhammer_item_19" text="Imperial Heavy Lucerne Hammer"/>
+    <string id="ta_warhammer_item_20" text="Gothic Plate-Crusher Polehammer"/>
+    <string id="ta_warhammer_item_21" text="Grand Master's Gothic Polehammer"/>
+    <string id="ta_warhammer_item_22" text="Imperial Palatine Breach Hammer"/>
+    <string id="ta_zweihander_blade_01" text="Landsknecht Straight Zweihander Blade"/>
+    <string id="ta_zweihander_blade_02" text="Flamberge Wavy Zweihander Blade"/>
+    <string id="ta_zweihander_blade_03" text="Elongated Double-Fullered Zweihander Blade"/>
+    <string id="ta_zweihander_blade_04" text="Heavy Broad Schlachtschwert Blade"/>
+    <string id="ta_zweihander_guard_01" text="Wide Straight Landsknecht Ring Guard"/>
+    <string id="ta_zweihander_guard_02" text="S-Curved Double-Ring Zweihander Guard"/>
+    <string id="ta_zweihander_guard_03" text="Heavy Ribbed Drooped Zweihander Guard"/>
+    <string id="ta_zweihander_handle_01" text="Landsknecht Cord-Ribbed Leather Grip"/>
+    <string id="ta_zweihander_handle_02" text="Imperial Multi-Ringed Elongated Grip"/>
+    <string id="ta_zweihander_handle_03" text="Heavy Battle Bolstered Leather Grip"/>
+    <string id="ta_zweihander_pommel_01" text="Faceted Pear Counterweight Pommel"/>
+    <string id="ta_zweihander_pommel_02" text="Heavy Ribbed Wheel Counterweight Pommel"/>
+    <string id="ta_zweihander_item_01" text="Vlandian Doppelsoldner Zweihander"/>
+    <string id="ta_zweihander_item_02" text="Mercenary Pike-Breaker Zweihander"/>
+    <string id="ta_zweihander_item_03" text="Free Company Bidenhander"/>
+    <string id="ta_zweihander_item_04" text="Vlandian Captain's S-Guard Zweihander"/>
+    <string id="ta_zweihander_item_05" text="Imperial Vanguard Zweihander"/>
+    <string id="ta_zweihander_item_06" text="Imperial Standard-Bearer's Greatsword"/>
+    <string id="ta_zweihander_item_07" text="Masterwork Landsknecht Flamberge"/>
+    <string id="ta_zweihander_item_08" text="Palatine Guard Flamberge"/>
+    <string id="ta_zweihander_item_09" text="Battlefield Flammenschwert"/>
+    <string id="ta_zweihander_item_10" text="Baron's Heavy Flamberge"/>
+    <string id="ta_zweihander_item_11" text="Imperial Archon's Flamberge"/>
+    <string id="ta_zweihander_item_12" text="Vlandian Veteran Flamberge"/>
+    <string id="ta_zweihander_item_13" text="Imperial Guard Double-Fullered Zweihander"/>
+    <string id="ta_zweihander_item_14" text="Tournament Champion's Zweihander"/>
+    <string id="ta_zweihander_item_15" text="Senate Honor Guard Greatsword"/>
+    <string id="ta_zweihander_item_16" text="Vlandian Long-Reach Zweihander"/>
+    <string id="ta_zweihander_item_17" text="Imperial Phalanx-Breaker Greatsword"/>
+    <string id="ta_zweihander_item_18" text="Praetorian Dueling Zweihander"/>
+    <string id="ta_zweihander_item_19" text="Heavy Vlandian Schlachtschwert"/>
+    <string id="ta_zweihander_item_20" text="Siege-Breaker Broad Zweihander"/>
+    <string id="ta_zweihander_item_21" text="Landsknecht Cleaver Schlachtschwert"/>
+    <string id="ta_zweihander_item_22" text="Imperial Heavy Legion Greatsword"/>
+    <string id="ta_zweihander_item_23" text="Noble Lord's Broad Schlachtschwert"/>
+    <string id="ta_zweihander_item_24" text="Imperial Cataphract-Breaker Zweihander"/>
   </strings>
 </base>

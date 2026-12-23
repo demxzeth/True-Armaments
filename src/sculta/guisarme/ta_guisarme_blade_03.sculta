@@ -1,0 +1,111 @@
+# Broad Anti-Cavalry Guisarme with Deep Cleaving Belly and Heavy Hook (ta_guisarme_blade_03)
+# Length: 60.0 cm (z from 0.000 to +0.600), Origin at socket base z=0
+# Cutting/hook side: +Y, Spine/back spike: -Y, Thickness: X
+# Material: ta_steel
+
+def oct_sec(r) = [
+  (r * cos(2 * pi * i / 8 + pi / 8), r * sin(2 * pi * i / 8 + pi / 8)) for i in range(8)
+]
+
+def blade_sec(y_back, y_mid, y_front, t_back, t_mid, t_edge) = [
+  ( t_back, y_back),
+  ( t_mid,  y_mid),
+  ( t_edge, y_front),
+  (-t_edge, y_front),
+  (-t_mid,  y_mid),
+  (-t_back, y_back)
+]
+
+def diamond_sec(cy, rx, ry) = [
+  ( 0.0, cy - ry),
+  (  rx, cy),
+  ( 0.0, cy + ry),
+  ( -rx, cy)
+]
+
+# 1. Heavy 8-sided socket with forged reinforcement collar (z: 0.000 .. 0.098)
+_socket_body = loft([
+  (0.000, oct_sec(0.0210)),
+  (0.045, oct_sec(0.0190)),
+  (0.082, oct_sec(0.0172)),
+  (0.098, oct_sec(0.0160))
+])
+_collar = revolve([
+  (0.0165, 0.078),
+  (0.0205, 0.082),
+  (0.0205, 0.092),
+  (0.0160, 0.096)
+], segs=16)
+_riv_l = sphere(0.0046, segs=8, rings=6) | move( 0.0190, 0.0, 0.036)
+_riv_r = sphere(0.0046, segs=8, rings=6) | move(-0.0190, 0.0, 0.036)
+_socket = _socket_body | add(_collar) | add(_riv_l) | add(_riv_r)
+
+# 2. Wide heavy basal lugs (z=0.102)
+_lug_fwd = loft([
+  (0.000, diamond_sec(0.0, 0.0062, 0.0085)),
+  (0.020, diamond_sec(0.0, 0.0045, 0.0056)),
+  (0.038, diamond_sec(0.0, 0.0025, 0.0030)),
+  (0.052, diamond_sec(0.0, 0.0008, 0.0009))
+]) | rot(-90, 0, 0) | move(0.0, 0.005, 0.102)
+
+_lug_aft = loft([
+  (0.000, diamond_sec(0.0, 0.0062, 0.0085)),
+  (0.020, diamond_sec(0.0, 0.0045, 0.0056)),
+  (0.038, diamond_sec(0.0, 0.0025, 0.0030)),
+  (0.052, diamond_sec(0.0, 0.0008, 0.0009))
+]) | rot(90, 0, 0) | move(0.0, -0.005, 0.102)
+
+# 3. Broad cleaving blade body with pronounced belly (z: 0.095 .. 0.410)
+_body_raw = loft([
+  (0.095, blade_sec(-0.016,  0.002, 0.018, 0.0080, 0.0092, 0.0038)),
+  (0.125, blade_sec(-0.018,  0.008, 0.038, 0.0058, 0.0074, 0.0012)),
+  (0.175, blade_sec(-0.020,  0.016, 0.058, 0.0052, 0.0068, 0.0008)),
+  (0.230, blade_sec(-0.020,  0.022, 0.078, 0.0050, 0.0066, 0.0008)),
+  (0.285, blade_sec(-0.020,  0.018, 0.068, 0.0048, 0.0064, 0.0008)),
+  (0.340, blade_sec(-0.019,  0.012, 0.056, 0.0046, 0.0062, 0.0008)),
+  (0.380, blade_sec(-0.018,  0.012, 0.060, 0.0046, 0.0060, 0.0009)),
+  (0.410, blade_sec(-0.016,  0.002, 0.024, 0.0042, 0.0052, 0.0012))
+])
+
+# Shallow forged fuller grooves on both faces near spine
+_fuller_l = cyl(0.0065, 0.210, segs=10) | scale(0.45, 1.0, 1.0) | move( 0.0072, -0.004, 0.240)
+_fuller_r = cyl(0.0065, 0.210, segs=10) | scale(0.45, 1.0, 1.0) | move(-0.0072, -0.004, 0.240)
+_body = _body_raw | cut(_fuller_l) | cut(_fuller_r)
+
+# 4. Massive deep anti-cavalry crescent hook (z: 0.350 .. 0.455, reach +0.165 m)
+_hook = loft([
+  (0.000, blade_sec(-0.052, -0.022,  0.018, 0.0046, 0.0062, 0.0009)),
+  (0.030, blade_sec(-0.078, -0.048, -0.008, 0.0044, 0.0058, 0.0008)),
+  (0.062, blade_sec(-0.098, -0.072, -0.036, 0.0040, 0.0054, 0.0008)),
+  (0.094, blade_sec(-0.104, -0.082, -0.054, 0.0034, 0.0048, 0.0007)),
+  (0.122, blade_sec(-0.092, -0.075, -0.054, 0.0028, 0.0040, 0.0007)),
+  (0.146, blade_sec(-0.070, -0.058, -0.044, 0.0020, 0.0030, 0.0006)),
+  (0.164, blade_sec(-0.042, -0.038, -0.033, 0.0008, 0.0010, 0.0005))
+]) | rot(-90, 0, 0) | move(0.0, 0.004, 0.352)
+
+# 5. Robust 4-sided armor-piercing upper spike (z: 0.385 .. 0.600)
+_top_spike = loft([
+  (0.385, diamond_sec(-0.014, 0.0062, 0.0125)),
+  (0.440, diamond_sec(-0.015, 0.0054, 0.0098)),
+  (0.505, diamond_sec(-0.016, 0.0040, 0.0070)),
+  (0.560, diamond_sec(-0.016, 0.0024, 0.0042)),
+  (0.600, diamond_sec(-0.016, 0.0008, 0.0010))
+])
+
+# 6. Long straight armor-piercing back spike along -Y (z=0.232, reach -0.135 m)
+_back_spike = loft([
+  (0.000, diamond_sec(0.0, 0.0060, 0.0180)),
+  (0.025, diamond_sec(0.0, 0.0052, 0.0130)),
+  (0.060, diamond_sec(0.0, 0.0040, 0.0085)),
+  (0.100, diamond_sec(0.0, 0.0026, 0.0048)),
+  (0.135, diamond_sec(0.0, 0.0008, 0.0010))
+]) | rot(90, 0, 0) | move(0.0, -0.014, 0.232)
+
+ta_guisarme_blade_03 = _socket
+  | add(_lug_fwd)
+  | add(_lug_aft)
+  | add(_body)
+  | add(_hook)
+  | add(_top_spike)
+  | add(_back_spike)
+  | mat("ta_steel", color=(0.60, 0.62, 0.66), metallic=0.88, roughness=0.32)

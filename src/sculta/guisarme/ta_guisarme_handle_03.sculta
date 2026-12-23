@@ -1,0 +1,75 @@
+# Ash Guisarme Shaft with Ribbed Leather Grips and Forged Iron Hoops (ta_guisarme_handle_03)
+# Length: 185.0 cm (z from -0.925 to +0.925), Origin at center z=0
+# Multi-material parts: ta_guisarme_handle_03_wood (ta_ash_wood), ta_guisarme_handle_03_leather (ta_leather), ta_guisarme_handle_03_metal (ta_steel)
+
+def oval12(rx, ry) = [
+  (rx * cos(2 * pi * i / 12), ry * sin(2 * pi * i / 12)) for i in range(12)
+]
+
+# Main ash shaft
+ta_guisarme_handle_03_wood = loft([
+  (-0.925, oval12(0.0150, 0.0156)),
+  (-0.800, oval12(0.0158, 0.0166)),
+  (-0.400, oval12(0.0162, 0.0172)),
+  ( 0.000, oval12(0.0164, 0.0176)),
+  ( 0.400, oval12(0.0164, 0.0176)),
+  ( 0.800, oval12(0.0160, 0.0170)),
+  ( 0.925, oval12(0.0152, 0.0160))
+]) | mat("ta_ash_wood", color=(0.46, 0.33, 0.20), metallic=0.0, roughness=0.66)
+
+# Lower ribbed leather grip wrap (z: -0.520 .. -0.240)
+_grip_lo = loft([
+  (-0.520, oval12(0.0162, 0.0172)),
+  (-0.508, oval12(0.0182, 0.0192)),
+  (-0.470, oval12(0.0177, 0.0187)),
+  (-0.430, oval12(0.0184, 0.0194)),
+  (-0.390, oval12(0.0178, 0.0188)),
+  (-0.350, oval12(0.0184, 0.0194)),
+  (-0.310, oval12(0.0178, 0.0188)),
+  (-0.270, oval12(0.0182, 0.0192)),
+  (-0.240, oval12(0.0164, 0.0174))
+])
+
+# Upper ribbed leather grip wrap (z: +0.160 .. +0.440)
+_grip_hi = loft([
+  (0.160, oval12(0.0164, 0.0176)),
+  (0.172, oval12(0.0184, 0.0196)),
+  (0.210, oval12(0.0178, 0.0190)),
+  (0.250, oval12(0.0186, 0.0198)),
+  (0.290, oval12(0.0179, 0.0191)),
+  (0.330, oval12(0.0186, 0.0198)),
+  (0.370, oval12(0.0179, 0.0191)),
+  (0.410, oval12(0.0184, 0.0196)),
+  (0.440, oval12(0.0164, 0.0176))
+])
+
+ta_guisarme_handle_03_leather = _grip_lo
+  | add(_grip_hi)
+  | mat("ta_leather", color=(0.22, 0.13, 0.08), metallic=0.0, roughness=0.72)
+
+# Forged iron retention hoops framing both grips + upper ferrule hoop
+def hoop(z_mid) = revolve([
+  (0.0155, z_mid - 0.012),
+  (0.0196, z_mid - 0.009),
+  (0.0196, z_mid + 0.009),
+  (0.0155, z_mid + 0.012)
+], segs=16)
+
+_upper_band = revolve([
+  (0.0150, 0.875),
+  (0.0192, 0.880),
+  (0.0192, 0.916),
+  (0.0150, 0.922)
+], segs=16)
+
+_riv_a = sphere(0.0034, segs=8, rings=6) | move( 0.0192, 0.0, 0.898)
+_riv_b = sphere(0.0034, segs=8, rings=6) | move(-0.0192, 0.0, 0.898)
+
+ta_guisarme_handle_03_metal = hoop(-0.528)
+  | add(hoop(-0.232))
+  | add(hoop(0.152))
+  | add(hoop(0.448))
+  | add(_upper_band)
+  | add(_riv_a)
+  | add(_riv_b)
+  | mat("ta_steel", color=(0.48, 0.50, 0.54), metallic=0.86, roughness=0.38)

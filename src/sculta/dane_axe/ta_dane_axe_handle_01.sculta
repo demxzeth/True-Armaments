@@ -1,0 +1,38 @@
+# Dane Axe Handle 01 - Long Ash Dane Axe Shaft with Iron Collar
+# Category: dane_axe | Piece: Handle | Length: 136.0 cm (z = -0.680 .. +0.680)
+# Origin: center at z=0, oval cross-section (~29x35 mm), flared lower grip, forged upper collar
+
+def oval16(rx, ry) = [
+  (rx * cos(2 * pi * i / 16), ry * sin(2 * pi * i / 16)) for i in range(16)
+]
+
+# Main tapered ash wood shaft (slightly swells near head and gently flares at butt for grip retention)
+ta_dane_axe_handle_01_wood = loft([
+  (-0.680, oval16(0.0155, 0.0185)),
+  (-0.640, oval16(0.0168, 0.0198)),
+  (-0.560, oval16(0.0150, 0.0180)),
+  (-0.200, oval16(0.0144, 0.0174)),
+  ( 0.250, oval16(0.0146, 0.0178)),
+  ( 0.560, oval16(0.0152, 0.0185)),
+  ( 0.645, oval16(0.0156, 0.0190)),
+  ( 0.680, oval16(0.0150, 0.0184))
+]) | mat("ta_ash_wood", color=(0.55, 0.42, 0.27), metallic=0.0, roughness=0.68)
+
+# Protective forged iron collar right below the axe head to prevent shield-edge splintering
+_collar_outer = loft([
+  (0.630, oval16(0.0168, 0.0202)),
+  (0.634, oval16(0.0178, 0.0212)),
+  (0.642, oval16(0.0174, 0.0208)),
+  (0.672, oval16(0.0176, 0.0210)),
+  (0.678, oval16(0.0182, 0.0216)),
+  (0.680, oval16(0.0172, 0.0206))
+])
+_collar_bore = loft([
+  (0.625, oval16(0.0148, 0.0180)),
+  (0.685, oval16(0.0148, 0.0180))
+])
+_riv_r = cyl(0.0024, 0.006, segs=12) | rot(0, 90, 0) | move( 0.0172, 0.0, 0.655)
+_riv_l = cyl(0.0024, 0.006, segs=12) | rot(0, 90, 0) | move(-0.0172, 0.0, 0.655)
+
+ta_dane_axe_handle_01_metal = _collar_outer | cut(_collar_bore) | add(_riv_r) | add(_riv_l)
+  | mat("ta_steel", color=(0.52, 0.54, 0.58), metallic=0.90, roughness=0.34)

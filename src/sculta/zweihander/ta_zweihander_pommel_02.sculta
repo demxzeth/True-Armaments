@@ -1,0 +1,55 @@
+# Zweihander Pommel 02 - Heavy Ribbed Wheel Counterweight Pommel (16th c.)
+# Length: 7.0 cm (0.070 m), Top mating plane at z=0, extends down to z=-0.070
+# Massive wheel disc aligned in YZ plane with raised faceted central hub/rib on +X/-X faces
+
+# Neck collar seating flush against grip base (z=-0.016..0.000)
+_neck = revolve([
+  (0.0000, -0.0160),
+  (0.0125, -0.0160),
+  (0.0118, -0.0080),
+  (0.0144, -0.0035),
+  (0.0132,  0.0000),
+  (0.0000,  0.0000)
+], segs=16)
+
+# Wheel body revolved around Z, then rotated 90 deg around Y so wheel axis aligns with X (disc lies in YZ plane)
+_wheel = revolve([
+  (0.0000, -0.0185),
+  (0.0115, -0.0185),
+  (0.0165, -0.0145),
+  (0.0265, -0.0110),
+  (0.0295, -0.0045),
+  (0.0295,  0.0045),
+  (0.0265,  0.0110),
+  (0.0165,  0.0145),
+  (0.0115,  0.0185),
+  (0.0000,  0.0185)
+], segs=24) | rot(0, 90, 0) | move(0.0, 0.0, -0.0380)
+
+# Raised vertical central rib/ridge wrapping the wheel hub along Z on +X and -X faces
+def zp2_rib(rx, ry) = [
+  ( 0.0, -ry),
+  ( rx,   0.0),
+  ( 0.0,  ry),
+  (-rx,   0.0)
+]
+
+_center_rib = loft([
+  (-0.0660, zp2_rib(0.0120, 0.0055)),
+  (-0.0520, zp2_rib(0.0205, 0.0085)),
+  (-0.0380, zp2_rib(0.0228, 0.0100)),
+  (-0.0240, zp2_rib(0.0205, 0.0085)),
+  (-0.0120, zp2_rib(0.0125, 0.0060))
+])
+
+# Pointed peen nut at bottom (z=-0.070..-0.060)
+_peen = revolve([
+  (0.0000, -0.0700),
+  (0.0048, -0.0680),
+  (0.0076, -0.0640),
+  (0.0068, -0.0600),
+  (0.0000, -0.0600)
+], segs=12)
+
+ta_zweihander_pommel_02 = _neck | add(_wheel) | add(_center_rib) | add(_peen)
+  | mat("ta_steel", color=(0.24, 0.25, 0.28), metallic=0.91, roughness=0.34)

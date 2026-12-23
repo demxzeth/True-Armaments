@@ -1,0 +1,30 @@
+# Warhammer Pommel 01 - Flat Octagonal Steel Butt-Cap with Turned Finial Button
+# Type: Pommel | Length: 3.2 cm | Origin: top contact at z=0, extends down to z=-0.032
+
+def oct_p1(rx, ry, c=0.22) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Octagonal forged cap sleeve
+_cap = loft([
+  (-0.024, oct_p1(0.0138, 0.0160, 0.24)),
+  (-0.020, oct_p1(0.0168, 0.0192, 0.22)),
+  (-0.004, oct_p1(0.0168, 0.0192, 0.22)),
+  ( 0.000, oct_p1(0.0160, 0.0184, 0.22))
+])
+
+# Side retention rivets
+_riv_r = revolve([
+  (0.0, 0.0), (0.0036, 0.0), (0.0036, 0.0012), (0.0022, 0.0024), (0.0, 0.0028)
+], segs=12) | rot(0, 90, 0) | move(0.0162, 0.0, -0.012)
+_riv_l = _riv_r | mirror(x)
+
+# Turned steel finial button at base (z=-0.021..-0.032)
+_button = revolve([
+  (0.0, -0.032), (0.0038, -0.031), (0.0072, -0.0285), (0.0080, -0.0260),
+  (0.0062, -0.0235), (0.0092, -0.0220), (0.0092, -0.0200), (0.0, -0.0200)
+], segs=20)
+
+ta_warhammer_pommel_01 = _cap | add(_riv_r) | add(_riv_l) | add(_button)
+  | mat("ta_steel", color=(0.56, 0.58, 0.61), metallic=0.92, roughness=0.30)

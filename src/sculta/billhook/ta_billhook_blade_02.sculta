@@ -1,0 +1,96 @@
+# Italian Guard Roncone Blade (ta_billhook_blade_02)
+# Length: 64.0 cm (z from 0.000 to +0.640), Origin at socket base z=0
+# Cutting hook faces +Y, slender armor-piercing fluke faces -Y, tall 32 cm spire along +Z
+
+def oct8(rx, ry, c=0.30) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+def ron_sec(yb, ym, ye, tb, tm) = [
+  (-tb, yb), (tb, yb), (tm, ym), (0.0004, ye), (-0.0004, ye), (-tm, ym)
+]
+
+def dia4(rx, ry, cy=0.0) = [
+  (0.0, cy - ry), (rx, cy), (0.0, cy + ry), (-rx, cy)
+]
+
+# Refined faceted octagonal Italian socket (z = -0.022 .. +0.095)
+_sock = loft([
+  (-0.022, oct8(0.0188, 0.0196, 0.30)),
+  ( 0.000, oct8(0.0185, 0.0194, 0.30)),
+  ( 0.042, oct8(0.0165, 0.0174, 0.30)),
+  ( 0.078, oct8(0.0140, 0.0150, 0.30)),
+  ( 0.095, oct8(0.0118, 0.0138, 0.28))
+])
+
+# Decorative forged guard collars at base and neck of socket
+_ring_lo = loft([
+  (-0.018, oct8(0.0190, 0.0198, 0.30)),
+  (-0.012, oct8(0.0216, 0.0224, 0.28)),
+  (-0.004, oct8(0.0216, 0.0224, 0.28)),
+  ( 0.002, oct8(0.0188, 0.0196, 0.30))
+])
+
+_ring_hi = loft([
+  (0.072, oct8(0.0144, 0.0154, 0.30)),
+  (0.078, oct8(0.0170, 0.0180, 0.28)),
+  (0.084, oct8(0.0170, 0.0180, 0.28)),
+  (0.090, oct8(0.0132, 0.0145, 0.28))
+])
+
+# Pronounced Italian parrying lugs (wings) at base of blade (z = 0.092 .. 0.112)
+_lug_f = loft([
+  (0.004, dia4(0.0062, 0.0105)),
+  (0.032, dia4(0.0040, 0.0064)),
+  (0.056, dia4(0.0009, 0.0014))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.100)
+
+_lug_b = loft([
+  (0.004, dia4(0.0062, 0.0105)),
+  (0.032, dia4(0.0040, 0.0064)),
+  (0.054, dia4(0.0009, 0.0014))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.100)
+
+# Sleek S-curved Roncone body (z = 0.086 .. 0.345)
+_body = loft([
+  (0.086, ron_sec(-0.012, 0.005, 0.016, 0.0078, 0.0054)),
+  (0.125, ron_sec(-0.014, 0.018, 0.042, 0.0060, 0.0044)),
+  (0.175, ron_sec(-0.015, 0.028, 0.062, 0.0056, 0.0042)),
+  (0.220, ron_sec(-0.014, 0.036, 0.072, 0.0054, 0.0040)),
+  (0.265, ron_sec(-0.012, 0.028, 0.060, 0.0052, 0.0038)),
+  (0.305, ron_sec(-0.009, 0.026, 0.058, 0.0048, 0.0036)),
+  (0.345, ron_sec(-0.004, 0.036, 0.076, 0.0044, 0.0034))
+])
+
+# Graceful downward-curving Roncone hook (+Y)
+_hook = loft([
+  (0.038, ron_sec(-0.026, -0.006, 0.014, 0.0044, 0.0034)),
+  (0.068, ron_sec(-0.036, -0.014, 0.008, 0.0042, 0.0032)),
+  (0.098, ron_sec(-0.032, -0.010, 0.012, 0.0036, 0.0026)),
+  (0.122, ron_sec(-0.018,  0.002, 0.020, 0.0028, 0.0020)),
+  (0.142, ron_sec( 0.004,  0.018, 0.028, 0.0018, 0.0013)),
+  (0.154, ron_sec( 0.024,  0.032, 0.038, 0.0009, 0.0007))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.335)
+
+# Slender needle-like rear armor-piercing fluke (-Y)
+_fluke = loft([
+  (0.005, dia4(0.0060, 0.0140)),
+  (0.040, dia4(0.0048, 0.0095)),
+  (0.080, dia4(0.0028, 0.0052)),
+  (0.112, dia4(0.0008, 0.0011))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.218)
+
+# Tall slender four-sided Italian thrusting spire (z = 0.305 .. 0.640)
+_spire = loft([
+  (0.305, dia4(0.0065, 0.0140, -0.002)),
+  (0.370, dia4(0.0058, 0.0110, -0.002)),
+  (0.450, dia4(0.0046, 0.0082, -0.001)),
+  (0.530, dia4(0.0032, 0.0056,  0.000)),
+  (0.595, dia4(0.0018, 0.0030,  0.000)),
+  (0.640, dia4(0.0006, 0.0009,  0.000))
+])
+
+ta_billhook_blade_02 = _sock | add(_ring_lo) | add(_ring_hi)
+  | add(_lug_f) | add(_lug_b) | add(_body) | add(_hook) | add(_fluke) | add(_spire)
+  | mat("ta_steel", color=(0.64, 0.66, 0.70), metallic=0.94, roughness=0.22)

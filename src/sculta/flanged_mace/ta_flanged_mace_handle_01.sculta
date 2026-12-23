@@ -1,0 +1,43 @@
+# Flanged Mace Handle 01 - All-Metal Faceted Steel Shaft with Rondel Guard & Leather Grip
+# Type: Handle | Length: 40.0 cm | Origin: center z=0 (z = -0.200 .. +0.200)
+# Multi-material parts: _metal (ta_steel), _leather (ta_leather)
+
+def oct_fm1(r) = [
+  (r * cos(2 * pi * i / 8 + pi / 8), r * sin(2 * pi * i / 8 + pi / 8))
+  for i in range(8)
+]
+
+# 1. Forged octagonal steel shaft (z=-0.200..+0.200) with flared upper neck collar
+_shaft = loft([
+  (-0.200, oct_fm1(0.0110)),
+  (-0.055, oct_fm1(0.0102)),
+  ( 0.080, oct_fm1(0.0098)),
+  ( 0.175, oct_fm1(0.0104)),
+  ( 0.188, oct_fm1(0.0124)),
+  ( 0.194, oct_fm1(0.0124)),
+  ( 0.200, oct_fm1(0.0110))
+])
+
+# Flared forged steel discoid handguard rondel above the grip (z=-0.068..-0.052)
+_rondel = revolve([
+  (0.0000, -0.068), (0.0145, -0.068), (0.0145, -0.063), (0.0245, -0.061),
+  (0.0245, -0.058), (0.0138, -0.056), (0.0128, -0.052), (0.0000, -0.052)
+], segs=24)
+
+# Lower grip-stop steel washer collar (z=-0.200..-0.188)
+_lower_ring = revolve([
+  (0.0000, -0.200), (0.0140, -0.200), (0.0175, -0.196), (0.0175, -0.192),
+  (0.0135, -0.188), (0.0000, -0.188)
+], segs=24)
+
+ta_flanged_mace_handle_01_metal = _shaft | add(_rondel) | add(_lower_ring)
+  | mat("ta_steel", color=(0.56, 0.58, 0.61), metallic=0.92, roughness=0.29)
+
+# 2. Ergonomic cord-ribbed leather grip wrap (z=-0.190..-0.066)
+ta_flanged_mace_handle_01_leather = revolve([
+  (0.0000, -0.190), (0.0126, -0.190), (0.0138, -0.182), (0.0129, -0.174),
+  (0.0141, -0.165), (0.0131, -0.156), (0.0144, -0.147), (0.0134, -0.138),
+  (0.0146, -0.128), (0.0135, -0.118), (0.0145, -0.108), (0.0134, -0.098),
+  (0.0142, -0.088), (0.0131, -0.078), (0.0138, -0.070), (0.0125, -0.066),
+  (0.0000, -0.066)
+], segs=20) | mat("ta_leather", color=(0.20, 0.14, 0.11), metallic=0.0, roughness=0.78)

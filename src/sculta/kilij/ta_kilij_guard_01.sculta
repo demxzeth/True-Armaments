@@ -1,0 +1,53 @@
+# Kilij Guard 01 - Classic Ottoman Crossguard (Diamond Ecusson & Teardrop Finials)
+# Origin at (0,0,0), Z collar thickness: 1.4 cm (0.014 m), Quillon span: 14.4 cm along Y
+# Inspired by MET Ottoman Kilij refs 2.jpg & 5.jpg
+
+def g1_oct(rx, ry, c=0.25) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Central ferrule collar wrapping blade base & grip top
+_core = loft([
+  (-0.0075, g1_oct(0.0105, 0.0225, 0.28)),
+  (-0.0040, g1_oct(0.0118, 0.0245, 0.25)),
+  ( 0.0000, g1_oct(0.0124, 0.0255, 0.24)),
+  ( 0.0040, g1_oct(0.0118, 0.0245, 0.25)),
+  ( 0.0075, g1_oct(0.0105, 0.0225, 0.28))
+])
+
+# Diamond-shaped ecusson & pointed langets on +X/-X faces
+def g1_lang(rx, ry) = [
+  (0.0, -ry), (rx, 0.0), (0.0, ry), (-rx, 0.0)
+]
+_langets = loft([
+  (-0.0260, g1_lang(0.0085, 0.0022)),
+  (-0.0180, g1_lang(0.0112, 0.0068)),
+  (-0.0080, g1_lang(0.0132, 0.0135)),
+  ( 0.0000, g1_lang(0.0148, 0.0185)),
+  ( 0.0080, g1_lang(0.0132, 0.0135)),
+  ( 0.0200, g1_lang(0.0108, 0.0065)),
+  ( 0.0300, g1_lang(0.0078, 0.0020))
+])
+
+# Tapered quillon arm with collar ring and teardrop/acorn finial
+_quillon_prof = revolve([
+  (0.0000, 0.0160),
+  (0.0068, 0.0160),
+  (0.0058, 0.0280),
+  (0.0046, 0.0440),
+  (0.0038, 0.0550),
+  (0.0052, 0.0575),
+  (0.0040, 0.0595),
+  (0.0064, 0.0630),
+  (0.0068, 0.0665),
+  (0.0054, 0.0700),
+  (0.0028, 0.0725),
+  (0.0000, 0.0740)
+], segs=20)
+
+_q_pos = _quillon_prof | rot(-90, 0, 0)
+_q_neg = _quillon_prof | rot( 90, 0, 0)
+
+ta_kilij_guard_01 = _core | add(_langets) | add(_q_pos) | add(_q_neg)
+  | mat("ta_steel", color=(0.74, 0.63, 0.40), metallic=0.92, roughness=0.28)

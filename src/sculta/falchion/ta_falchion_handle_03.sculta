@@ -1,0 +1,51 @@
+# Falchion Handle 03 - Riveted Messer Scale Grip with Full Tang (15th-16th c.)
+# Length: 12.0 cm (0.120 m), Origin at center z=0 (extends -0.060 to +0.060)
+# Inspired by German Messer & Venetian Storta refs 1.jpg-3.jpg: dark hardwood scales pinned to full tang
+# Multi-material: ta_falchion_handle_03_wood + ta_falchion_handle_03_metal
+
+def fh3_rect(rx, ry, c=0.24) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Dark hardwood grip scales contoured slightly along the length
+ta_falchion_handle_03_wood = loft([
+  (-0.0500, fh3_rect(0.0104, 0.0148, 0.30)),
+  (-0.0320, fh3_rect(0.0112, 0.0158, 0.28)),
+  ( 0.0000, fh3_rect(0.0116, 0.0166, 0.26)),
+  ( 0.0320, fh3_rect(0.0114, 0.0170, 0.28)),
+  ( 0.0500, fh3_rect(0.0108, 0.0166, 0.30))
+]) | mat("ta_dark_wood", color=(0.16, 0.10, 0.07), metallic=0.04, roughness=0.52)
+
+# Exposed full steel tang strap visible along +Y and -Y edges
+_tang = loft([
+  (-0.0595, fh3_rect(0.0032, 0.0156, 0.18)),
+  (-0.0320, fh3_rect(0.0032, 0.0165, 0.18)),
+  ( 0.0000, fh3_rect(0.0032, 0.0173, 0.18)),
+  ( 0.0320, fh3_rect(0.0032, 0.0177, 0.18)),
+  ( 0.0595, fh3_rect(0.0032, 0.0174, 0.18))
+])
+
+# Forged stepped end bolsters (top and bottom ferrules)
+_bolster_top = loft([
+  (0.0470, fh3_rect(0.0112, 0.0172, 0.24)),
+  (0.0510, fh3_rect(0.0122, 0.0184, 0.22)),
+  (0.0560, fh3_rect(0.0120, 0.0182, 0.22)),
+  (0.0600, fh3_rect(0.0114, 0.0176, 0.24))
+])
+
+_bolster_bot = loft([
+  (-0.0600, fh3_rect(0.0108, 0.0154, 0.24)),
+  (-0.0560, fh3_rect(0.0116, 0.0164, 0.22)),
+  (-0.0510, fh3_rect(0.0118, 0.0166, 0.22)),
+  (-0.0470, fh3_rect(0.0108, 0.0156, 0.24))
+])
+
+# Three domed transverse pins/rivets clamping the scales through the tang
+_riv1 = cyl(0.0030, 0.0242, segs=14) | rot(0, 90, 0) | move(0.0, 0.0, -0.028)
+_riv2 = cyl(0.0034, 0.0252, segs=14) | rot(0, 90, 0) | move(0.0, 0.0,  0.000)
+_riv3 = cyl(0.0030, 0.0246, segs=14) | rot(0, 90, 0) | move(0.0, 0.0,  0.028)
+
+ta_falchion_handle_03_metal = _tang | add(_bolster_top) | add(_bolster_bot)
+  | add(_riv1) | add(_riv2) | add(_riv3)
+  | mat("ta_steel", color=(0.64, 0.66, 0.70), metallic=0.94, roughness=0.24)

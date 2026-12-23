@@ -1,0 +1,104 @@
+# Reinforced Anti-Cavalry Double-Hook Bill Blade (ta_billhook_blade_04)
+# Length: 58.0 cm (z from 0.000 to +0.580), Origin at socket base z=0
+# Deep sweeping dismounting hook + dorsal hook-spur (+Y), curved rear grappling hook (-Y), heavy spire (+Z)
+
+def oct8(rx, ry, c=0.28) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+def cav_sec(yb, ym, ye, tb, tm) = [
+  (-tb, yb), (tb, yb), (tm, ym), (0.0005, ye), (-0.0005, ye), (-tm, ym)
+]
+
+def dia4(rx, ry, cy=0.0) = [
+  (0.0, cy - ry), (rx, cy), (0.0, cy + ry), (-rx, cy)
+]
+
+# Heavy reinforced faceted socket (z = -0.025 .. +0.098)
+_sock = loft([
+  (-0.025, oct8(0.0205, 0.0215, 0.28)),
+  ( 0.000, oct8(0.0202, 0.0212, 0.28)),
+  ( 0.044, oct8(0.0184, 0.0196, 0.28)),
+  ( 0.080, oct8(0.0162, 0.0176, 0.26)),
+  ( 0.098, oct8(0.0140, 0.0165, 0.26))
+])
+
+# Heavy forged collar bands at socket base and neck
+_band_lo = loft([
+  (-0.020, oct8(0.0208, 0.0218, 0.28)),
+  (-0.014, oct8(0.0232, 0.0242, 0.26)),
+  (-0.005, oct8(0.0232, 0.0242, 0.26)),
+  ( 0.001, oct8(0.0206, 0.0216, 0.28))
+])
+
+_band_hi = loft([
+  (0.078, oct8(0.0165, 0.0178, 0.26)),
+  (0.084, oct8(0.0192, 0.0206, 0.26)),
+  (0.091, oct8(0.0192, 0.0206, 0.26)),
+  (0.097, oct8(0.0150, 0.0170, 0.26))
+])
+
+# Strong forged parrying lugs at base of blade
+_lug_f = loft([
+  (0.005, dia4(0.0070, 0.0110)),
+  (0.032, dia4(0.0046, 0.0070)),
+  (0.052, dia4(0.0012, 0.0016))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.104)
+
+_lug_b = loft([
+  (0.005, dia4(0.0070, 0.0110)),
+  (0.030, dia4(0.0044, 0.0068)),
+  (0.048, dia4(0.0012, 0.0016))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.104)
+
+# Heavy reinforced central body sweeping forward (z = 0.088 .. 0.375)
+_body = loft([
+  (0.088, cav_sec(-0.014, 0.006, 0.018, 0.0092, 0.0066)),
+  (0.125, cav_sec(-0.016, 0.022, 0.048, 0.0072, 0.0052)),
+  (0.170, cav_sec(-0.017, 0.036, 0.072, 0.0068, 0.0050)),
+  (0.220, cav_sec(-0.016, 0.044, 0.084, 0.0065, 0.0048)),
+  (0.270, cav_sec(-0.013, 0.046, 0.088, 0.0062, 0.0046)),
+  (0.320, cav_sec(-0.008, 0.048, 0.092, 0.0058, 0.0044)),
+  (0.375, cav_sec( 0.002, 0.062, 0.114, 0.0052, 0.0040))
+])
+
+# Deep primary forward dismounting hook (+Y)
+_hook_f = loft([
+  (0.050, cav_sec(-0.030, -0.004, 0.018, 0.0054, 0.0040)),
+  (0.082, cav_sec(-0.042, -0.014, 0.010, 0.0050, 0.0038)),
+  (0.116, cav_sec(-0.040, -0.012, 0.014, 0.0044, 0.0032)),
+  (0.146, cav_sec(-0.024,  0.002, 0.024, 0.0034, 0.0024)),
+  (0.168, cav_sec(-0.002,  0.018, 0.034, 0.0022, 0.0016)),
+  (0.182, cav_sec( 0.024,  0.034, 0.044, 0.0010, 0.0008))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.365)
+
+# Secondary upper dorsal hook-spike on top of the forward hook (anti-cavalry snag)
+_top_spur = loft([
+  (0.382, dia4(0.0042, 0.0095, 0.132)),
+  (0.415, dia4(0.0032, 0.0068, 0.140)),
+  (0.448, dia4(0.0010, 0.0014, 0.146))
+])
+
+# Curved rear grappling hook (-Y) for catching reins and dismounting riders
+_hook_b = loft([
+  (0.006, dia4(0.0072, 0.0170,  0.000)),
+  (0.042, dia4(0.0060, 0.0130, -0.004)),
+  (0.078, dia4(0.0044, 0.0092, -0.014)),
+  (0.106, dia4(0.0026, 0.0055, -0.028)),
+  (0.124, dia4(0.0010, 0.0014, -0.044))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.240)
+
+# Heavy reinforced four-sided armor-piercing top spire (z = 0.330 .. 0.580)
+_spire = loft([
+  (0.330, dia4(0.0076, 0.0160, -0.001)),
+  (0.390, dia4(0.0068, 0.0128,  0.000)),
+  (0.460, dia4(0.0054, 0.0094,  0.000)),
+  (0.525, dia4(0.0036, 0.0058,  0.000)),
+  (0.580, dia4(0.0009, 0.0012,  0.000))
+])
+
+ta_billhook_blade_04 = _sock | add(_band_lo) | add(_band_hi)
+  | add(_lug_f) | add(_lug_b) | add(_body) | add(_hook_f)
+  | add(_top_spur) | add(_hook_b) | add(_spire)
+  | mat("ta_steel", color=(0.54, 0.56, 0.60), metallic=0.92, roughness=0.28)

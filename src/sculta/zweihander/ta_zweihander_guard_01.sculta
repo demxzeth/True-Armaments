@@ -1,0 +1,66 @@
+# Zweihander Guard 01 - Wide Straight Landsknecht Guard with Side Rings (16th c.)
+# Origin at (0,0,0), Z collar thickness: 2.4 cm (0.024 m), Quillon span: 38.4 cm along Y
+# Material: Dark blued forged iron (contrasts with bright steel blade)
+
+def zg1_oct(rx, ry, c=0.25) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Central forged block seating blade ricasso (+Z) and handle (-Z)
+_core = loft([
+  (-0.0125, zg1_oct(0.0135, 0.0285, 0.26)),
+  (-0.0060, zg1_oct(0.0155, 0.0320, 0.24)),
+  ( 0.0000, zg1_oct(0.0162, 0.0335, 0.22)),
+  ( 0.0060, zg1_oct(0.0155, 0.0320, 0.24)),
+  ( 0.0125, zg1_oct(0.0135, 0.0285, 0.26))
+])
+
+# Pointed diamond ecusson / langets on +X and -X faces
+def zg1_lang(rx, ry) = [
+  (0.0, -ry), (rx, 0.0), (0.0, ry), (-rx, 0.0)
+]
+
+_langets = loft([
+  (-0.0340, zg1_lang(0.0105, 0.0030)),
+  (-0.0200, zg1_lang(0.0145, 0.0110)),
+  ( 0.0000, zg1_lang(0.0185, 0.0220)),
+  ( 0.0200, zg1_lang(0.0145, 0.0110)),
+  ( 0.0340, zg1_lang(0.0105, 0.0030))
+])
+
+# Straight tapered octagonal-section quillon arm with decorative rings & mushroom finial
+_quillon_prof = revolve([
+  (0.0000, 0.0220),
+  (0.0095, 0.0220),
+  (0.0082, 0.0550),
+  (0.0074, 0.0950),
+  (0.0092, 0.0990),
+  (0.0072, 0.1030),
+  (0.0066, 0.1550),
+  (0.0084, 0.1610),
+  (0.0064, 0.1660),
+  (0.0112, 0.1740),
+  (0.0122, 0.1810),
+  (0.0098, 0.1880),
+  (0.0048, 0.1910),
+  (0.0000, 0.1920)
+], segs=8)
+
+_q_pos = _quillon_prof | rot(-90, 0, 0)
+_q_neg = _quillon_prof | rot( 90, 0, 0)
+
+# Semicircular protective side ring on +X face (embeds solidly into quillons at y=+-0.068)
+_ring_pts = [
+  (0.052 * sin(pi * i / 12), -0.068 * cos(pi * i / 12), 0.0)
+  for i in range(13)
+]
+_ring_pos = tube(_ring_pts, r=0.0052)
+_ring_boss_pos = sphere(0.0074, segs=12, rings=8) | move(0.052, 0.0, 0.0)
+
+_ring_neg = _ring_pos | mirror(x)
+_ring_boss_neg = _ring_boss_pos | mirror(x)
+
+ta_zweihander_guard_01 = _core | add(_langets) | add(_q_pos) | add(_q_neg)
+  | add(_ring_pos) | add(_ring_boss_pos) | add(_ring_neg) | add(_ring_boss_neg)
+  | mat("ta_steel", color=(0.26, 0.27, 0.29), metallic=0.90, roughness=0.38)

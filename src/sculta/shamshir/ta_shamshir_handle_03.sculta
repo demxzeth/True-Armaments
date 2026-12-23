@@ -1,0 +1,65 @@
+# Shamshir Handle 03 - Royal Faceted Ivory/Pale-Wood 90-Degree Pistol Grip with Gilt Ferrule
+# Length: 11.2 cm (0.112 m), Origin at center z=0 (extends -0.056 to +0.056)
+# Crisp octagonal Persian grip with pronounced 90-degree beak, gilded collar, and triple rivets
+# Inspired by Persian court Shamshirs (refs 6.jpg & 7.jpg)
+# Multi-material: ta_shamshir_handle_03_wood + ta_shamshir_handle_03_metal
+
+def shh3_oct(yc, rx, ry, c=0.30) = [
+  (-rx*(1-c), yc - ry), (rx*(1-c), yc - ry),
+  (rx, yc - ry*(1-c)),  (rx, yc + ry*(1-c)),
+  (rx*(1-c), yc + ry),  (-rx*(1-c), yc + ry),
+  (-rx, yc + ry*(1-c)), (-rx, yc - ry*(1-c))
+]
+
+_grip_shaft = loft([
+  (-0.0560, shh3_oct( 0.0080, 0.0092, 0.0130, 0.30)),
+  (-0.0490, shh3_oct( 0.0128, 0.0100, 0.0152, 0.28)),
+  (-0.0400, shh3_oct( 0.0106, 0.0096, 0.0144, 0.28)),
+  (-0.0290, shh3_oct( 0.0042, 0.0088, 0.0126, 0.30)),
+  (-0.0150, shh3_oct( 0.0010, 0.0086, 0.0122, 0.30)),
+  ( 0.0040, shh3_oct( 0.0000, 0.0088, 0.0128, 0.30)),
+  ( 0.0240, shh3_oct( 0.0000, 0.0092, 0.0140, 0.28)),
+  ( 0.0420, shh3_oct( 0.0000, 0.0096, 0.0154, 0.28)),
+  ( 0.0560, shh3_oct( 0.0000, 0.0100, 0.0166, 0.28))
+])
+
+# Crisp faceted 90-degree beak pointing forward (+Y)
+_beak_arm = loft([
+  (-0.0540, shh3_oct( 0.0185, 0.0084, 0.0100, 0.30)),
+  (-0.0495, shh3_oct( 0.0295, 0.0094, 0.0128, 0.28)),
+  (-0.0435, shh3_oct( 0.0365, 0.0096, 0.0132, 0.28)),
+  (-0.0375, shh3_oct( 0.0315, 0.0090, 0.0114, 0.28)),
+  (-0.0325, shh3_oct( 0.0190, 0.0080, 0.0090, 0.30))
+])
+
+ta_shamshir_handle_03_wood = _grip_shaft | add(_beak_arm)
+  | mat("ta_ash_wood", color=(0.76, 0.69, 0.56), metallic=0.04, roughness=0.36)
+
+# Gilded decorative ferrule collar near guard (ref 6.jpg)
+_ferrule = loft([
+  (0.0380, shh3_oct(0.0000, 0.0104, 0.0162, 0.26)),
+  (0.0410, shh3_oct(0.0000, 0.0110, 0.0170, 0.24)),
+  (0.0530, shh3_oct(0.0000, 0.0112, 0.0178, 0.24)),
+  (0.0560, shh3_oct(0.0000, 0.0106, 0.0172, 0.26))
+])
+
+# Narrow gilded tang strap & decorative beak cap
+_tang_strap = loft([
+  (-0.0555, shh3_oct( 0.0080, 0.0022, 0.0136, 0.25)),
+  (-0.0490, shh3_oct( 0.0128, 0.0022, 0.0158, 0.25)),
+  (-0.0400, shh3_oct( 0.0106, 0.0022, 0.0150, 0.25)),
+  (-0.0290, shh3_oct( 0.0042, 0.0022, 0.0132, 0.25)),
+  (-0.0150, shh3_oct( 0.0010, 0.0022, 0.0128, 0.25)),
+  ( 0.0040, shh3_oct( 0.0000, 0.0022, 0.0134, 0.25)),
+  ( 0.0240, shh3_oct( 0.0000, 0.0022, 0.0146, 0.25)),
+  ( 0.0555, shh3_oct( 0.0000, 0.0022, 0.0172, 0.25))
+])
+_beak_cap = cyl(0.0088, 0.0110, segs=8) | rot(-90, 0, 0) | move(0.0, 0.0440, -0.0435)
+
+# Three decorative rosette rivets
+_riv1 = cyl(0.0026, 0.0204, segs=14) | rot(0, 90, 0) | move(0.0, 0.0002, 0.022)
+_riv2 = cyl(0.0026, 0.0196, segs=14) | rot(0, 90, 0) | move(0.0, 0.0010, -0.012)
+_riv3 = cyl(0.0028, 0.0216, segs=14) | rot(0, 90, 0) | move(0.0, 0.0240, -0.044)
+
+ta_shamshir_handle_03_metal = _ferrule | add(_tang_strap) | add(_beak_cap) | add(_riv1) | add(_riv2) | add(_riv3)
+  | mat("ta_steel", color=(0.80, 0.68, 0.38), metallic=0.94, roughness=0.22)

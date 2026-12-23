@@ -1,0 +1,615 @@
+{
+  "category": "zweihander",
+  "crafting_template": "TwoHandedSword",
+  "pieces": [
+    {
+      "id": "ta_zweihander_blade_01",
+      "type": "Blade",
+      "mesh": "ta_zweihander_blade_01",
+      "sculta_file": "src/sculta/zweihander/ta_zweihander_blade_01.sculta",
+      "name_en": "Landsknecht Straight Zweihander Blade",
+      "name_ru": "Классический прямой клинок цвайхендера с парирующими крюками",
+      "tier": 4,
+      "culture": "Culture.vlandia",
+      "length_cm": 126.0,
+      "weight_kg": 1.55,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_two_handed",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 4.4
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 2.6
+      },
+      "materials": [
+        {"id": "Iron4", "count": 4},
+        {"id": "Iron3", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_zweihander_blade_02",
+      "type": "Blade",
+      "mesh": "ta_zweihander_blade_02",
+      "sculta_file": "src/sculta/zweihander/ta_zweihander_blade_02.sculta",
+      "name_en": "Flamberge Wavy Zweihander Blade",
+      "name_ru": "Волнистый клинок фламберга",
+      "tier": 6,
+      "culture": "Culture.vlandia",
+      "length_cm": 130.0,
+      "weight_kg": 1.62,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_two_handed",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 4.9
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 2.9
+      },
+      "materials": [
+        {"id": "Iron6", "count": 4},
+        {"id": "Iron5", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_zweihander_blade_03",
+      "type": "Blade",
+      "mesh": "ta_zweihander_blade_03",
+      "sculta_file": "src/sculta/zweihander/ta_zweihander_blade_03.sculta",
+      "name_en": "Elongated Double-Fullered Zweihander Blade",
+      "name_ru": "Удлинённый турнирно-боевой клинок цвайхендера с двойным долом",
+      "tier": 5,
+      "culture": "Culture.empire",
+      "length_cm": 136.0,
+      "weight_kg": 1.58,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_two_handed",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 4.3
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 3.2
+      },
+      "materials": [
+        {"id": "Iron5", "count": 4},
+        {"id": "Iron4", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_zweihander_blade_04",
+      "type": "Blade",
+      "mesh": "ta_zweihander_blade_04",
+      "sculta_file": "src/sculta/zweihander/ta_zweihander_blade_04.sculta",
+      "name_en": "Heavy Broad Schlachtschwert Blade",
+      "name_ru": "Тяжёлый широкий клинок шлахтшверта с усиленным рикассо",
+      "tier": 5,
+      "culture": "Culture.vlandia",
+      "length_cm": 122.0,
+      "weight_kg": 1.82,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_two_handed",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 4.8
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 2.4
+      },
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron5", "count": 4},
+        {"id": "Iron3", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_zweihander_guard_01",
+      "type": "Guard",
+      "mesh": "ta_zweihander_guard_01",
+      "sculta_file": "src/sculta/zweihander/ta_zweihander_guard_01.sculta",
+      "name_en": "Wide Straight Landsknecht Ring Guard",
+      "name_ru": "Широкая прямая гарда цвайхендера с боковыми кольцами",
+      "tier": 4,
+      "culture": "Culture.vlandia",
+      "length_cm": 2.4,
+      "weight_kg": 0.58,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_two_handed",
+      "materials": [
+        {"id": "Iron4", "count": 2},
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_zweihander_guard_02",
+      "type": "Guard",
+      "mesh": "ta_zweihander_guard_02",
+      "sculta_file": "src/sculta/zweihander/ta_zweihander_guard_02.sculta",
+      "name_en": "S-Curved Double-Ring Zweihander Guard",
+      "name_ru": "S-образная гарда цвайхендера с двойными кольцами",
+      "tier": 6,
+      "culture": "Culture.vlandia",
+      "length_cm": 2.6,
+      "weight_kg": 0.66,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_two_handed",
+      "materials": [
+        {"id": "Iron6", "count": 2},
+        {"id": "Iron5", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_zweihander_guard_03",
+      "type": "Guard",
+      "mesh": "ta_zweihander_guard_03",
+      "sculta_file": "src/sculta/zweihander/ta_zweihander_guard_03.sculta",
+      "name_en": "Heavy Ribbed Drooped Zweihander Guard",
+      "name_ru": "Массивная витая гарда с опущенными концами",
+      "tier": 5,
+      "culture": "Culture.empire",
+      "length_cm": 2.8,
+      "weight_kg": 0.64,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_two_handed",
+      "materials": [
+        {"id": "Iron5", "count": 2},
+        {"id": "Iron4", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_zweihander_handle_01",
+      "type": "Handle",
+      "mesh": "ta_zweihander_handle_01",
+      "sculta_file": "src/sculta/zweihander/ta_zweihander_handle_01.sculta",
+      "name_en": "Landsknecht Cord-Ribbed Leather Grip",
+      "name_ru": "Ландскнехтская рукоять с кожаной обмоткой и стальным перехватом",
+      "tier": 4,
+      "culture": "Culture.vlandia",
+      "length_cm": 35.0,
+      "weight_kg": 0.36,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_sword_two_handed",
+      "materials": [
+        {"id": "Wood", "count": 2},
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_zweihander_handle_02",
+      "type": "Handle",
+      "mesh": "ta_zweihander_handle_02",
+      "sculta_file": "src/sculta/zweihander/ta_zweihander_handle_02.sculta",
+      "name_en": "Imperial Multi-Ringed Elongated Grip",
+      "name_ru": "Имперская удлинённая рукоять с тройным перехватом",
+      "tier": 6,
+      "culture": "Culture.empire",
+      "length_cm": 38.0,
+      "weight_kg": 0.40,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_sword_two_handed",
+      "materials": [
+        {"id": "Wood", "count": 2},
+        {"id": "Iron5", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_zweihander_handle_03",
+      "type": "Handle",
+      "mesh": "ta_zweihander_handle_03",
+      "sculta_file": "src/sculta/zweihander/ta_zweihander_handle_03.sculta",
+      "name_en": "Heavy Battle Bolstered Leather Grip",
+      "name_ru": "Тяжёлая боевая рукоять с кованым утолщением",
+      "tier": 3,
+      "culture": "Culture.vlandia",
+      "length_cm": 33.0,
+      "weight_kg": 0.38,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_sword_two_handed",
+      "materials": [
+        {"id": "Wood", "count": 2},
+        {"id": "Iron2", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_zweihander_pommel_01",
+      "type": "Pommel",
+      "mesh": "ta_zweihander_pommel_01",
+      "sculta_file": "src/sculta/zweihander/ta_zweihander_pommel_01.sculta",
+      "name_en": "Faceted Pear Counterweight Pommel",
+      "name_ru": "Гранёное грушевидное навершие цвайхендера",
+      "tier": 4,
+      "culture": "Culture.vlandia",
+      "length_cm": 7.6,
+      "weight_kg": 0.48,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_two_handed",
+      "materials": [
+        {"id": "Iron4", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_zweihander_pommel_02",
+      "type": "Pommel",
+      "mesh": "ta_zweihander_pommel_02",
+      "sculta_file": "src/sculta/zweihander/ta_zweihander_pommel_02.sculta",
+      "name_en": "Heavy Ribbed Wheel Counterweight Pommel",
+      "name_ru": "Массивное колёсное навершие с ребром",
+      "tier": 5,
+      "culture": "Culture.empire",
+      "length_cm": 7.0,
+      "weight_kg": 0.54,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_two_handed",
+      "materials": [
+        {"id": "Iron5", "count": 2}
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ta_zweihander_item_01",
+      "name_en": "Vlandian Doppelsoldner Zweihander",
+      "name_ru": "Вландийский цвайхендер доппельзольднера",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_01",
+        "Guard": "ta_zweihander_guard_01",
+        "Handle": "ta_zweihander_handle_01",
+        "Pommel": "ta_zweihander_pommel_01"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_02",
+      "name_en": "Mercenary Pike-Breaker Zweihander",
+      "name_ru": "Наёмничий цвайхендер пиколома",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_01",
+        "Guard": "ta_zweihander_guard_01",
+        "Handle": "ta_zweihander_handle_03",
+        "Pommel": "ta_zweihander_pommel_01"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_03",
+      "name_en": "Free Company Bidenhander",
+      "name_ru": "Биденхендер вольной роты",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_01",
+        "Guard": "ta_zweihander_guard_03",
+        "Handle": "ta_zweihander_handle_03",
+        "Pommel": "ta_zweihander_pommel_02"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_04",
+      "name_en": "Vlandian Captain's S-Guard Zweihander",
+      "name_ru": "Вландийский капитанский цвайхендер с S-гардой",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_01",
+        "Guard": "ta_zweihander_guard_02",
+        "Handle": "ta_zweihander_handle_01",
+        "Pommel": "ta_zweihander_pommel_01"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_05",
+      "name_en": "Imperial Vanguard Zweihander",
+      "name_ru": "Имперский авангардный цвайхендер",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_01",
+        "Guard": "ta_zweihander_guard_03",
+        "Handle": "ta_zweihander_handle_02",
+        "Pommel": "ta_zweihander_pommel_02"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_06",
+      "name_en": "Imperial Standard-Bearer's Greatsword",
+      "name_ru": "Имперский двуручный меч знаменосца",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_01",
+        "Guard": "ta_zweihander_guard_01",
+        "Handle": "ta_zweihander_handle_02",
+        "Pommel": "ta_zweihander_pommel_02"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_07",
+      "name_en": "Masterwork Landsknecht Flamberge",
+      "name_ru": "Искусный ландскнехтский фламберг",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_02",
+        "Guard": "ta_zweihander_guard_02",
+        "Handle": "ta_zweihander_handle_01",
+        "Pommel": "ta_zweihander_pommel_01"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_08",
+      "name_en": "Palatine Guard Flamberge",
+      "name_ru": "Фламберг палатинской гвардии",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_02",
+        "Guard": "ta_zweihander_guard_02",
+        "Handle": "ta_zweihander_handle_02",
+        "Pommel": "ta_zweihander_pommel_01"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_09",
+      "name_en": "Battlefield Flammenschwert",
+      "name_ru": "Боевой фламменшверт",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_02",
+        "Guard": "ta_zweihander_guard_01",
+        "Handle": "ta_zweihander_handle_03",
+        "Pommel": "ta_zweihander_pommel_01"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_10",
+      "name_en": "Baron's Heavy Flamberge",
+      "name_ru": "Тяжёлый баронский фламберг",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_02",
+        "Guard": "ta_zweihander_guard_03",
+        "Handle": "ta_zweihander_handle_01",
+        "Pommel": "ta_zweihander_pommel_02"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_11",
+      "name_en": "Imperial Archon's Flamberge",
+      "name_ru": "Фламберг имперского архонта",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_02",
+        "Guard": "ta_zweihander_guard_02",
+        "Handle": "ta_zweihander_handle_02",
+        "Pommel": "ta_zweihander_pommel_02"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_12",
+      "name_en": "Vlandian Veteran Flamberge",
+      "name_ru": "Ветеранский вландийский фламберг",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_02",
+        "Guard": "ta_zweihander_guard_01",
+        "Handle": "ta_zweihander_handle_01",
+        "Pommel": "ta_zweihander_pommel_02"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_13",
+      "name_en": "Imperial Guard Double-Fullered Zweihander",
+      "name_ru": "Гвардейский имперский цвайхендер с двойным долом",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_03",
+        "Guard": "ta_zweihander_guard_03",
+        "Handle": "ta_zweihander_handle_02",
+        "Pommel": "ta_zweihander_pommel_02"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_14",
+      "name_en": "Tournament Champion's Zweihander",
+      "name_ru": "Турнирный цвайхендер чемпиона",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_03",
+        "Guard": "ta_zweihander_guard_02",
+        "Handle": "ta_zweihander_handle_02",
+        "Pommel": "ta_zweihander_pommel_01"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_15",
+      "name_en": "Senate Honor Guard Greatsword",
+      "name_ru": "Двуручный меч почётной стражи Сената",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_03",
+        "Guard": "ta_zweihander_guard_01",
+        "Handle": "ta_zweihander_handle_02",
+        "Pommel": "ta_zweihander_pommel_01"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_16",
+      "name_en": "Vlandian Long-Reach Zweihander",
+      "name_ru": "Вландийский длинный цвайхендер",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_03",
+        "Guard": "ta_zweihander_guard_01",
+        "Handle": "ta_zweihander_handle_01",
+        "Pommel": "ta_zweihander_pommel_01"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_17",
+      "name_en": "Imperial Phalanx-Breaker Greatsword",
+      "name_ru": "Имперский сокрушитель фаланг",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_03",
+        "Guard": "ta_zweihander_guard_03",
+        "Handle": "ta_zweihander_handle_01",
+        "Pommel": "ta_zweihander_pommel_02"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_18",
+      "name_en": "Praetorian Dueling Zweihander",
+      "name_ru": "Преторианский дуэльный цвайхендер",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_03",
+        "Guard": "ta_zweihander_guard_02",
+        "Handle": "ta_zweihander_handle_01",
+        "Pommel": "ta_zweihander_pommel_02"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_19",
+      "name_en": "Heavy Vlandian Schlachtschwert",
+      "name_ru": "Тяжёлый вландийский шлахтшверт",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_04",
+        "Guard": "ta_zweihander_guard_01",
+        "Handle": "ta_zweihander_handle_03",
+        "Pommel": "ta_zweihander_pommel_02"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_20",
+      "name_en": "Siege-Breaker Broad Zweihander",
+      "name_ru": "Осадный широкий цвайхендер прорыва",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_04",
+        "Guard": "ta_zweihander_guard_03",
+        "Handle": "ta_zweihander_handle_03",
+        "Pommel": "ta_zweihander_pommel_01"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_21",
+      "name_en": "Landsknecht Cleaver Schlachtschwert",
+      "name_ru": "Ландскнехтский боевой шлахтшверт",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_04",
+        "Guard": "ta_zweihander_guard_01",
+        "Handle": "ta_zweihander_handle_01",
+        "Pommel": "ta_zweihander_pommel_01"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_22",
+      "name_en": "Imperial Heavy Legion Greatsword",
+      "name_ru": "Имперский тяжёлый легионный двуручник",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_04",
+        "Guard": "ta_zweihander_guard_03",
+        "Handle": "ta_zweihander_handle_02",
+        "Pommel": "ta_zweihander_pommel_02"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_23",
+      "name_en": "Noble Lord's Broad Schlachtschwert",
+      "name_ru": "Благородный широкий шлахтшверт",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_04",
+        "Guard": "ta_zweihander_guard_02",
+        "Handle": "ta_zweihander_handle_01",
+        "Pommel": "ta_zweihander_pommel_02"
+      }
+    },
+    {
+      "id": "ta_zweihander_item_24",
+      "name_en": "Imperial Cataphract-Breaker Zweihander",
+      "name_ru": "Имперский цвайхендер сокрушителя катафрактов",
+      "crafting_template": "TwoHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_zweihander_blade_04",
+        "Guard": "ta_zweihander_guard_02",
+        "Handle": "ta_zweihander_handle_03",
+        "Pommel": "ta_zweihander_pommel_01"
+      }
+    }
+  ]
+}

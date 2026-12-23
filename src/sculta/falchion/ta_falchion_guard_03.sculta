@@ -1,0 +1,75 @@
+# Falchion Guard 03 - Venetian Storta Guard with Knuckle-Bow & Side Shell (15th-16th c.)
+# Origin at (0,0,0), Z collar thickness: 1.6 cm (0.016 m)
+# Inspired by refs 1.jpg, 2.jpg, 3.jpg: scrolled knuckle-bow, forward counter-guard, side protective shell
+
+def fg3_oct(rx, ry, c=0.24) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Central forged block with stepped molding
+_core = loft([
+  (-0.0085, fg3_oct(0.0112, 0.0240, 0.24)),
+  (-0.0040, fg3_oct(0.0124, 0.0265, 0.22)),
+  ( 0.0000, fg3_oct(0.0130, 0.0275, 0.20)),
+  ( 0.0040, fg3_oct(0.0124, 0.0265, 0.22)),
+  ( 0.0085, fg3_oct(0.0112, 0.0240, 0.24))
+])
+
+# Sharp Venetian ecusson languet pointing up along blade center
+def fg3_ecu(rx, ry) = [
+  (0.0, -ry), (rx, 0.0), (0.0, ry), (-rx, 0.0)
+]
+_ecusson = loft([
+  (-0.0065, fg3_ecu(0.0118, 0.0120)),
+  ( 0.0000, fg3_ecu(0.0142, 0.0155)),
+  ( 0.0100, fg3_ecu(0.0118, 0.0095)),
+  ( 0.0220, fg3_ecu(0.0076, 0.0032)),
+  ( 0.0280, fg3_ecu(0.0052, 0.0012))
+])
+
+# Rear quillon (-Y) sweeping smoothly forward toward blade (+Z) with disc finial
+_rear_quillon = tube([
+  (0.0, -0.016,  0.000),
+  (0.0, -0.036,  0.002),
+  (0.0, -0.054,  0.010),
+  (0.0, -0.066,  0.024),
+  (0.0, -0.072,  0.042)
+], r=0.0046)
+_rear_disc = cyl(0.0092, 0.0065, segs=18) | rot(0, 90, 0) | move(0.0, -0.072, 0.046)
+
+# Front quillon root (+Y) branching into knuckle-bow (-Z) and forward scroll (+Z)
+_knuckle_bow = tube([
+  (0.0, 0.016,  0.000),
+  (0.0, 0.038, -0.003),
+  (0.0, 0.056, -0.016),
+  (0.0, 0.064, -0.038),
+  (0.0, 0.062, -0.066),
+  (0.0, 0.056, -0.092),
+  (0.0, 0.064, -0.108),
+  (0.0, 0.074, -0.114)
+], r=0.0046)
+_bow_disc = cyl(0.0095, 0.0065, segs=18) | rot(0, 90, 0) | move(0.0, 0.076, -0.115)
+
+# Forward counter-scroll arching toward blade (+Z) from +Y root
+_front_scroll = tube([
+  (0.0, 0.034,  0.000),
+  (0.0, 0.052,  0.014),
+  (0.0, 0.062,  0.034),
+  (0.0, 0.060,  0.056),
+  (0.0, 0.052,  0.072)
+], r=0.0042)
+_front_tip = sphere(0.0056, segs=14, rings=10) | move(0.0, 0.052, 0.074)
+
+# Protective forged side shell / nagel ring on +X (outer hand side)
+_side_ring = torus(0.0220, 0.0042, segs=22, rings=10) | scale(1.0, 1.35, 0.72) | move(0.0220, 0.004, 0.000)
+_side_shell = sphere(0.0200, segs=20, rings=14) | scale(0.32, 1.25, 0.62) | move(0.0210, 0.004, 0.000)
+_side_cut = sphere(0.0185, segs=18, rings=12) | scale(0.30, 1.15, 0.56) | move(0.0170, 0.004, 0.000)
+_shell_plate = _side_shell | cut(_side_cut) | add(_side_ring)
+
+ta_falchion_guard_03 = _core | add(_ecusson)
+  | add(_rear_quillon) | add(_rear_disc)
+  | add(_knuckle_bow) | add(_bow_disc)
+  | add(_front_scroll) | add(_front_tip)
+  | add(_shell_plate)
+  | mat("ta_steel", color=(0.68, 0.70, 0.74), metallic=0.94, roughness=0.22)

@@ -1,0 +1,31 @@
+# Shamshir Pommel 02 - Faceted Persian Cap Pommel (Octagonal Stepped Buttcap)
+# Length: 2.0 cm (0.020 m), Top mating plane at z=0, extends down to z=-0.020
+# Octagonal Persian court cap matching faceted handles (centered at y=+0.0080)
+
+def shp2_oct(yc, rx, ry, c=0.28) = [
+  (-rx*(1-c), yc - ry), (rx*(1-c), yc - ry),
+  (rx, yc - ry*(1-c)),  (rx, yc + ry*(1-c)),
+  (rx*(1-c), yc + ry),  (-rx*(1-c), yc + ry),
+  (-rx, yc + ry*(1-c)), (-rx, yc - ry*(1-c))
+]
+
+_cap_body = loft([
+  (-0.0155, shp2_oct(0.0080, 0.0038, 0.0052, 0.28)),
+  (-0.0125, shp2_oct(0.0080, 0.0076, 0.0106, 0.28)),
+  (-0.0080, shp2_oct(0.0080, 0.0104, 0.0144, 0.26)),
+  (-0.0045, shp2_oct(0.0080, 0.0114, 0.0158, 0.24)),
+  (-0.0022, shp2_oct(0.0080, 0.0116, 0.0160, 0.24)),
+  ( 0.0000, shp2_oct(0.0080, 0.0106, 0.0148, 0.26))
+])
+
+# Faceted octagonal finial tip at base
+_finial = revolve([
+  (0.0000, -0.0200),
+  (0.0024, -0.0188),
+  (0.0046, -0.0162),
+  (0.0040, -0.0135),
+  (0.0000, -0.0135)
+], segs=8) | move(0.0, 0.0080, 0.0)
+
+ta_shamshir_pommel_02 = _cap_body | add(_finial)
+  | mat("ta_steel", color=(0.80, 0.68, 0.38), metallic=0.94, roughness=0.22)

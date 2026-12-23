@@ -1,0 +1,19 @@
+# Simple Ash Billhook Shaft (ta_billhook_handle_01)
+# Length: 175.0 cm (z from -0.875 to +0.875), Origin at center z=0
+# Single material: ta_ash_wood (slightly oval 12-sided straight ash pole with subtle grip swells)
+
+def oval12(rx, ry) = [
+  (rx * cos(2 * pi * i / 12), ry * sin(2 * pi * i / 12)) for i in range(12)
+]
+
+ta_billhook_handle_01 = loft([
+  (-0.875, oval12(0.0148, 0.0154)),
+  (-0.820, oval12(0.0158, 0.0166)),
+  (-0.560, oval12(0.0162, 0.0172)),
+  (-0.340, oval12(0.0168, 0.0178)),
+  (-0.080, oval12(0.0164, 0.0174)),
+  ( 0.240, oval12(0.0168, 0.0178)),
+  ( 0.560, oval12(0.0166, 0.0176)),
+  ( 0.810, oval12(0.0162, 0.0172)),
+  ( 0.875, oval12(0.0150, 0.0160))
+]) | mat("ta_ash_wood", color=(0.50, 0.37, 0.22), metallic=0.0, roughness=0.68)

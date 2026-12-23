@@ -1,0 +1,83 @@
+# Zweihander Blade 02 - Wavy Flamberge Blade (Flammenschwert, 16th c.)
+# Length: 130.0 cm (1.300 m), Origin at z=0, double-edged along +Y/-Y, thickness along X
+# Features: Fluted steel ricasso, crescent parrying hooks, smooth undulating flame-wave blade
+
+def z2_flam_sec(yc, we, ws, tr, te) = [
+  ( 0.0, yc - ws),
+  ( te,  yc - ws * 0.52),
+  ( tr,  yc),
+  ( te,  yc + we * 0.52),
+  ( 0.0, yc + we),
+  (-te,  yc + we * 0.52),
+  (-tr,  yc),
+  (-te,  yc - ws * 0.52)
+]
+
+# Fluted steel ricasso section (12-pt with subtle twin flutes)
+def z2_ric(w, t1, t2) = [
+  ( 0.0, -w),
+  ( t2,  -w * 0.72),
+  ( t1,  -w * 0.30),
+  ( t2,   0.0),
+  ( t1,   w * 0.30),
+  ( t2,   w * 0.72),
+  ( 0.0,  w),
+  (-t2,   w * 0.72),
+  (-t1,   w * 0.30),
+  (-t2,   0.0),
+  (-t1,  -w * 0.30),
+  (-t2,  -w * 0.72)
+]
+
+_ricasso = loft([
+  (0.000, z2_ric(0.0195, 0.0052, 0.0044)),
+  (0.022, z2_ric(0.0182, 0.0048, 0.0036)),
+  (0.120, z2_ric(0.0176, 0.0046, 0.0033)),
+  (0.220, z2_ric(0.0185, 0.0048, 0.0035)),
+  (0.236, z2_ric(0.0225, 0.0060, 0.0052)),
+  (0.250, z2_ric(0.0240, 0.0056, 0.0048)),
+  (0.262, z2_ric(0.0235, 0.0042, 0.0032))
+])
+
+# Smooth sinusoidal undulating Flamberge blade (z=0.256..1.300, 45 stations, ~10 full waves)
+# Slight serpentine centerline oscillation + symmetrical pinch-and-swell wave edges, fading to straight keen point at z=1.300
+_flam_blade = loft([
+  (
+    0.256 + i * (1.044 / 44),
+    z2_flam_sec(
+      # Subtle serpentine centerline sway (zero at start i=0 and tip i=44)
+      0.0018 * sin(2 * pi * 10.0 * (i / 44)) * sin(pi * (i / 44)),
+      # +Y edge half-width with smooth wave crest fading to 0.0005 at tip
+      0.0005 + 0.0245 * (1.0 - (i / 44) * (i / 44)) + 0.0055 * (1.0 - i / 44) * (1.0 - i / 44) * sin(2 * pi * 10.0 * (i / 44) + 0.4),
+      # -Y edge half-width with slightly offset wave crest fading to 0.0005 at tip
+      0.0005 + 0.0245 * (1.0 - (i / 44) * (i / 44)) + 0.0055 * (1.0 - i / 44) * (1.0 - i / 44) * sin(2 * pi * 10.0 * (i / 44) - 0.4),
+      # Spine ridge thickness tapering smoothly to 0.0003
+      0.0003 + 0.0035 * (1.0 - i / 44),
+      # Mid-bevel thickness tapering smoothly to 0.0002
+      0.0002 + 0.0017 * (1.0 - i / 44)
+    )
+  )
+  for i in range(45)
+])
+
+# Elegant swept crescent parrying hooks (ref 4.jpg)
+def z2_hook_sec(yc, rx, ry) = [
+  ( 0.0, yc - ry),
+  ( rx,  yc),
+  ( 0.0, yc + ry),
+  (-rx,  yc)
+]
+
+_hook_pos = loft([
+  (0.010, z2_hook_sec( 0.0000, 0.0042, 0.0092)),
+  (0.028, z2_hook_sec(-0.0045, 0.0037, 0.0076)),
+  (0.052, z2_hook_sec(-0.0140, 0.0030, 0.0058)),
+  (0.076, z2_hook_sec(-0.0280, 0.0021, 0.0039)),
+  (0.094, z2_hook_sec(-0.0415, 0.0011, 0.0020)),
+  (0.102, z2_hook_sec(-0.0480, 0.0004, 0.0006))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.246)
+
+_hook_neg = _hook_pos | mirror(y)
+
+ta_zweihander_blade_02 = _ricasso | add(_flam_blade) | add(_hook_pos) | add(_hook_neg)
+  | mat("ta_steel", color=(0.68, 0.70, 0.73), metallic=0.95, roughness=0.19)

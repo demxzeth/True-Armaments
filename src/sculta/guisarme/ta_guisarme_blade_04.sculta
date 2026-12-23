@@ -1,0 +1,96 @@
+# Light Infantry Guisarme Head (ta_guisarme_blade_04)
+# Length: 48.0 cm (z from 0.000 to +0.480), Origin at socket base z=0
+# Cutting/hook side: +Y, Spine/back spike: -Y, Thickness: X
+# Material: ta_steel
+
+def blade_sec(y_back, y_mid, y_front, t_back, t_mid, t_edge) = [
+  ( t_back, y_back),
+  ( t_mid,  y_mid),
+  ( t_edge, y_front),
+  (-t_edge, y_front),
+  (-t_mid,  y_mid),
+  (-t_back, y_back)
+]
+
+def diamond_sec(cy, rx, ry) = [
+  ( 0.0, cy - ry),
+  (  rx, cy),
+  ( 0.0, cy + ry),
+  ( -rx, cy)
+]
+
+# 1. Compact conical socket with simple neck bead (z: 0.000 .. 0.082)
+_socket = revolve([
+  (0.0188, 0.000),
+  (0.0176, 0.025),
+  (0.0160, 0.055),
+  (0.0146, 0.070),
+  (0.0168, 0.074),
+  (0.0168, 0.079),
+  (0.0140, 0.082),
+  (0.0135, 0.090)
+], segs=14)
+
+# 2. Compact basal lugs (z=0.085)
+_lug_fwd = loft([
+  (0.000, diamond_sec(0.0, 0.0046, 0.0062)),
+  (0.016, diamond_sec(0.0, 0.0030, 0.0038)),
+  (0.036, diamond_sec(0.0, 0.0007, 0.0008))
+]) | rot(-90, 0, 0) | move(0.0, 0.004, 0.085)
+
+_lug_aft = loft([
+  (0.000, diamond_sec(0.0, 0.0046, 0.0062)),
+  (0.016, diamond_sec(0.0, 0.0030, 0.0038)),
+  (0.036, diamond_sec(0.0, 0.0007, 0.0008))
+]) | rot(90, 0, 0) | move(0.0, -0.004, 0.085)
+
+# 3. Light nimble infantry blade body (z: 0.080 .. 0.312)
+_body = loft([
+  (0.080, blade_sec(-0.013,  0.000, 0.013, 0.0068, 0.0076, 0.0030)),
+  (0.105, blade_sec(-0.014,  0.003, 0.026, 0.0046, 0.0058, 0.0010)),
+  (0.150, blade_sec(-0.015,  0.008, 0.040, 0.0042, 0.0054, 0.0007)),
+  (0.195, blade_sec(-0.015,  0.010, 0.048, 0.0040, 0.0052, 0.0007)),
+  (0.245, blade_sec(-0.015,  0.007, 0.040, 0.0038, 0.0050, 0.0007)),
+  (0.285, blade_sec(-0.014,  0.007, 0.042, 0.0038, 0.0048, 0.0008)),
+  (0.312, blade_sec(-0.013, -0.002, 0.012, 0.0035, 0.0042, 0.0010))
+])
+
+# 4. Agile compact crescent hook (z: 0.268 .. 0.348, reach +0.120 m)
+_hook = loft([
+  (0.000, blade_sec(-0.038, -0.016,  0.012, 0.0038, 0.0048, 0.0008)),
+  (0.022, blade_sec(-0.056, -0.034, -0.006, 0.0034, 0.0045, 0.0007)),
+  (0.048, blade_sec(-0.068, -0.050, -0.026, 0.0030, 0.0040, 0.0007)),
+  (0.074, blade_sec(-0.068, -0.054, -0.036, 0.0024, 0.0034, 0.0006)),
+  (0.098, blade_sec(-0.054, -0.044, -0.032, 0.0018, 0.0024, 0.0006)),
+  (0.118, blade_sec(-0.030, -0.026, -0.022, 0.0007, 0.0009, 0.0005))
+]) | rot(-90, 0, 0) | move(0.0, 0.004, 0.270)
+
+# 5. Slender diamond thrusting spike (z: 0.288 .. 0.480)
+_top_spike = loft([
+  (0.288, diamond_sec(-0.011, 0.0048, 0.0100)),
+  (0.340, diamond_sec(-0.012, 0.0042, 0.0078)),
+  (0.400, diamond_sec(-0.013, 0.0030, 0.0054)),
+  (0.445, diamond_sec(-0.013, 0.0018, 0.0030)),
+  (0.480, diamond_sec(-0.013, 0.0007, 0.0008))
+])
+
+# 6. Short back spike with notched collar (z=0.178, reach -0.088 m)
+_back_raw = loft([
+  (0.000, diamond_sec(0.0, 0.0045, 0.0150)),
+  (0.018, diamond_sec(0.0, 0.0040, 0.0115)),
+  (0.048, diamond_sec(0.0, 0.0028, 0.0064)),
+  (0.086, diamond_sec(0.0, 0.0007, 0.0009))
+]) | rot(90, 0, 0) | move(0.0, -0.010, 0.178)
+
+_notch_hi = cyl(0.0048, 0.025, segs=10) | rot(0, 90, 0) | move(0.0, -0.020, 0.191)
+_notch_lo = cyl(0.0048, 0.025, segs=10) | rot(0, 90, 0) | move(0.0, -0.020, 0.165)
+_back_spike = _back_raw | cut(_notch_hi) | cut(_notch_lo)
+
+ta_guisarme_blade_04 = _socket
+  | add(_lug_fwd)
+  | add(_lug_aft)
+  | add(_body)
+  | add(_hook)
+  | add(_top_spike)
+  | add(_back_spike)
+  | mat("ta_steel", color=(0.56, 0.58, 0.62), metallic=0.86, roughness=0.35)

@@ -1,0 +1,25 @@
+# Faceted Octagonal Forged Steel Butt-Cap (ta_guisarme_pommel_02)
+# Length: 9.5 cm (top mating plane at z=0.000, extends down to z=-0.095)
+# Material: ta_steel
+
+def oct_sec(r) = [
+  (r * cos(2 * pi * i / 8 + pi / 8), r * sin(2 * pi * i / 8 + pi / 8)) for i in range(8)
+]
+
+_cup = loft([
+  (-0.095, oct_sec(0.0020)),
+  (-0.086, oct_sec(0.0105)),
+  (-0.072, oct_sec(0.0142)),
+  (-0.045, oct_sec(0.0158)),
+  (-0.014, oct_sec(0.0174)),
+  ( 0.000, oct_sec(0.0178))
+])
+
+# Twin decorative forged collar rings
+_ring_top = torus(0.0176, 0.0026, segs=16, rings=8) | move(0.0, 0.0, -0.006)
+_ring_bot = torus(0.0148, 0.0024, segs=16, rings=8) | move(0.0, 0.0, -0.070)
+
+ta_guisarme_pommel_02 = _cup
+  | add(_ring_top)
+  | add(_ring_bot)
+  | mat("ta_steel", color=(0.56, 0.58, 0.62), metallic=0.88, roughness=0.32)

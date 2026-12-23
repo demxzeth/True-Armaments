@@ -1,0 +1,60 @@
+# Faceted Ash Poleaxe Shaft with Long Riveted Langets (ta_poleaxe_handle_01)
+# Length: 165.0 cm (z from -0.825 to +0.825), Origin at center z=0
+# Multi-material parts: ta_poleaxe_handle_01_wood (ta_ash_wood), ta_poleaxe_handle_01_metal (ta_steel)
+
+def oct_h(rx, ry, c=0.26) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+ta_poleaxe_handle_01_wood = loft([
+  (-0.825, oct_h(0.0145, 0.0170, 0.26)),
+  (-0.760, oct_h(0.0155, 0.0185, 0.26)),
+  ( 0.000, oct_h(0.0158, 0.0188, 0.26)),
+  ( 0.760, oct_h(0.0155, 0.0185, 0.26)),
+  ( 0.825, oct_h(0.0148, 0.0176, 0.24))
+]) | mat("ta_ash_wood", color=(0.46, 0.33, 0.19), metallic=0.0, roughness=0.65)
+
+# Four forged spear-tipped steel langets running 55 cm down from top (z = +0.275 to +0.825)
+def lang_x(x0, x1, w) = [(x0, -w), (x1, -w), (x1, w), (x0, w)]
+_lang_px = loft([
+  (0.275, lang_x(0.0135, 0.0172, 0.0010)),
+  (0.305, lang_x(0.0135, 0.0178, 0.0072)),
+  (0.825, lang_x(0.0135, 0.0178, 0.0078))
+])
+_lang_nx = loft([
+  (0.275, lang_x(-0.0172, -0.0135, 0.0010)),
+  (0.305, lang_x(-0.0178, -0.0135, 0.0072)),
+  (0.825, lang_x(-0.0178, -0.0135, 0.0078))
+])
+
+def lang_y(y0, y1, w) = [(-w, y0), (w, y0), (w, y1), (-w, y1)]
+_lang_py = loft([
+  (0.335, lang_y(0.0165, 0.0202, 0.0010)),
+  (0.365, lang_y(0.0165, 0.0208, 0.0068)),
+  (0.825, lang_y(0.0165, 0.0208, 0.0074))
+])
+_lang_ny = loft([
+  (0.335, lang_y(-0.0202, -0.0165, 0.0010)),
+  (0.365, lang_y(-0.0208, -0.0165, 0.0068)),
+  (0.825, lang_y(-0.0208, -0.0165, 0.0074))
+])
+
+# Upper steel collar ferrule just below the blade socket
+_top_ferrule = loft([
+  (0.805, oct_h(0.0176, 0.0206, 0.24)),
+  (0.810, oct_h(0.0184, 0.0214, 0.24)),
+  (0.825, oct_h(0.0184, 0.0214, 0.24))
+])
+
+# Forged rivet heads along all four langets
+_riv_x = sphere(0.0034, segs=10, rings=6) | scale(0.55, 1.0, 1.0)
+_riv_y = sphere(0.0034, segs=10, rings=6) | scale(1.0, 0.55, 1.0)
+_rivets_x = union([_riv_x | move( 0.0176, 0.0, z) for z in [0.34, 0.44, 0.54, 0.64, 0.74]])
+  | add(union([_riv_x | move(-0.0176, 0.0, z) for z in [0.34, 0.44, 0.54, 0.64, 0.74]]))
+_rivets_y = union([_riv_y | move(0.0,  0.0206, z) for z in [0.40, 0.50, 0.60, 0.70, 0.78]])
+  | add(union([_riv_y | move(0.0, -0.0206, z) for z in [0.40, 0.50, 0.60, 0.70, 0.78]]))
+
+ta_poleaxe_handle_01_metal = _lang_px | add(_lang_nx) | add(_lang_py) | add(_lang_ny)
+  | add(_top_ferrule) | add(_rivets_x) | add(_rivets_y)
+  | mat("ta_steel", color=(0.58, 0.60, 0.63), metallic=0.91, roughness=0.30)

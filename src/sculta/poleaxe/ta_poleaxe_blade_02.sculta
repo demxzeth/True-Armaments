@@ -1,0 +1,93 @@
+# Armor-Piercing Bec-de-Corbin Poleaxe Head — Curved Beak + 4-Pronged Hammer + Long Spike (ta_poleaxe_blade_02)
+# Length: 40.0 cm (z from 0.000 to +0.400), Origin at socket base z=0
+# Armor-piercing curved beak faces +Y, 4-pronged hammer faces -Y, long estoc spike rises along +Z
+
+def oct_s(rx, ry, c=0.22) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Reinforced octagonal forged socket
+_sock = loft([
+  (0.000, oct_s(0.0188, 0.0225, 0.20)),
+  (0.062, oct_s(0.0188, 0.0225, 0.20)),
+  (0.070, oct_s(0.0156, 0.0186, 0.24)),
+  (0.078, oct_s(0.0124, 0.0146, 0.28)),
+  (0.084, oct_s(0.0102, 0.0118, 0.30))
+])
+
+# Side faceted bolt heads
+_bolt_r = revolve([(0.0,0.0),(0.0085,0.0),(0.0085,0.0020),(0.0052,0.0045),(0.0,0.0055)], segs=8)
+  | rot(0, 90, 0) | move(0.0180, 0.0, 0.036)
+_bolt_l = revolve([(0.0,0.0),(0.0085,0.0),(0.0085,0.0020),(0.0052,0.0045),(0.0,0.0055)], segs=8)
+  | rot(0, -90, 0) | move(-0.0180, 0.0, 0.036)
+
+# Stepped collar supporting the long piercing spike
+_collar = revolve([
+  (0.0000, 0.080), (0.0108, 0.080), (0.0146, 0.085), (0.0160, 0.090),
+  (0.0135, 0.096), (0.0148, 0.100), (0.0126, 0.105), (0.0098, 0.110),
+  (0.0000, 0.110)
+], segs=24)
+
+# Long stiff 4-sided armor-piercing spike (30 cm above collar)
+def hollow_d(rx, ry, c=0.38) = [
+  (0.0, -ry), (rx * c, -ry * c), (rx, 0.0), (rx * c, ry * c),
+  (0.0,  ry), (-rx * c, ry * c), (-rx, 0.0), (-rx * c, -ry * c)
+]
+_spike = loft([
+  (0.106, hollow_d(0.0090, 0.0108, 0.42)),
+  (0.125, hollow_d(0.0106, 0.0130, 0.38)),
+  (0.165, hollow_d(0.0102, 0.0126, 0.36)),
+  (0.215, hollow_d(0.0090, 0.0112, 0.36)),
+  (0.265, hollow_d(0.0074, 0.0092, 0.37)),
+  (0.315, hollow_d(0.0054, 0.0068, 0.38)),
+  (0.360, hollow_d(0.0032, 0.0040, 0.40)),
+  (0.386, hollow_d(0.0014, 0.0018, 0.42)),
+  (0.400, hollow_d(0.0005, 0.0006, 0.45))
+])
+
+# Forward curved armor-piercing beak (bec de corbin) facing +Y, curving slightly downward (-Z)
+# Built along +Z then rot(-90, 0, 0): z_local -> +Y, y_local -> -Z (so larger y_local curves downward)
+_b_collar = revolve([
+  (0.0000, 0.016), (0.0155, 0.016), (0.0132, 0.023), (0.0162, 0.029),
+  (0.0132, 0.034), (0.0000, 0.034)
+], segs=24) | rot(-90, 0, 0) | move(0.0, 0.0, 0.036)
+
+def beak_sec(rx, y_top, y_mid, y_bot) = [
+  (0.0, y_top), (rx, y_mid), (rx * 0.85, y_mid + (y_bot - y_mid) * 0.45),
+  (0.0, y_bot), (-rx * 0.85, y_mid + (y_bot - y_mid) * 0.45), (-rx, y_mid)
+]
+_beak = loft([
+  (0.028, beak_sec(0.0125, -0.0160, -0.0010, 0.0150)),
+  (0.044, beak_sec(0.0136, -0.0185, -0.0025, 0.0155)),
+  (0.062, beak_sec(0.0138, -0.0195, -0.0030, 0.0155)),
+  (0.082, beak_sec(0.0125, -0.0170, -0.0015, 0.0152)),
+  (0.102, beak_sec(0.0102, -0.0120,  0.0015, 0.0158)),
+  (0.120, beak_sec(0.0074, -0.0055,  0.0055, 0.0172)),
+  (0.136, beak_sec(0.0045,  0.0020,  0.0105, 0.0195)),
+  (0.148, beak_sec(0.0022,  0.0095,  0.0155, 0.0220)),
+  (0.156, beak_sec(0.0006,  0.0155,  0.0195, 0.0235))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.036)
+
+# Rear compact 4-pronged hammer facing -Y
+_h_neck = revolve([
+  (0.0000, 0.016), (0.0148, 0.016), (0.0124, 0.025), (0.0112, 0.034),
+  (0.0152, 0.041), (0.0120, 0.048), (0.0158, 0.056), (0.0000, 0.056)
+], segs=24) | rot(90, 0, 0) | move(0.0, 0.0, 0.036)
+
+_h_crown_solid = loft([
+  (0.052, oct_s(0.0145, 0.0160, 0.28)),
+  (0.064, oct_s(0.0195, 0.0215, 0.22)),
+  (0.078, oct_s(0.0215, 0.0235, 0.18)),
+  (0.090, oct_s(0.0185, 0.0200, 0.16))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.036)
+
+_u_cyl_h = cyl(0.0076, 0.060, segs=18) | rot(0, 90, 0) | move(0.0, -0.083, 0.036)
+_u_box_h = box(0.060, 0.020, 0.0152, at=(0.0, -0.093, 0.036))
+_u_cyl_v = cyl(0.0072, 0.060, segs=18) | move(0.0, -0.083, 0.036)
+_u_box_v = box(0.0144, 0.020, 0.060, at=(0.0, -0.093, 0.036))
+_h_crown = _h_crown_solid | cut(_u_cyl_h) | cut(_u_box_h) | cut(_u_cyl_v) | cut(_u_box_v)
+
+ta_poleaxe_blade_02 = _sock | add(_bolt_r) | add(_bolt_l) | add(_collar) | add(_spike)
+  | add(_b_collar) | add(_beak) | add(_h_neck) | add(_h_crown)
+  | mat("ta_steel", color=(0.56, 0.58, 0.61), metallic=0.92, roughness=0.30)

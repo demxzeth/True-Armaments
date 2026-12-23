@@ -1,0 +1,43 @@
+# Falchion Blade 01 - Classic Conyers / Cleaver Type 1 Falchion (13th-14th c.)
+# Length: 68.0 cm (0.680 m), Origin at z=0, cutting edge +Y, spine -Y
+# Features: Pronounced widening toward the rounded cleaver tip, thick forged spine tapering to thin edge
+
+def fb1_sec(yc, we, ws, ts, tm, te) = [
+  (0.0,  yc - ws),
+  (ts,   yc - ws * 0.88),
+  (ts,   yc - ws * 0.55),
+  (tm,   yc + we * 0.15),
+  (te,   yc + we * 0.68),
+  (0.0,  yc + we),
+  (-te,  yc + we * 0.68),
+  (-tm,  yc + we * 0.15),
+  (-ts,  yc - ws * 0.55),
+  (-ts,  yc - ws * 0.88)
+]
+
+_blade_body = loft([
+  (0.000, fb1_sec( 0.0000, 0.0220, 0.0190, 0.0028, 0.0022, 0.0010)),
+  (0.060, fb1_sec(-0.0003, 0.0240, 0.0190, 0.0027, 0.0021, 0.0009)),
+  (0.140, fb1_sec(-0.0008, 0.0285, 0.0192, 0.0025, 0.0019, 0.0008)),
+  (0.240, fb1_sec(-0.0014, 0.0355, 0.0196, 0.0023, 0.0017, 0.0008)),
+  (0.340, fb1_sec(-0.0020, 0.0440, 0.0200, 0.0020, 0.0015, 0.0007)),
+  (0.440, fb1_sec(-0.0024, 0.0545, 0.0205, 0.0018, 0.0013, 0.0006)),
+  (0.515, fb1_sec(-0.0026, 0.0630, 0.0210, 0.0016, 0.0012, 0.0006)),
+  # Broad cleaver belly curves smoothly back toward the spine tip
+  (0.560, fb1_sec(-0.0045, 0.0615, 0.0198, 0.0015, 0.0011, 0.0005)),
+  (0.600, fb1_sec(-0.0080, 0.0520, 0.0172, 0.0013, 0.0010, 0.0005)),
+  (0.635, fb1_sec(-0.0125, 0.0360, 0.0135, 0.0011, 0.0008, 0.0004)),
+  (0.660, fb1_sec(-0.0168, 0.0185, 0.0088, 0.0008, 0.0006, 0.0003)),
+  (0.674, fb1_sec(-0.0195, 0.0065, 0.0040, 0.0005, 0.0004, 0.0002)),
+  (0.680, fb1_sec(-0.0208, 0.0008, 0.0008, 0.0002, 0.0002, 0.0001))
+])
+
+# Forged ricasso shoulder at z=0 for clean seating into the guard
+_ricasso = loft([
+  (0.000, fb1_sec( 0.0000, 0.0230, 0.0200, 0.0033, 0.0030, 0.0022)),
+  (0.016, fb1_sec(-0.0001, 0.0232, 0.0196, 0.0031, 0.0027, 0.0018)),
+  (0.028, fb1_sec(-0.0002, 0.0230, 0.0190, 0.0027, 0.0021, 0.0010))
+])
+
+ta_falchion_blade_01 = _blade_body | add(_ricasso)
+  | mat("ta_steel", color=(0.58, 0.60, 0.63), metallic=0.92, roughness=0.28)

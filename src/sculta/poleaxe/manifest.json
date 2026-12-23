@@ -1,0 +1,530 @@
+{
+  "category": "poleaxe",
+  "crafting_template": "TwoHandedPolearm",
+  "pieces": [
+    {
+      "id": "ta_poleaxe_blade_01",
+      "type": "Blade",
+      "mesh": "ta_poleaxe_blade_01",
+      "sculta_file": "src/sculta/poleaxe/ta_poleaxe_blade_01.sculta",
+      "name_en": "Classic Knightly Poleaxe Head",
+      "name_ru": "Классическая рыцарская голова полэкса",
+      "tier": 5,
+      "culture": "Culture.vlandia",
+      "length_cm": 36.0,
+      "weight_kg": 1.05,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.5
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 2.9
+      },
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron5", "count": 3}
+      ]
+    },
+    {
+      "id": "ta_poleaxe_blade_02",
+      "type": "Blade",
+      "mesh": "ta_poleaxe_blade_02",
+      "sculta_file": "src/sculta/poleaxe/ta_poleaxe_blade_02.sculta",
+      "name_en": "Armor-Piercing Bec-de-Corbin Head",
+      "name_ru": "Бронебойная голова полэкса «Вороний клюв»",
+      "tier": 5,
+      "culture": "Culture.vlandia",
+      "length_cm": 40.0,
+      "weight_kg": 1.12,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "swing": {
+        "damage_type": "Pierce",
+        "damage_factor": 3.4
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 3.2
+      },
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron5", "count": 4}
+      ]
+    },
+    {
+      "id": "ta_poleaxe_blade_03",
+      "type": "Blade",
+      "mesh": "ta_poleaxe_blade_03",
+      "sculta_file": "src/sculta/poleaxe/ta_poleaxe_blade_03.sculta",
+      "name_en": "Heavy Infantry Poleaxe Head",
+      "name_ru": "Тяжёлая пехотная голова полэкса",
+      "tier": 4,
+      "culture": "Culture.vlandia",
+      "length_cm": 35.0,
+      "weight_kg": 1.22,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.8
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 2.6
+      },
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron4", "count": 3}
+      ]
+    },
+    {
+      "id": "ta_poleaxe_blade_04",
+      "type": "Blade",
+      "mesh": "ta_poleaxe_blade_04",
+      "sculta_file": "src/sculta/poleaxe/ta_poleaxe_blade_04.sculta",
+      "name_en": "Elite Gothic Tournament Poleaxe Head",
+      "name_ru": "Элитная турнирно-готическая голова полэкса",
+      "tier": 6,
+      "culture": "Culture.empire",
+      "length_cm": 39.0,
+      "weight_kg": 1.08,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.9
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 3.3
+      },
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron6", "count": 4}
+      ]
+    },
+    {
+      "id": "ta_poleaxe_handle_01",
+      "type": "Handle",
+      "mesh": "ta_poleaxe_handle_01",
+      "sculta_file": "src/sculta/poleaxe/ta_poleaxe_handle_01.sculta",
+      "name_en": "Faceted Ash Poleaxe Shaft with Langets",
+      "name_ru": "Гранёное ясеневое древко полэкса с лангетами",
+      "tier": 4,
+      "culture": "Culture.vlandia",
+      "length_cm": 165.0,
+      "weight_kg": 0.92,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Wood", "count": 2},
+        {"id": "Iron4", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_poleaxe_handle_02",
+      "type": "Handle",
+      "mesh": "ta_poleaxe_handle_02",
+      "sculta_file": "src/sculta/poleaxe/ta_poleaxe_handle_02.sculta",
+      "name_en": "Oak Rondel-Guard Poleaxe Shaft",
+      "name_ru": "Дубовое древко полэкса с ронделем и кожаным хватом",
+      "tier": 6,
+      "culture": "Culture.vlandia",
+      "length_cm": 175.0,
+      "weight_kg": 1.06,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Wood", "count": 2},
+        {"id": "Iron5", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_poleaxe_handle_03",
+      "type": "Handle",
+      "mesh": "ta_poleaxe_handle_03",
+      "sculta_file": "src/sculta/poleaxe/ta_poleaxe_handle_03.sculta",
+      "name_en": "Steel-Banded Reinforced Poleaxe Shaft",
+      "name_ru": "Усиленное древко полэкса со стальными обручами",
+      "tier": 5,
+      "culture": "Culture.empire",
+      "length_cm": 185.0,
+      "weight_kg": 1.15,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Wood", "count": 2},
+        {"id": "Iron4", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_poleaxe_pommel_01",
+      "type": "Pommel",
+      "mesh": "ta_poleaxe_pommel_01",
+      "sculta_file": "src/sculta/poleaxe/ta_poleaxe_pommel_01.sculta",
+      "name_en": "Faceted Conical Butt-Spike",
+      "name_ru": "Конусный гранёный подток-шип",
+      "tier": 5,
+      "culture": "Culture.vlandia",
+      "length_cm": 14.0,
+      "weight_kg": 0.24,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Iron4", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_poleaxe_pommel_02",
+      "type": "Pommel",
+      "mesh": "ta_poleaxe_pommel_02",
+      "sculta_file": "src/sculta/poleaxe/ta_poleaxe_pommel_02.sculta",
+      "name_en": "Heavy Steel Butt-Cap with Knob",
+      "name_ru": "Массивный стальной колпак с кнопкой",
+      "tier": 4,
+      "culture": "Culture.empire",
+      "length_cm": 8.0,
+      "weight_kg": 0.28,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Iron4", "count": 1}
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ta_poleaxe_item_01",
+      "name_en": "Vlandian Knight's Poleaxe",
+      "name_ru": "Вландийский рыцарский полэкс",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_01",
+        "Handle": "ta_poleaxe_handle_01",
+        "Pommel": "ta_poleaxe_pommel_01"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_02",
+      "name_en": "Vlandian Sergeant's Poleaxe",
+      "name_ru": "Полэкс вландийского сержанта",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_01",
+        "Handle": "ta_poleaxe_handle_01",
+        "Pommel": "ta_poleaxe_pommel_02"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_03",
+      "name_en": "Vlandian Rondel-Guard Poleaxe",
+      "name_ru": "Вландийский полэкс с ронделем",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_01",
+        "Handle": "ta_poleaxe_handle_02",
+        "Pommel": "ta_poleaxe_pommel_01"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_04",
+      "name_en": "Vlandian Duelist's Poleaxe",
+      "name_ru": "Вландийский дуэльный полэкс",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_01",
+        "Handle": "ta_poleaxe_handle_02",
+        "Pommel": "ta_poleaxe_pommel_02"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_05",
+      "name_en": "Vlandian Vanguard Long Poleaxe",
+      "name_ru": "Длинный авангардный полэкс Вландии",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_01",
+        "Handle": "ta_poleaxe_handle_03",
+        "Pommel": "ta_poleaxe_pommel_01"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_06",
+      "name_en": "Imperial Guard Classic Poleaxe",
+      "name_ru": "Классический полэкс имперской стражи",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_01",
+        "Handle": "ta_poleaxe_handle_03",
+        "Pommel": "ta_poleaxe_pommel_02"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_07",
+      "name_en": "Vlandian Bec-de-Corbin",
+      "name_ru": "Вландийский «Вороний клюв»",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_02",
+        "Handle": "ta_poleaxe_handle_01",
+        "Pommel": "ta_poleaxe_pommel_01"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_08",
+      "name_en": "Vlandian Plate-Breaker Poleaxe",
+      "name_ru": "Вландийский латобойный полэкс",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_02",
+        "Handle": "ta_poleaxe_handle_01",
+        "Pommel": "ta_poleaxe_pommel_02"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_09",
+      "name_en": "Noble Baron's Bec-de-Corbin",
+      "name_ru": "Благородный баронский «Вороний клюв»",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_02",
+        "Handle": "ta_poleaxe_handle_02",
+        "Pommel": "ta_poleaxe_pommel_01"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_10",
+      "name_en": "Vlandian Champion's War-Beak",
+      "name_ru": "Боевой клюв вландийского чемпиона",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_02",
+        "Handle": "ta_poleaxe_handle_02",
+        "Pommel": "ta_poleaxe_pommel_02"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_11",
+      "name_en": "Heavy Banded Bec-de-Corbin",
+      "name_ru": "Усиленный окованный «Вороний клюв»",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_02",
+        "Handle": "ta_poleaxe_handle_03",
+        "Pommel": "ta_poleaxe_pommel_01"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_12",
+      "name_en": "Imperial Cataphract Foot-Beak",
+      "name_ru": "Пеший бронебойный полэкс имперских катафрактов",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_02",
+        "Handle": "ta_poleaxe_handle_03",
+        "Pommel": "ta_poleaxe_pommel_02"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_13",
+      "name_en": "Vlandian Infantry Battle Poleaxe",
+      "name_ru": "Вландийский пехотный боевой полэкс",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_03",
+        "Handle": "ta_poleaxe_handle_01",
+        "Pommel": "ta_poleaxe_pommel_01"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_14",
+      "name_en": "Vlandian Garrison Heavy Poleaxe",
+      "name_ru": "Тяжёлый гарнизонный полэкс Вландии",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_03",
+        "Handle": "ta_poleaxe_handle_01",
+        "Pommel": "ta_poleaxe_pommel_02"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_15",
+      "name_en": "Siege-Breacher Rondel Poleaxe",
+      "name_ru": "Штурмовой полэкс с ронделем",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_03",
+        "Handle": "ta_poleaxe_handle_02",
+        "Pommel": "ta_poleaxe_pommel_01"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_16",
+      "name_en": "Broad-Bladed Knightly Poleaxe",
+      "name_ru": "Широколезвийный рыцарский полэкс",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_03",
+        "Handle": "ta_poleaxe_handle_02",
+        "Pommel": "ta_poleaxe_pommel_02"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_17",
+      "name_en": "Vlandian Great Assault Poleaxe",
+      "name_ru": "Большой осадный полэкс Вландии",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_03",
+        "Handle": "ta_poleaxe_handle_03",
+        "Pommel": "ta_poleaxe_pommel_01"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_18",
+      "name_en": "Imperial Menavlion-Style Poleaxe",
+      "name_ru": "Тяжёлый имперский осадный полэкс",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_03",
+        "Handle": "ta_poleaxe_handle_03",
+        "Pommel": "ta_poleaxe_pommel_02"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_19",
+      "name_en": "Gothic Field Tournament Poleaxe",
+      "name_ru": "Готический полевой турнирный полэкс",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_04",
+        "Handle": "ta_poleaxe_handle_01",
+        "Pommel": "ta_poleaxe_pommel_01"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_20",
+      "name_en": "Imperial Palace Guard Poleaxe",
+      "name_ru": "Полэкс имперской дворцовой гвардии",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_04",
+        "Handle": "ta_poleaxe_handle_01",
+        "Pommel": "ta_poleaxe_pommel_02"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_21",
+      "name_en": "Royal Gothic Rondel Poleaxe",
+      "name_ru": "Королевский готический полэкс с ронделем",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_04",
+        "Handle": "ta_poleaxe_handle_02",
+        "Pommel": "ta_poleaxe_pommel_01"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_22",
+      "name_en": "Grand Tournament Gothic Poleaxe",
+      "name_ru": "Большой турнирный готический полэкс",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_04",
+        "Handle": "ta_poleaxe_handle_02",
+        "Pommel": "ta_poleaxe_pommel_02"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_23",
+      "name_en": "Imperial Praetorian Gothic Poleaxe",
+      "name_ru": "Готический полэкс имперских преторианцев",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_04",
+        "Handle": "ta_poleaxe_handle_03",
+        "Pommel": "ta_poleaxe_pommel_01"
+      }
+    },
+    {
+      "id": "ta_poleaxe_item_24",
+      "name_en": "Archon's Ceremonial Gothic Poleaxe",
+      "name_ru": "Парадный готический полэкс архонта",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_poleaxe_blade_04",
+        "Handle": "ta_poleaxe_handle_03",
+        "Pommel": "ta_poleaxe_pommel_02"
+      }
+    }
+  ]
+}

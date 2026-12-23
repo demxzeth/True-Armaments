@@ -1,0 +1,545 @@
+{
+  "category": "flanged_mace",
+  "crafting_template": "Mace",
+  "pieces": [
+    {
+      "id": "ta_flanged_mace_blade_01",
+      "type": "Blade",
+      "mesh": "ta_flanged_mace_blade_01",
+      "sculta_file": "src/sculta/flanged_mace/ta_flanged_mace_blade_01.sculta",
+      "name_en": "Six-Flanged Gothic Mace Head",
+      "name_ru": "Шестопёр классический готический",
+      "tier": 3,
+      "culture": "Culture.vlandia",
+      "length_cm": 15.5,
+      "weight_kg": 0.78,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_mace_a",
+      "swing": {
+        "damage_type": "Blunt",
+        "damage_factor": 3.2
+      },
+      "excluded_features": "thrust",
+      "materials": [
+        {"id": "Iron3", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_flanged_mace_blade_02",
+      "type": "Blade",
+      "mesh": "ta_flanged_mace_blade_02",
+      "sculta_file": "src/sculta/flanged_mace/ta_flanged_mace_blade_02.sculta",
+      "name_en": "Seven-Flanged Armor-Piercing Head",
+      "name_ru": "Семипёрый бронебойный пернач",
+      "tier": 4,
+      "culture": "Culture.vlandia",
+      "length_cm": 16.5,
+      "weight_kg": 0.85,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_mace_a",
+      "swing": {
+        "damage_type": "Blunt",
+        "damage_factor": 3.7
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 1.6
+      },
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron4", "count": 3}
+      ]
+    },
+    {
+      "id": "ta_flanged_mace_blade_03",
+      "type": "Blade",
+      "mesh": "ta_flanged_mace_blade_03",
+      "sculta_file": "src/sculta/flanged_mace/ta_flanged_mace_blade_03.sculta",
+      "name_en": "Eight-Flanged Eastern Buzdygan Head",
+      "name_ru": "Восьмипёрый восточный буздыган",
+      "tier": 4,
+      "culture": "Culture.aserai",
+      "length_cm": 18.5,
+      "weight_kg": 0.74,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_mace_a",
+      "swing": {
+        "damage_type": "Blunt",
+        "damage_factor": 3.5
+      },
+      "excluded_features": "thrust",
+      "materials": [
+        {"id": "Iron4", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_flanged_mace_blade_04",
+      "type": "Blade",
+      "mesh": "ta_flanged_mace_blade_04",
+      "sculta_file": "src/sculta/flanged_mace/ta_flanged_mace_blade_04.sculta",
+      "name_en": "Compact Heavy Flanged Head",
+      "name_ru": "Компактная тяжёлая голова с толстыми перьями",
+      "tier": 2,
+      "culture": "Culture.empire",
+      "length_cm": 13.2,
+      "weight_kg": 0.94,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_mace_a",
+      "swing": {
+        "damage_type": "Blunt",
+        "damage_factor": 3.3
+      },
+      "excluded_features": "thrust",
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron2", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_flanged_mace_blade_05",
+      "type": "Blade",
+      "mesh": "ta_flanged_mace_blade_05",
+      "sculta_file": "src/sculta/flanged_mace/ta_flanged_mace_blade_05.sculta",
+      "name_en": "Elite Gothic Pierced-Flange Head",
+      "name_ru": "Элитный готический пернач с фигурными перьями",
+      "tier": 6,
+      "culture": "Culture.empire",
+      "length_cm": 20.0,
+      "weight_kg": 0.88,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_mace_a",
+      "swing": {
+        "damage_type": "Blunt",
+        "damage_factor": 4.3
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 2.1
+      },
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron6", "count": 3}
+      ]
+    },
+    {
+      "id": "ta_flanged_mace_handle_01",
+      "type": "Handle",
+      "mesh": "ta_flanged_mace_handle_01",
+      "sculta_file": "src/sculta/flanged_mace/ta_flanged_mace_handle_01.sculta",
+      "name_en": "Faceted Steel Mace Shaft with Leather Grip",
+      "name_ru": "Цельнометаллическая гранёная рукоять с кожаным хватом",
+      "tier": 4,
+      "culture": "Culture.vlandia",
+      "length_cm": 40.0,
+      "weight_kg": 0.36,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_mace_a",
+      "materials": [
+        {"id": "Iron4", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_flanged_mace_handle_02",
+      "type": "Handle",
+      "mesh": "ta_flanged_mace_handle_02",
+      "sculta_file": "src/sculta/flanged_mace/ta_flanged_mace_handle_02.sculta",
+      "name_en": "Ash Mace Shaft with Iron Hoops and Langets",
+      "name_ru": "Деревянная рукоять с железными обручами и лангетами",
+      "tier": 2,
+      "culture": "Culture.empire",
+      "length_cm": 38.0,
+      "weight_kg": 0.28,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_mace_a",
+      "materials": [
+        {"id": "Wood", "count": 1},
+        {"id": "Iron2", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_flanged_mace_handle_03",
+      "type": "Handle",
+      "mesh": "ta_flanged_mace_handle_03",
+      "sculta_file": "src/sculta/flanged_mace/ta_flanged_mace_handle_03.sculta",
+      "name_en": "Twisted Fluted Steel Mace Shaft",
+      "name_ru": "Витая профилированная стальная рукоять",
+      "tier": 5,
+      "culture": "Culture.aserai",
+      "length_cm": 42.0,
+      "weight_kg": 0.42,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_mace_a",
+      "materials": [
+        {"id": "Iron5", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_flanged_mace_pommel_01",
+      "type": "Pommel",
+      "mesh": "ta_flanged_mace_pommel_01",
+      "sculta_file": "src/sculta/flanged_mace/ta_flanged_mace_pommel_01.sculta",
+      "name_en": "Faceted Pear Pommel with Lanyard Ring",
+      "name_ru": "Грушевидное гранёное навершие с кольцом",
+      "tier": 3,
+      "culture": "Culture.empire",
+      "length_cm": 4.6,
+      "weight_kg": 0.16,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_mace_a",
+      "materials": [
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_flanged_mace_pommel_02",
+      "type": "Pommel",
+      "mesh": "ta_flanged_mace_pommel_02",
+      "sculta_file": "src/sculta/flanged_mace/ta_flanged_mace_pommel_02.sculta",
+      "name_en": "Conical Spiked Mace Pommel",
+      "name_ru": "Конусное навершие с шипом",
+      "tier": 5,
+      "culture": "Culture.vlandia",
+      "length_cm": 5.8,
+      "weight_kg": 0.20,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_mace_a",
+      "materials": [
+        {"id": "Iron4", "count": 1}
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ta_flanged_mace_item_01",
+      "name_en": "Imperial Footman's Heavy Flanged Mace",
+      "name_ru": "Имперская пехотная тяжёлая булава-пернач",
+      "crafting_template": "Mace",
+      "culture": "Culture.empire",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_04",
+        "Handle": "ta_flanged_mace_handle_02",
+        "Pommel": "ta_flanged_mace_pommel_01"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_02",
+      "name_en": "Legionary Breacher's Spiked Mace",
+      "name_ru": "Легионерский штурмовой пернач с шипом",
+      "crafting_template": "Mace",
+      "culture": "Culture.empire",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_04",
+        "Handle": "ta_flanged_mace_handle_02",
+        "Pommel": "ta_flanged_mace_pommel_02"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_03",
+      "name_en": "Imperial Officer's Compact Mace",
+      "name_ru": "Офицерская компактная булава Империи",
+      "crafting_template": "Mace",
+      "culture": "Culture.empire",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_04",
+        "Handle": "ta_flanged_mace_handle_01",
+        "Pommel": "ta_flanged_mace_pommel_01"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_04",
+      "name_en": "Cataphract's Heavy Iron Mace",
+      "name_ru": "Тяжёлый железный пернач катафрактария",
+      "crafting_template": "Mace",
+      "culture": "Culture.empire",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_04",
+        "Handle": "ta_flanged_mace_handle_01",
+        "Pommel": "ta_flanged_mace_pommel_02"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_05",
+      "name_en": "Tribune's Fluted Heavy Mace",
+      "name_ru": "Тяжёлый витой пернач трибуна",
+      "crafting_template": "Mace",
+      "culture": "Culture.empire",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_04",
+        "Handle": "ta_flanged_mace_handle_03",
+        "Pommel": "ta_flanged_mace_pommel_01"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_06",
+      "name_en": "Vlandian Sergeant's Six-Flanged Mace",
+      "name_ru": "Вландийский сержантский шестопёр",
+      "crafting_template": "Mace",
+      "culture": "Culture.vlandia",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_01",
+        "Handle": "ta_flanged_mace_handle_02",
+        "Pommel": "ta_flanged_mace_pommel_01"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_07",
+      "name_en": "Vlandian Man-at-Arms Gothic Mace",
+      "name_ru": "Вландийский латный готический шестопёр",
+      "crafting_template": "Mace",
+      "culture": "Culture.vlandia",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_01",
+        "Handle": "ta_flanged_mace_handle_02",
+        "Pommel": "ta_flanged_mace_pommel_02"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_08",
+      "name_en": "Knight's Classic Gothic Pernach",
+      "name_ru": "Рыцарский классический готический шестопёр",
+      "crafting_template": "Mace",
+      "culture": "Culture.vlandia",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_01",
+        "Handle": "ta_flanged_mace_handle_01",
+        "Pommel": "ta_flanged_mace_pommel_01"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_09",
+      "name_en": "Banneret's Spiked Gothic Mace",
+      "name_ru": "Готический шестопёр баннерета с шипом",
+      "crafting_template": "Mace",
+      "culture": "Culture.vlandia",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_01",
+        "Handle": "ta_flanged_mace_handle_01",
+        "Pommel": "ta_flanged_mace_pommel_02"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_10",
+      "name_en": "Baron's Twisted-Shaft Gothic Mace",
+      "name_ru": "Баронский готический шестопёр на витой рукояти",
+      "crafting_template": "Mace",
+      "culture": "Culture.vlandia",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_01",
+        "Handle": "ta_flanged_mace_handle_03",
+        "Pommel": "ta_flanged_mace_pommel_01"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_11",
+      "name_en": "Vlandian Rider's Armor-Piercing Mace",
+      "name_ru": "Всаднический бронебойный семипёрый пернач",
+      "crafting_template": "Mace",
+      "culture": "Culture.vlandia",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_02",
+        "Handle": "ta_flanged_mace_handle_02",
+        "Pommel": "ta_flanged_mace_pommel_01"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_12",
+      "name_en": "Vlandian Lancer's Plate-Breaker Mace",
+      "name_ru": "Вландийский латобойный пернач копейщика",
+      "crafting_template": "Mace",
+      "culture": "Culture.vlandia",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_02",
+        "Handle": "ta_flanged_mace_handle_01",
+        "Pommel": "ta_flanged_mace_pommel_01"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_13",
+      "name_en": "Chivalric Seven-Flanged War Mace",
+      "name_ru": "Рыцарский боевой семипёрый пернач",
+      "crafting_template": "Mace",
+      "culture": "Culture.vlandia",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_02",
+        "Handle": "ta_flanged_mace_handle_01",
+        "Pommel": "ta_flanged_mace_pommel_02"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_14",
+      "name_en": "Paladin's Fluted Armor-Piercing Mace",
+      "name_ru": "Витой бронебойный пернач паладина",
+      "crafting_template": "Mace",
+      "culture": "Culture.vlandia",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_02",
+        "Handle": "ta_flanged_mace_handle_03",
+        "Pommel": "ta_flanged_mace_pommel_02"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_15",
+      "name_en": "Aserai Mameluke Buzdygan",
+      "name_ru": "Асерайский мамлюкский буздыган",
+      "crafting_template": "Mace",
+      "culture": "Culture.aserai",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_03",
+        "Handle": "ta_flanged_mace_handle_02",
+        "Pommel": "ta_flanged_mace_pommel_01"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_16",
+      "name_en": "Aserai Faris Steel-Shafted Buzdygan",
+      "name_ru": "Асерайский стальной буздыган фариса",
+      "crafting_template": "Mace",
+      "culture": "Culture.aserai",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_03",
+        "Handle": "ta_flanged_mace_handle_01",
+        "Pommel": "ta_flanged_mace_pommel_01"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_17",
+      "name_en": "Emir's Twisted Eight-Flanged Buzdygan",
+      "name_ru": "Витой восьмипёрый буздыган эмира",
+      "crafting_template": "Mace",
+      "culture": "Culture.aserai",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_03",
+        "Handle": "ta_flanged_mace_handle_03",
+        "Pommel": "ta_flanged_mace_pommel_01"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_18",
+      "name_en": "Sultan's Guard Spiked Buzdygan",
+      "name_ru": "Гвардейский буздыган султана с шипом",
+      "crafting_template": "Mace",
+      "culture": "Culture.aserai",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_03",
+        "Handle": "ta_flanged_mace_handle_03",
+        "Pommel": "ta_flanged_mace_pommel_02"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_19",
+      "name_en": "Khuzait Steppe Captain's Buzdygan",
+      "name_ru": "Хузаитский степной буздыган сотника",
+      "crafting_template": "Mace",
+      "culture": "Culture.khuzait",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_03",
+        "Handle": "ta_flanged_mace_handle_02",
+        "Pommel": "ta_flanged_mace_pommel_02"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_20",
+      "name_en": "Khuzait Noyan's War Pernach",
+      "name_ru": "Боевой пернач хузаитского нойона",
+      "crafting_template": "Mace",
+      "culture": "Culture.khuzait",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_03",
+        "Handle": "ta_flanged_mace_handle_01",
+        "Pommel": "ta_flanged_mace_pommel_02"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_21",
+      "name_en": "Khuzait Khan's Guard Armored Mace",
+      "name_ru": "Бронебойный пернач ханской стражи",
+      "crafting_template": "Mace",
+      "culture": "Culture.khuzait",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_02",
+        "Handle": "ta_flanged_mace_handle_03",
+        "Pommel": "ta_flanged_mace_pommel_01"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_22",
+      "name_en": "Imperial Strategos Gothic Command Mace",
+      "name_ru": "Готический командный пернач стратига",
+      "crafting_template": "Mace",
+      "culture": "Culture.empire",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_05",
+        "Handle": "ta_flanged_mace_handle_01",
+        "Pommel": "ta_flanged_mace_pommel_01"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_23",
+      "name_en": "Vlandian Grand Marshal's Pierced Mace",
+      "name_ru": "Элитный готический пернач вландийского маршала",
+      "crafting_template": "Mace",
+      "culture": "Culture.vlandia",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_05",
+        "Handle": "ta_flanged_mace_handle_01",
+        "Pommel": "ta_flanged_mace_pommel_02"
+      }
+    },
+    {
+      "id": "ta_flanged_mace_item_24",
+      "name_en": "Sovereign's Masterwork Gothic Mace",
+      "name_ru": "Императорский парадный готический пернач",
+      "crafting_template": "Mace",
+      "culture": "Culture.empire",
+      "modifier_group": "mace",
+      "pieces": {
+        "Blade": "ta_flanged_mace_blade_05",
+        "Handle": "ta_flanged_mace_handle_03",
+        "Pommel": "ta_flanged_mace_pommel_02"
+      }
+    }
+  ]
+}

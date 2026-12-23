@@ -1,0 +1,61 @@
+# Shamshir Handle 01 - Classic Persian Black-Horn / Dark-Wood 90-Degree Pistol Grip
+# Length: 11.4 cm (0.114 m), Origin at center z=0 (extends -0.057 to +0.057)
+# Characteristic Persian 90-degree bent pistol beak pointing toward +Y (cutting edge side)
+# Multi-material: ta_shamshir_handle_01_wood + ta_shamshir_handle_01_metal
+
+def shh1_oval(yc, rx, ry) = [
+  (0.0,        yc - ry),
+  (rx * 0.72,  yc - ry * 0.72),
+  (rx,         yc),
+  (rx * 0.72,  yc + ry * 0.72),
+  (0.0,        yc + ry),
+  (-rx * 0.72, yc + ry * 0.72),
+  (-rx,        yc),
+  (-rx * 0.72, yc - ry * 0.72)
+]
+
+# Main slender grip shaft curving smoothly into the 90-degree knee at the base
+_grip_shaft = loft([
+  (-0.0570, shh1_oval( 0.0080, 0.0094, 0.0132)),
+  (-0.0500, shh1_oval( 0.0125, 0.0102, 0.0154)),
+  (-0.0410, shh1_oval( 0.0105, 0.0098, 0.0148)),
+  (-0.0300, shh1_oval( 0.0045, 0.0092, 0.0132)),
+  (-0.0160, shh1_oval( 0.0012, 0.0088, 0.0126)),
+  ( 0.0020, shh1_oval( 0.0000, 0.0088, 0.0130)),
+  ( 0.0220, shh1_oval( 0.0000, 0.0090, 0.0140)),
+  ( 0.0420, shh1_oval( 0.0000, 0.0094, 0.0154)),
+  ( 0.0570, shh1_oval( 0.0000, 0.0098, 0.0168))
+])
+
+# Distinct 90-degree bent Persian pistol-beak extending horizontally toward +Y
+_beak_arm = loft([
+  (-0.0550, shh1_oval( 0.0180, 0.0086, 0.0102)),
+  (-0.0510, shh1_oval( 0.0275, 0.0096, 0.0128)),
+  (-0.0450, shh1_oval( 0.0335, 0.0098, 0.0134)),
+  (-0.0385, shh1_oval( 0.0295, 0.0092, 0.0118)),
+  (-0.0330, shh1_oval( 0.0185, 0.0082, 0.0092))
+])
+
+ta_shamshir_handle_01_wood = _grip_shaft | add(_beak_arm)
+  | mat("ta_dark_wood", color=(0.14, 0.09, 0.07), metallic=0.05, roughness=0.40)
+
+# Narrow metallic tang-seam strap along +Y/-Y edges
+_tang_strap = loft([
+  (-0.0565, shh1_oval( 0.0080, 0.0022, 0.0138)),
+  (-0.0500, shh1_oval( 0.0125, 0.0022, 0.0160)),
+  (-0.0410, shh1_oval( 0.0105, 0.0022, 0.0154)),
+  (-0.0300, shh1_oval( 0.0045, 0.0022, 0.0138)),
+  (-0.0160, shh1_oval( 0.0012, 0.0022, 0.0132)),
+  ( 0.0020, shh1_oval( 0.0000, 0.0022, 0.0136)),
+  ( 0.0220, shh1_oval( 0.0000, 0.0022, 0.0146)),
+  ( 0.0420, shh1_oval( 0.0000, 0.0022, 0.0160)),
+  ( 0.0565, shh1_oval( 0.0000, 0.0022, 0.0174))
+])
+
+# Metal beak tip cap band & twin scale rivets
+_beak_tip_cap = cyl(0.0086, 0.0095, segs=16) | rot(-90, 0, 0) | move(0.0, 0.0415, -0.0450)
+_riv1 = cyl(0.0024, 0.0202, segs=14) | rot(0, 90, 0) | move(0.0, 0.0005, 0.014)
+_riv2 = cyl(0.0026, 0.0216, segs=14) | rot(0, 90, 0) | move(0.0, 0.0210, -0.045)
+
+ta_shamshir_handle_01_metal = _tang_strap | add(_beak_tip_cap) | add(_riv1) | add(_riv2)
+  | mat("ta_steel", color=(0.74, 0.64, 0.42), metallic=0.92, roughness=0.26)

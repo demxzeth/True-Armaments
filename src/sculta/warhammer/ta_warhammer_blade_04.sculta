@@ -1,0 +1,70 @@
+# 2H Warhammer Blade 04 - Heavy Gothic Polehammer
+# Massive faceted socket + long 38cm quadrangular gothic spike + broad 4-tooth forged hammer + heavy ribbed beak
+# Type: Blade | Length: 38.0 cm | Origin: z=0..0.380 | Impact: +Y | Beak: -Y
+
+def oct_g(rx, ry, c=0.22) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Massive gothic faceted socket with upper and lower forged collar bands
+_sock = loft([
+  (0.000, oct_g(0.0210, 0.0235, 0.20)), (0.008, oct_g(0.0226, 0.0250, 0.20)),
+  (0.014, oct_g(0.0212, 0.0236, 0.20)), (0.068, oct_g(0.0212, 0.0236, 0.20)),
+  (0.074, oct_g(0.0228, 0.0252, 0.20)), (0.082, oct_g(0.0185, 0.0208, 0.24)),
+  (0.090, oct_g(0.0135, 0.0152, 0.28))
+])
+
+# Diamond side bosses (gothic pyramidal plates)
+_boss_r = cone(0.0105, 0.0014, 0.0072, segs=4) | rot(0, 90, 0) | move(0.0205, 0.0, 0.042)
+_boss_l = cone(0.0105, 0.0014, 0.0072, segs=4) | rot(0, -90, 0) | move(-0.0205, 0.0, 0.042)
+
+# Faceted gothic collar base for long spike
+_collar = loft([
+  (0.087, oct_g(0.0140, 0.0158, 0.26)), (0.094, oct_g(0.0182, 0.0200, 0.24)),
+  (0.102, oct_g(0.0182, 0.0200, 0.24)), (0.110, oct_g(0.0128, 0.0142, 0.28)),
+  (0.118, oct_g(0.0148, 0.0164, 0.26)), (0.125, oct_g(0.0115, 0.0128, 0.30))
+])
+
+# Long 25.5cm hollow-ground gothic quadrangular thrusting spike (z=0.122..0.380)
+def hollow_g(rx, ry, c=0.36) = [
+  (0.0, -ry), (rx * c, -ry * c), (rx, 0.0), (rx * c, ry * c),
+  (0.0,  ry), (-rx * c, ry * c), (-rx, 0.0), (-rx * c, -ry * c)
+]
+_spike = loft([
+  (0.122, hollow_g(0.0108, 0.0122, 0.44)), (0.136, hollow_g(0.0138, 0.0160, 0.38)),
+  (0.160, hollow_g(0.0132, 0.0152, 0.36)), (0.195, hollow_g(0.0116, 0.0132, 0.36)),
+  (0.235, hollow_g(0.0096, 0.0108, 0.37)), (0.275, hollow_g(0.0074, 0.0084, 0.38)),
+  (0.315, hollow_g(0.0050, 0.0056, 0.40)), (0.350, hollow_g(0.0026, 0.0030, 0.42)),
+  (0.380, hollow_g(0.0006, 0.0007, 0.45))
+])
+
+# Broad heavy gothic hammer head (+Y) with deep V-carved 4-prong face
+_hammer_solid = loft([
+  (0.019, oct_g(0.0165, 0.0195, 0.22)), (0.032, oct_g(0.0132, 0.0158, 0.24)),
+  (0.046, oct_g(0.0120, 0.0144, 0.26)), (0.058, oct_g(0.0158, 0.0188, 0.22)),
+  (0.072, oct_g(0.0210, 0.0245, 0.20)), (0.090, oct_g(0.0242, 0.0278, 0.18)),
+  (0.108, oct_g(0.0215, 0.0248, 0.18))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.042)
+
+_v_tri = [(0.082, 0.0), (0.114, -0.0102), (0.114, 0.0102)]
+_cut_h = extrude2d(_v_tri, -0.034, 0.034) | rot(90, 0, 90) | move(0.0, 0.0, 0.042)
+_cut_v = extrude2d(_v_tri, -0.034, 0.034) | rot(0, 0, 90) | move(0.0, 0.0, 0.042)
+_hammer_carved = _hammer_solid | cut(_cut_h) | cut(_cut_v)
+
+# Heavy reinforced gothic beak (-Y) with arched dorsal spine
+def bg_sec(rx, y_bot, y_mid, y_top) = [
+  (0.0, y_bot), (rx*0.86, y_mid - (y_mid-y_bot)*0.35), (rx, y_mid),
+  (0.0, y_top), (-rx, y_mid), (-rx*0.86, y_mid - (y_mid-y_bot)*0.35)
+]
+_beak = loft([
+  (0.019, bg_sec(0.0150, -0.0195,  0.0005,  0.0200)), (0.036, bg_sec(0.0145, -0.0185,  0.0012,  0.0208)),
+  (0.058, bg_sec(0.0134, -0.0175,  0.0006,  0.0190)), (0.082, bg_sec(0.0118, -0.0172, -0.0018,  0.0148)),
+  (0.106, bg_sec(0.0098, -0.0182, -0.0054,  0.0086)), (0.130, bg_sec(0.0074, -0.0205, -0.0102,  0.0012)),
+  (0.152, bg_sec(0.0050, -0.0242, -0.0162, -0.0074)), (0.172, bg_sec(0.0028, -0.0292, -0.0235, -0.0172)),
+  (0.188, bg_sec(0.0012, -0.0352, -0.0315, -0.0278)), (0.196, bg_sec(0.0005, -0.0390, -0.0368, -0.0348))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.042)
+
+ta_warhammer_blade_04 = _sock | add(_boss_r) | add(_boss_l) | add(_collar) | add(_spike)
+  | add(_hammer_carved) | add(_beak)
+  | mat("ta_steel", color=(0.52, 0.54, 0.58), metallic=0.93, roughness=0.29)

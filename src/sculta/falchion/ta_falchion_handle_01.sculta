@@ -1,0 +1,41 @@
+# Falchion Handle 01 - Turned Barrel Hardwood Grip with Steel Ferrules (13th-14th c.)
+# Length: 11.0 cm (0.110 m), Origin at center z=0 (extends -0.055 to +0.055)
+# Multi-material: ta_falchion_handle_01_wood + ta_falchion_handle_01_metal
+
+def fh1_oval(rx, ry) = [
+  (0.0,        -ry),
+  (rx * 0.72,  -ry * 0.72),
+  (rx,          0.0),
+  (rx * 0.72,   ry * 0.72),
+  (0.0,         ry),
+  (-rx * 0.72,  ry * 0.72),
+  (-rx,         0.0),
+  (-rx * 0.72, -ry * 0.72)
+]
+
+# Smooth barrel-profiled ash wood core
+ta_falchion_handle_01_wood = loft([
+  (-0.0480, fh1_oval(0.0098, 0.0140)),
+  (-0.0360, fh1_oval(0.0114, 0.0164)),
+  (-0.0180, fh1_oval(0.0128, 0.0182)),
+  ( 0.0000, fh1_oval(0.0134, 0.0190)),
+  ( 0.0180, fh1_oval(0.0130, 0.0185)),
+  ( 0.0360, fh1_oval(0.0118, 0.0172)),
+  ( 0.0480, fh1_oval(0.0108, 0.0162))
+]) | mat("ta_ash_wood", color=(0.38, 0.25, 0.14), metallic=0.02, roughness=0.68)
+
+# Forged steel top & bottom ferrule collars overlapping wood by 3 mm
+_ferrule_top = loft([
+  (0.0450, fh1_oval(0.0112, 0.0166)),
+  (0.0480, fh1_oval(0.0118, 0.0174)),
+  (0.0550, fh1_oval(0.0112, 0.0168))
+])
+
+_ferrule_bot = loft([
+  (-0.0550, fh1_oval(0.0102, 0.0144)),
+  (-0.0480, fh1_oval(0.0108, 0.0154)),
+  (-0.0450, fh1_oval(0.0102, 0.0146))
+])
+
+ta_falchion_handle_01_metal = _ferrule_top | add(_ferrule_bot)
+  | mat("ta_steel", color=(0.46, 0.48, 0.52), metallic=0.90, roughness=0.38)

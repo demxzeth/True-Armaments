@@ -1,0 +1,76 @@
+# Heavy Armor-Piercing Halberd Head with Faceted Four-Sided Spike (ta_halberd_blade_04)
+# Length: 60.0 cm (z from -0.025 to +0.600), Origin at socket base z=0
+# Heavy cleaving axe faces +Y, thick armor-piercing beak faces -Y, massive diamond spike along +Z
+
+def oct8(rx, ry, c=0.26) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+def axe6(yb, ym, ye, tb, tm) = [
+  (-tb, yb), (tb, yb), (tm, ym), (0.0005, ye), (-0.0005, ye), (-tm, ym)
+]
+
+def diam4(rx, ry, cy=0.0) = [
+  (0.0, cy - ry), (rx, cy), (0.0, cy + ry), (-rx, cy)
+]
+
+def fluke6(yb, ym, ye, tb, tm) = [
+  (-tb, yb), (-tm, ym), (-0.0006, ye), (0.0006, ye), (tm, ym), (tb, yb)
+]
+
+# Massive reinforced socket with prominent central structural spine
+_socket = loft([
+  (-0.025, oct8(0.0205, 0.0230, 0.26)),
+  (-0.015, oct8(0.0228, 0.0255, 0.24)),
+  ( 0.075, oct8(0.0218, 0.0245, 0.25)),
+  ( 0.165, oct8(0.0185, 0.0215, 0.28)),
+  ( 0.220, oct8(0.0145, 0.0175, 0.34))
+])
+
+# Heavy four-sided diamond armor-piercing bodkin spike (thick, rigid cross-section)
+_spike = loft([
+  (0.160, diam4(0.0168, 0.0210, 0.0)),
+  (0.230, diam4(0.0148, 0.0195, 0.0)),
+  (0.330, diam4(0.0128, 0.0172, 0.0)),
+  (0.440, diam4(0.0104, 0.0142, 0.0)),
+  (0.530, diam4(0.0072, 0.0098, 0.0)),
+  (0.578, diam4(0.0038, 0.0052, 0.0)),
+  (0.600, diam4(0.0008, 0.0010, 0.0))
+])
+
+# Heavy convex-edged battle axe blade with swept concave upper horn (+Y)
+_axe_raw = loft([
+  (0.022, axe6(0.014, 0.048, 0.088, 0.0085, 0.0054)),
+  (0.052, axe6(0.014, 0.076, 0.128, 0.0092, 0.0058)),
+  (0.100, axe6(0.013, 0.092, 0.152, 0.0095, 0.0060)),
+  (0.150, axe6(0.012, 0.096, 0.158, 0.0088, 0.0056)),
+  (0.195, axe6(0.012, 0.098, 0.156, 0.0076, 0.0048)),
+  (0.228, axe6(0.064, 0.118, 0.154, 0.0056, 0.0036)),
+  (0.252, axe6(0.118, 0.138, 0.150, 0.0032, 0.0020)),
+  (0.264, axe6(0.138, 0.145, 0.149, 0.0016, 0.0010))
+])
+
+# Concave top recess separating upper horn from heavy central spike
+_top_recess = cyl(0.036, 0.050, segs=18) | rot(0, 90, 0) | move(0.0, 0.068, 0.244)
+_axe = _axe_raw | cut(_top_recess)
+
+# Heavy thick armor-piercing rear war-beak (-Y), slightly drooping to punch plate
+_fluke = loft([
+  (0.082, fluke6(-0.088, -0.106, -0.124, 0.0030, 0.0020)),
+  (0.096, fluke6(-0.052, -0.090, -0.122, 0.0068, 0.0048)),
+  (0.118, fluke6(-0.014, -0.064, -0.108, 0.0094, 0.0068)),
+  (0.148, fluke6(-0.013, -0.048, -0.082, 0.0098, 0.0070)),
+  (0.175, fluke6(-0.013, -0.032, -0.050, 0.0086, 0.0058)),
+  (0.196, fluke6(-0.013, -0.020, -0.028, 0.0064, 0.0040))
+])
+
+# Heavy forged rivets on socket sides
+_riv_r1 = sphere(0.0044, segs=10, rings=6) | scale(0.55, 1.0, 1.0) | move( 0.0222, 0.0, 0.018)
+_riv_l1 = _riv_r1 | mirror(x)
+_riv_r2 = sphere(0.0042, segs=10, rings=6) | scale(0.55, 1.0, 1.0) | move( 0.0218, 0.0, 0.056)
+_riv_l2 = _riv_r2 | mirror(x)
+
+ta_halberd_blade_04 = _socket | add(_spike) | add(_axe) | add(_fluke)
+  | add(_riv_r1) | add(_riv_l1) | add(_riv_r2) | add(_riv_l2)
+  | mat("ta_steel", color=(0.45, 0.47, 0.50), metallic=0.91, roughness=0.36)

@@ -1,0 +1,619 @@
+{
+  "category": "falchion",
+  "crafting_template": "OneHandedSword",
+  "pieces": [
+    {
+      "id": "ta_falchion_blade_01",
+      "type": "Blade",
+      "mesh": "ta_falchion_blade_01",
+      "sculta_file": "src/sculta/falchion/ta_falchion_blade_01.sculta",
+      "name_en": "Conyers Cleaver Falchion Blade",
+      "name_ru": "Тесачный клинок фальшиона типа Коньерс",
+      "tier": 3,
+      "culture": "Culture.vlandia",
+      "length_cm": 68.0,
+      "weight_kg": 0.68,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "holster_mesh": "ta_falchion_blade_01_scabbard",
+      "scabbard_file": "src/sculta/falchion/ta_falchion_blade_01_scabbard.sculta",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.8
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 1.1
+      },
+      "materials": [
+        {"id": "Iron3", "count": 3},
+        {"id": "Iron2", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_falchion_blade_02",
+      "type": "Blade",
+      "mesh": "ta_falchion_blade_02",
+      "sculta_file": "src/sculta/falchion/ta_falchion_blade_02.sculta",
+      "name_en": "Thorpe Clip-Point Falchion Blade",
+      "name_ru": "Клинок фальшиона типа Торп со скошенным обухом",
+      "tier": 4,
+      "culture": "Culture.vlandia",
+      "length_cm": 72.0,
+      "weight_kg": 0.62,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "holster_mesh": "ta_falchion_blade_02_scabbard",
+      "scabbard_file": "src/sculta/falchion/ta_falchion_blade_02_scabbard.sculta",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.6
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 1.9
+      },
+      "materials": [
+        {"id": "Iron4", "count": 3},
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_falchion_blade_03",
+      "type": "Blade",
+      "mesh": "ta_falchion_blade_03",
+      "sculta_file": "src/sculta/falchion/ta_falchion_blade_03.sculta",
+      "name_en": "Heavy Fullered War Falchion Blade",
+      "name_ru": "Тяжёлый широкий клинок фальшиона с долом",
+      "tier": 5,
+      "culture": "Culture.vlandia",
+      "length_cm": 70.0,
+      "weight_kg": 0.78,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "holster_mesh": "ta_falchion_blade_03_scabbard",
+      "scabbard_file": "src/sculta/falchion/ta_falchion_blade_03_scabbard.sculta",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 4.2
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 1.2
+      },
+      "materials": [
+        {"id": "Iron5", "count": 3},
+        {"id": "Iron4", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_falchion_blade_04",
+      "type": "Blade",
+      "mesh": "ta_falchion_blade_04",
+      "sculta_file": "src/sculta/falchion/ta_falchion_blade_04.sculta",
+      "name_en": "Venetian Cusped Messer-Falchion Blade",
+      "name_ru": "Венецианский клинок мессер-фальшиона с зубцом",
+      "tier": 6,
+      "culture": "Culture.empire",
+      "length_cm": 74.0,
+      "weight_kg": 0.64,
+      "full_scale": true,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "holster_mesh": "ta_falchion_blade_04_scabbard",
+      "scabbard_file": "src/sculta/falchion/ta_falchion_blade_04_scabbard.sculta",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 4.0
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 2.1
+      },
+      "materials": [
+        {"id": "Iron6", "count": 3},
+        {"id": "Iron5", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_falchion_guard_01",
+      "type": "Guard",
+      "mesh": "ta_falchion_guard_01",
+      "sculta_file": "src/sculta/falchion/ta_falchion_guard_01.sculta",
+      "name_en": "Forged Straight Falchion Crossguard",
+      "name_ru": "Прямая кованая крестовина фальшиона",
+      "tier": 2,
+      "culture": "Culture.vlandia",
+      "length_cm": 1.6,
+      "weight_kg": 0.14,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron2", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_falchion_guard_02",
+      "type": "Guard",
+      "mesh": "ta_falchion_guard_02",
+      "sculta_file": "src/sculta/falchion/ta_falchion_guard_02.sculta",
+      "name_en": "S-Curved Gothic Trefoil Crossguard",
+      "name_ru": "Изогнутая готическая S-гарда с трилистниками",
+      "tier": 4,
+      "culture": "Culture.vlandia",
+      "length_cm": 1.6,
+      "weight_kg": 0.16,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron4", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_falchion_guard_03",
+      "type": "Guard",
+      "mesh": "ta_falchion_guard_03",
+      "sculta_file": "src/sculta/falchion/ta_falchion_guard_03.sculta",
+      "name_en": "Venetian Knuckle-Bow & Shell Guard",
+      "name_ru": "Венецианская гарда с защитной дужкой и щитком",
+      "tier": 5,
+      "culture": "Culture.empire",
+      "length_cm": 1.6,
+      "weight_kg": 0.21,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron5", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_falchion_handle_01",
+      "type": "Handle",
+      "mesh": "ta_falchion_handle_01",
+      "sculta_file": "src/sculta/falchion/ta_falchion_handle_01.sculta",
+      "name_en": "Turned Barrel Ash Falchion Grip",
+      "name_ru": "Деревянная бочкообразная рукоять фальшиона",
+      "tier": 2,
+      "culture": "Culture.battania",
+      "length_cm": 11.0,
+      "weight_kg": 0.12,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Wood", "count": 1},
+        {"id": "Iron2", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_falchion_handle_02",
+      "type": "Handle",
+      "mesh": "ta_falchion_handle_02",
+      "sculta_file": "src/sculta/falchion/ta_falchion_handle_02.sculta",
+      "name_en": "Cord-Wrapped Ribbed Leather Grip",
+      "name_ru": "Рукоять фальшиона с кожаной обмоткой и валиками",
+      "tier": 4,
+      "culture": "Culture.vlandia",
+      "length_cm": 11.5,
+      "weight_kg": 0.13,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Wood", "count": 1},
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_falchion_handle_03",
+      "type": "Handle",
+      "mesh": "ta_falchion_handle_03",
+      "sculta_file": "src/sculta/falchion/ta_falchion_handle_03.sculta",
+      "name_en": "Riveted Messer Scale Grip",
+      "name_ru": "Мессер-рукоять с накладками и заклёпками",
+      "tier": 5,
+      "culture": "Culture.empire",
+      "length_cm": 12.0,
+      "weight_kg": 0.16,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Wood", "count": 1},
+        {"id": "Iron4", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_falchion_pommel_01",
+      "type": "Pommel",
+      "mesh": "ta_falchion_pommel_01",
+      "sculta_file": "src/sculta/falchion/ta_falchion_pommel_01.sculta",
+      "name_en": "Chamfered Wheel Disc Pommel",
+      "name_ru": "Дисковое колесовидное навершие фальшиона",
+      "tier": 3,
+      "culture": "Culture.vlandia",
+      "length_cm": 5.0,
+      "weight_kg": 0.16,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_falchion_pommel_02",
+      "type": "Pommel",
+      "mesh": "ta_falchion_pommel_02",
+      "sculta_file": "src/sculta/falchion/ta_falchion_pommel_02.sculta",
+      "name_en": "Faceted Fishtail Beak Pommel",
+      "name_ru": "Гранёное навершие «рыбий хвост» с клювом",
+      "tier": 5,
+      "culture": "Culture.empire",
+      "length_cm": 5.4,
+      "weight_kg": 0.18,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_sword_one_handed",
+      "materials": [
+        {"id": "Iron5", "count": 1}
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ta_falchion_item_01",
+      "name_en": "Levy Footman's Cleaver Falchion",
+      "name_ru": "Тесачный фальшион ополченца",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_01",
+        "Guard": "ta_falchion_guard_01",
+        "Handle": "ta_falchion_handle_01",
+        "Pommel": "ta_falchion_pommel_01"
+      }
+    },
+    {
+      "id": "ta_falchion_item_02",
+      "name_en": "Highland Skirmisher's Cleaver",
+      "name_ru": "Фальшион-тесак горного застрельщика",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.battania",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_01",
+        "Guard": "ta_falchion_guard_01",
+        "Handle": "ta_falchion_handle_01",
+        "Pommel": "ta_falchion_pommel_02"
+      }
+    },
+    {
+      "id": "ta_falchion_item_03",
+      "name_en": "Vlandian Crossbowman's Sidearm Falchion",
+      "name_ru": "Поясной фальшион вландийского арбалетчика",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_01",
+        "Guard": "ta_falchion_guard_01",
+        "Handle": "ta_falchion_handle_02",
+        "Pommel": "ta_falchion_pommel_01"
+      }
+    },
+    {
+      "id": "ta_falchion_item_04",
+      "name_en": "Conyers Man-at-Arms Falchion",
+      "name_ru": "Боевой фальшион латника типа Коньерс",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_01",
+        "Guard": "ta_falchion_guard_02",
+        "Handle": "ta_falchion_handle_02",
+        "Pommel": "ta_falchion_pommel_01"
+      }
+    },
+    {
+      "id": "ta_falchion_item_05",
+      "name_en": "Frontier Woodsman's Chopper",
+      "name_ru": "Секач пограничного следопыта",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.battania",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_01",
+        "Guard": "ta_falchion_guard_02",
+        "Handle": "ta_falchion_handle_01",
+        "Pommel": "ta_falchion_pommel_02"
+      }
+    },
+    {
+      "id": "ta_falchion_item_06",
+      "name_en": "Mercenary Messer-Cleaver",
+      "name_ru": "Наёмничий мессер-фальшион",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_01",
+        "Guard": "ta_falchion_guard_03",
+        "Handle": "ta_falchion_handle_03",
+        "Pommel": "ta_falchion_pommel_02"
+      }
+    },
+    {
+      "id": "ta_falchion_item_07",
+      "name_en": "Archer's Clip-Point Falchion",
+      "name_ru": "Остроконечный фальшион лучника",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.battania",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_02",
+        "Guard": "ta_falchion_guard_01",
+        "Handle": "ta_falchion_handle_01",
+        "Pommel": "ta_falchion_pommel_01"
+      }
+    },
+    {
+      "id": "ta_falchion_item_08",
+      "name_en": "Thorpe Garrison Falchion",
+      "name_ru": "Гарнизонный фальшион типа Торп",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_02",
+        "Guard": "ta_falchion_guard_01",
+        "Handle": "ta_falchion_handle_02",
+        "Pommel": "ta_falchion_pommel_01"
+      }
+    },
+    {
+      "id": "ta_falchion_item_09",
+      "name_en": "Gothic Sergeant's Thorpe Falchion",
+      "name_ru": "Готический фальшион вландийского сержанта",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_02",
+        "Guard": "ta_falchion_guard_02",
+        "Handle": "ta_falchion_handle_02",
+        "Pommel": "ta_falchion_pommel_01"
+      }
+    },
+    {
+      "id": "ta_falchion_item_10",
+      "name_en": "Vlandian Knight's Trefoil Falchion",
+      "name_ru": "Рыцарский фальшион с готическими трилистниками",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_02",
+        "Guard": "ta_falchion_guard_02",
+        "Handle": "ta_falchion_handle_02",
+        "Pommel": "ta_falchion_pommel_02"
+      }
+    },
+    {
+      "id": "ta_falchion_item_11",
+      "name_en": "Imperial Marine's Boarding Falchion",
+      "name_ru": "Абордажный фальшион имперской стражи",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_02",
+        "Guard": "ta_falchion_guard_03",
+        "Handle": "ta_falchion_handle_03",
+        "Pommel": "ta_falchion_pommel_01"
+      }
+    },
+    {
+      "id": "ta_falchion_item_12",
+      "name_en": "Condottiero's Clip-Point Storta",
+      "name_ru": "Сторта кондотьера со скошенным обухом",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_02",
+        "Guard": "ta_falchion_guard_03",
+        "Handle": "ta_falchion_handle_02",
+        "Pommel": "ta_falchion_pommel_02"
+      }
+    },
+    {
+      "id": "ta_falchion_item_13",
+      "name_en": "Battanian Oathsworn's Broad Falchion",
+      "name_ru": "Широкий фальшион баттанского клятвенника",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.battania",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_03",
+        "Guard": "ta_falchion_guard_01",
+        "Handle": "ta_falchion_handle_01",
+        "Pommel": "ta_falchion_pommel_01"
+      }
+    },
+    {
+      "id": "ta_falchion_item_14",
+      "name_en": "Siege Breacher's Heavy Falchion",
+      "name_ru": "Тяжёлый штурмовой фальшион проломщика",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_03",
+        "Guard": "ta_falchion_guard_01",
+        "Handle": "ta_falchion_handle_02",
+        "Pommel": "ta_falchion_pommel_01"
+      }
+    },
+    {
+      "id": "ta_falchion_item_15",
+      "name_en": "Vlandian Champion's Fullered War Falchion",
+      "name_ru": "Боевой фальшион вландийского поборника",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_03",
+        "Guard": "ta_falchion_guard_02",
+        "Handle": "ta_falchion_handle_02",
+        "Pommel": "ta_falchion_pommel_01"
+      }
+    },
+    {
+      "id": "ta_falchion_item_16",
+      "name_en": "Baron's Heavy Cleaver Falchion",
+      "name_ru": "Тяжёлый баронский фальшион-тесак",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_03",
+        "Guard": "ta_falchion_guard_02",
+        "Handle": "ta_falchion_handle_03",
+        "Pommel": "ta_falchion_pommel_02"
+      }
+    },
+    {
+      "id": "ta_falchion_item_17",
+      "name_en": "Highland Veteran's Fullered Cleaver",
+      "name_ru": "Тяжёлый фальшион с долом баттанского ветерана",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.battania",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_03",
+        "Guard": "ta_falchion_guard_01",
+        "Handle": "ta_falchion_handle_03",
+        "Pommel": "ta_falchion_pommel_02"
+      }
+    },
+    {
+      "id": "ta_falchion_item_18",
+      "name_en": "Iron-Guarded Heavy War Messer",
+      "name_ru": "Тяжёлый боевой мессер с защитной дужкой",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_03",
+        "Guard": "ta_falchion_guard_03",
+        "Handle": "ta_falchion_handle_03",
+        "Pommel": "ta_falchion_pommel_01"
+      }
+    },
+    {
+      "id": "ta_falchion_item_19",
+      "name_en": "Imperial Footman's Cusped Falchion",
+      "name_ru": "Зубчатый фальшион имперского пехотинца",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_04",
+        "Guard": "ta_falchion_guard_01",
+        "Handle": "ta_falchion_handle_01",
+        "Pommel": "ta_falchion_pommel_01"
+      }
+    },
+    {
+      "id": "ta_falchion_item_20",
+      "name_en": "Duchy Captain's Cusped Messer",
+      "name_ru": "Мессер-фальшион капитана герцогской стражи",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.vlandia",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_04",
+        "Guard": "ta_falchion_guard_02",
+        "Handle": "ta_falchion_handle_02",
+        "Pommel": "ta_falchion_pommel_02"
+      }
+    },
+    {
+      "id": "ta_falchion_item_21",
+      "name_en": "Imperial Tribune's Malchus Falchion",
+      "name_ru": "Фальшион-мальхус имперского трибуна",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_04",
+        "Guard": "ta_falchion_guard_02",
+        "Handle": "ta_falchion_handle_03",
+        "Pommel": "ta_falchion_pommel_01"
+      }
+    },
+    {
+      "id": "ta_falchion_item_22",
+      "name_en": "Venetian Patrician's Storta Falchion",
+      "name_ru": "Венецианский фальшион-сторта патриция",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_04",
+        "Guard": "ta_falchion_guard_03",
+      "Handle": "ta_falchion_handle_03",
+        "Pommel": "ta_falchion_pommel_02"
+      }
+    },
+    {
+      "id": "ta_falchion_item_23",
+      "name_en": "Palatine Guard's Knuckle-Bow Falchion",
+      "name_ru": "Фальшион палатинского гвардейца с дужкой",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_04",
+        "Guard": "ta_falchion_guard_03",
+        "Handle": "ta_falchion_handle_02",
+        "Pommel": "ta_falchion_pommel_01"
+      }
+    },
+    {
+      "id": "ta_falchion_item_24",
+      "name_en": "Masterwork Venetian Court Storta",
+      "name_ru": "Мастерская венецианская парадная сторта",
+      "crafting_template": "OneHandedSword",
+      "culture": "Culture.empire",
+      "modifier_group": "sword",
+      "pieces": {
+        "Blade": "ta_falchion_blade_04",
+        "Guard": "ta_falchion_guard_03",
+        "Handle": "ta_falchion_handle_02",
+        "Pommel": "ta_falchion_pommel_02"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+# Flanged Mace Blade 03 - 8-Flanged Elongated Eastern Head (Buzdygan)
+# Type: Blade | Length: 18.5 cm | Origin: z=0..0.185 | Diameter: 9.0 cm
+# Material: ta_steel
+
+# Graceful eastern buzdygan core with multi-ringed collar and onion-dome finial
+_core = revolve([
+  (0.0000, 0.000), (0.0118, 0.000), (0.0136, 0.003), (0.0136, 0.008),
+  (0.0112, 0.011), (0.0138, 0.014), (0.0138, 0.018), (0.0116, 0.021),
+  (0.0124, 0.026), (0.0126, 0.145), (0.0144, 0.150), (0.0144, 0.155),
+  (0.0118, 0.159), (0.0132, 0.163), (0.0105, 0.168), (0.0068, 0.171),
+  (0.0088, 0.175), (0.0076, 0.180), (0.0032, 0.184), (0.0000, 0.185)
+], segs=24)
+
+# Slender eastern flange profile (CCW in XY, embedded inside core at x_in=0.0080)
+def flg3_sec(x_out, hy_r, hy_m, hy_e) = [
+  (0.0080, -hy_r), (0.0080 + (x_out - 0.0080)*0.55, -hy_m),
+  (x_out, -hy_e), (x_out, hy_e),
+  (0.0080 + (x_out - 0.0080)*0.55, hy_m), (0.0080, hy_r)
+]
+
+# Tall sinuous ogee-curved buzdygan flange (z=0.022..0.154, peaking at R=0.045m)
+_flange = loft([
+  (0.022, flg3_sec(0.0145, 0.0026, 0.0019, 0.0009)),
+  (0.032, flg3_sec(0.0195, 0.0028, 0.0020, 0.0009)),
+  (0.048, flg3_sec(0.0260, 0.0029, 0.0021, 0.0010)),
+  (0.066, flg3_sec(0.0345, 0.0030, 0.0021, 0.0010)),
+  (0.086, flg3_sec(0.0422, 0.0031, 0.0022, 0.0010)),
+  (0.104, flg3_sec(0.0450, 0.0031, 0.0022, 0.0010)),
+  (0.118, flg3_sec(0.0418, 0.0030, 0.0021, 0.0010)),
+  (0.132, flg3_sec(0.0340, 0.0028, 0.0020, 0.0009)),
+  (0.144, flg3_sec(0.0235, 0.0026, 0.0018, 0.0009)),
+  (0.154, flg3_sec(0.0150, 0.0024, 0.0017, 0.0009))
+])
+
+# 8 radial eastern flanges (45 deg intervals)
+ta_flanged_mace_blade_03 = _core
+  | add(_flange)
+  | add(_flange | rot(0, 0, 45))
+  | add(_flange | rot(0, 0, 90))
+  | add(_flange | rot(0, 0, 135))
+  | add(_flange | rot(0, 0, 180))
+  | add(_flange | rot(0, 0, 225))
+  | add(_flange | rot(0, 0, 270))
+  | add(_flange | rot(0, 0, 315))
+  | mat("ta_steel", color=(0.59, 0.60, 0.62), metallic=0.92, roughness=0.25)

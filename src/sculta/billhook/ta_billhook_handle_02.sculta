@@ -1,0 +1,68 @@
+# Reinforced Octagonal Billhook Shaft with Steel Langets (ta_billhook_handle_02)
+# Length: 190.0 cm (z from -0.950 to +0.950), Origin at center z=0
+# Multi-material: ta_billhook_handle_02_wood (ta_ash_wood), ta_billhook_handle_02_metal (ta_steel)
+
+def oct8(rx, ry, c=0.28) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Octagonal-chamfered ash polearm shaft
+ta_billhook_handle_02_wood = loft([
+  (-0.950, oct8(0.0154, 0.0162, 0.28)),
+  (-0.880, oct8(0.0164, 0.0174, 0.28)),
+  (-0.400, oct8(0.0168, 0.0180, 0.28)),
+  ( 0.150, oct8(0.0172, 0.0184, 0.28)),
+  ( 0.650, oct8(0.0170, 0.0182, 0.28)),
+  ( 0.900, oct8(0.0166, 0.0178, 0.28)),
+  ( 0.950, oct8(0.0156, 0.0166, 0.28))
+]) | mat("ta_ash_wood", color=(0.44, 0.32, 0.19), metallic=0.0, roughness=0.65)
+
+# Primary forged steel langets (+Y and -Y faces, 50 cm long from z=+0.450 to +0.950)
+_lang_f = loft([
+  (0.450, oct8(0.0055, 0.0022, 0.28)),
+  (0.475, oct8(0.0085, 0.0032, 0.26)),
+  (0.920, oct8(0.0092, 0.0034, 0.26)),
+  (0.950, oct8(0.0088, 0.0032, 0.26))
+]) | move(0.0, 0.0176, 0.0)
+
+_lang_b = _lang_f | mirror(y)
+
+# Secondary side steel langets (+X and -X faces, 38 cm long from z=+0.570 to +0.950)
+_lang_r = loft([
+  (0.570, oct8(0.0020, 0.0050, 0.28)),
+  (0.595, oct8(0.0028, 0.0074, 0.26)),
+  (0.920, oct8(0.0030, 0.0080, 0.26)),
+  (0.950, oct8(0.0028, 0.0076, 0.26))
+]) | move(0.0166, 0.0, 0.0)
+
+_lang_l = _lang_r | mirror(x)
+
+# Forged reinforcement collars clamping the langets at top and lower end
+_col_hi = loft([
+  (0.916, oct8(0.0172, 0.0184, 0.28)),
+  (0.922, oct8(0.0198, 0.0210, 0.28)),
+  (0.942, oct8(0.0198, 0.0210, 0.28)),
+  (0.948, oct8(0.0172, 0.0184, 0.28))
+])
+
+_col_lo = loft([
+  (0.464, oct8(0.0174, 0.0186, 0.28)),
+  (0.470, oct8(0.0196, 0.0208, 0.28)),
+  (0.484, oct8(0.0196, 0.0208, 0.28)),
+  (0.490, oct8(0.0174, 0.0186, 0.28))
+])
+
+# Domed forged iron rivets securing the langets
+_riv_proto_y = sphere(0.0038, segs=10, rings=6) | scale(1.0, 0.55, 1.0)
+_rivs_f = [_riv_proto_y | move(0.0, 0.0206, z) for z in [0.54, 0.66, 0.78, 0.88]]
+_rivs_b = [_riv_proto_y | move(0.0, -0.0206, z) for z in [0.54, 0.66, 0.78, 0.88]]
+
+_riv_proto_x = sphere(0.0034, segs=10, rings=6) | scale(0.55, 1.0, 1.0)
+_rivs_r = [_riv_proto_x | move(0.0192, 0.0, z) for z in [0.64, 0.76, 0.87]]
+_rivs_l = [_riv_proto_x | move(-0.0192, 0.0, z) for z in [0.64, 0.76, 0.87]]
+
+ta_billhook_handle_02_metal = _lang_f | add(_lang_b) | add(_lang_r) | add(_lang_l)
+  | add(_col_hi) | add(_col_lo)
+  | add(_rivs_f) | add(_rivs_b) | add(_rivs_r) | add(_rivs_l)
+  | mat("ta_steel", color=(0.50, 0.52, 0.56), metallic=0.91, roughness=0.32)

@@ -1,0 +1,38 @@
+# Falchion Pommel 02 - Faceted Fishtail / Beak Pommel (15th-16th c.)
+# Length: 5.4 cm (0.054 m), Top mating plane at z=0, extends down to z=-0.054
+# Sculpted asymmetric fishtail / beak silhouette hooking gently toward +Y for secure chopping grip
+
+def fp2_sec(yc, rx, ry_pos, ry_neg) = [
+  (0.0,        yc - ry_neg),
+  (rx * 0.65,  yc - ry_neg * 0.68),
+  (rx,         yc + (ry_pos - ry_neg) * 0.12),
+  (rx * 0.62,  yc + ry_pos * 0.72),
+  (0.0,        yc + ry_pos),
+  (-rx * 0.62, yc + ry_pos * 0.72),
+  (-rx,        yc + (ry_pos - ry_neg) * 0.12),
+  (-rx * 0.65, yc - ry_neg * 0.68)
+]
+
+# Faceted flaring fishtail body with subtle forward beak hook (+Y)
+_body = loft([
+  (-0.0500, fp2_sec( 0.0065, 0.0048, 0.0110, 0.0095)),
+  (-0.0450, fp2_sec( 0.0075, 0.0112, 0.0255, 0.0195)),
+  (-0.0380, fp2_sec( 0.0068, 0.0145, 0.0285, 0.0210)),
+  (-0.0280, fp2_sec( 0.0042, 0.0148, 0.0245, 0.0185)),
+  (-0.0180, fp2_sec( 0.0018, 0.0132, 0.0192, 0.0160)),
+  (-0.0090, fp2_sec( 0.0005, 0.0112, 0.0156, 0.0146)),
+  (-0.0030, fp2_sec( 0.0000, 0.0108, 0.0154, 0.0148)),
+  ( 0.0000, fp2_sec( 0.0000, 0.0110, 0.0158, 0.0152))
+])
+
+# Decorative concave scallop relief along bottom facet edge
+_peen = revolve([
+  (0.0000, -0.0540),
+  (0.0042, -0.0532),
+  (0.0058, -0.0505),
+  (0.0052, -0.0475),
+  (0.0000, -0.0475)
+], segs=16) | move(0.0, 0.0055, 0.0)
+
+ta_falchion_pommel_02 = _body | add(_peen)
+  | mat("ta_steel", color=(0.64, 0.66, 0.70), metallic=0.94, roughness=0.24)

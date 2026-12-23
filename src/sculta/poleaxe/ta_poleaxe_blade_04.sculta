@@ -1,0 +1,107 @@
+# Elite Gothic Tournament Poleaxe Head — Faceted Trapezoid Blade, Diamond Spike, Rosettes (ta_poleaxe_blade_04)
+# Length: 39.0 cm (z from 0.000 to +0.390), Origin at socket base z=0
+# Inspired by Burgundian/Gothic 15th-c. tournament poleaxes (refs 5 & 6)
+
+def oct_s(rx, ry, c=0.22) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Sculpted octagonal Gothic socket with stepped moldings
+_sock = loft([
+  (0.000, oct_s(0.0185, 0.0220, 0.22)),
+  (0.008, oct_s(0.0196, 0.0232, 0.22)),
+  (0.014, oct_s(0.0182, 0.0216, 0.22)),
+  (0.062, oct_s(0.0182, 0.0216, 0.22)),
+  (0.068, oct_s(0.0196, 0.0232, 0.22)),
+  (0.075, oct_s(0.0152, 0.0180, 0.26)),
+  (0.082, oct_s(0.0120, 0.0140, 0.28))
+])
+
+# Turned decorative Gothic rosettes on socket sides
+_ros_r = revolve([
+  (0.0000, 0.0000), (0.0112, 0.0000), (0.0112, 0.0018), (0.0082, 0.0026),
+  (0.0064, 0.0038), (0.0052, 0.0058), (0.0000, 0.0070)
+], segs=24) | rot(0, 90, 0) | move(0.0180, 0.0, 0.038)
+_ros_l = revolve([
+  (0.0000, 0.0000), (0.0112, 0.0000), (0.0112, 0.0018), (0.0082, 0.0026),
+  (0.0064, 0.0038), (0.0052, 0.0058), (0.0000, 0.0070)
+], segs=24) | rot(0, -90, 0) | move(-0.0180, 0.0, 0.038)
+
+# Multi-ribbed Gothic turned collar
+_collar = revolve([
+  (0.0000, 0.078), (0.0118, 0.078), (0.0155, 0.082), (0.0142, 0.086),
+  (0.0168, 0.091), (0.0138, 0.096), (0.0162, 0.101), (0.0130, 0.106),
+  (0.0145, 0.110), (0.0102, 0.115), (0.0000, 0.115)
+], segs=28)
+
+# Gothic diamond-section spear-awl spike (slender waist flaring to diamond head, refs 5 & 6)
+def hollow_d(rx, ry, c=0.38) = [
+  (0.0, -ry), (rx * c, -ry * c), (rx, 0.0), (rx * c, ry * c),
+  (0.0,  ry), (-rx * c, ry * c), (-rx, 0.0), (-rx * c, -ry * c)
+]
+_spike = loft([
+  (0.112, hollow_d(0.0086, 0.0098, 0.44)),
+  (0.145, hollow_d(0.0074, 0.0084, 0.44)),
+  (0.190, hollow_d(0.0068, 0.0078, 0.42)),
+  (0.235, hollow_d(0.0086, 0.0108, 0.38)),
+  (0.275, hollow_d(0.0104, 0.0136, 0.36)),
+  (0.315, hollow_d(0.0088, 0.0112, 0.37)),
+  (0.352, hollow_d(0.0054, 0.0068, 0.39)),
+  (0.376, hollow_d(0.0024, 0.0030, 0.42)),
+  (0.390, hollow_d(0.0006, 0.0007, 0.45))
+])
+
+# Gothic swept trapezoid axe blade facing +Y (straight crisp cutting edge, deeply swept cheeks)
+def axe_sec(tx, y_top, y_bot) = [
+  (0.0, y_top), (tx * 0.70, y_top * 0.85 + y_bot * 0.15), (tx, (y_top + y_bot) * 0.5),
+  (tx * 0.70, y_top * 0.15 + y_bot * 0.85), (0.0, y_bot),
+  (-tx * 0.70, y_top * 0.15 + y_bot * 0.85), (-tx, (y_top + y_bot) * 0.5),
+  (-tx * 0.70, y_top * 0.85 + y_bot * 0.15)
+]
+_axe_raw = loft([
+  (0.015, axe_sec(0.0108, -0.022,  0.022)),
+  (0.034, axe_sec(0.0088, -0.026,  0.025)),
+  (0.056, axe_sec(0.0072, -0.038,  0.036)),
+  (0.080, axe_sec(0.0056, -0.058,  0.052)),
+  (0.102, axe_sec(0.0038, -0.082,  0.072)),
+  (0.118, axe_sec(0.0018, -0.100,  0.084)),
+  (0.125, axe_sec(0.0005, -0.104,  0.086))
+]) | rot(-90, 0, 0) | move(0.0, 0.0, 0.038)
+
+# Gothic pierced quatrefoil & circular accents in axe blade
+_q_c = cyl(0.0044, 0.040, segs=14) | rot(0, 90, 0)
+_quat = (_q_c | move(0.0, 0.082, 0.044))
+  | add(_q_c | move(0.0, 0.082, 0.032))
+  | add(_q_c | move(0.0, 0.088, 0.038))
+  | add(_q_c | move(0.0, 0.076, 0.038))
+_axe = _axe_raw | cut(_quat)
+
+# Rear Gothic flared anvil-hammer with pierced neck and sharp pyramidal spike facing -Y
+def rect_b(rx, ry, c=0.14) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+_h_block_raw = loft([
+  (0.016, rect_b(0.0110, 0.0195, 0.18)),
+  (0.038, rect_b(0.0095, 0.0205, 0.18)),
+  (0.060, rect_b(0.0110, 0.0265, 0.16)),
+  (0.074, rect_b(0.0140, 0.0365, 0.14)),
+  (0.082, rect_b(0.0148, 0.0385, 0.12)),
+  (0.088, rect_b(0.0130, 0.0365, 0.12))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.038)
+
+_neck_hole = cyl(0.0068, 0.040, segs=16) | rot(0, 90, 0) | move(0.0, -0.048, 0.038)
+_h_block = _h_block_raw | cut(_neck_hole)
+
+# Pyramidal Gothic back-spike
+_h_spike = loft([
+  (0.084, hollow_d(0.0085, 0.0120, 0.42)),
+  (0.102, hollow_d(0.0062, 0.0088, 0.42)),
+  (0.118, hollow_d(0.0032, 0.0046, 0.44)),
+  (0.128, hollow_d(0.0007, 0.0009, 0.46))
+]) | rot(90, 0, 0) | move(0.0, 0.0, 0.038)
+
+ta_poleaxe_blade_04 = _sock | add(_ros_r) | add(_ros_l) | add(_collar) | add(_spike)
+  | add(_axe) | add(_h_block) | add(_h_spike)
+  | mat("ta_steel", color=(0.68, 0.70, 0.74), metallic=0.94, roughness=0.20)

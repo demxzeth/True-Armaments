@@ -1,0 +1,528 @@
+{
+  "category": "billhook",
+  "crafting_template": "TwoHandedPolearm",
+  "pieces": [
+    {
+      "id": "ta_billhook_blade_01",
+      "type": "Blade",
+      "mesh": "ta_billhook_blade_01",
+      "sculta_file": "src/sculta/billhook/ta_billhook_blade_01.sculta",
+      "name_en": "Classic English Billhook Head",
+      "name_ru": "Классическое английское навершие билла",
+      "tier": 3,
+      "culture": "Culture.vlandia",
+      "length_cm": 52.0,
+      "weight_kg": 1.25,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.1
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 2.4
+      },
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron3", "count": 3}
+      ]
+    },
+    {
+      "id": "ta_billhook_blade_02",
+      "type": "Blade",
+      "mesh": "ta_billhook_blade_02",
+      "sculta_file": "src/sculta/billhook/ta_billhook_blade_02.sculta",
+      "name_en": "Italian Guard Roncone Head",
+      "name_ru": "Итальянский гвардейский ронкон",
+      "tier": 5,
+      "culture": "Culture.empire",
+      "length_cm": 64.0,
+      "weight_kg": 1.35,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.4
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 3.2
+      },
+      "materials": [
+        {"id": "Iron5", "count": 3}
+      ]
+    },
+    {
+      "id": "ta_billhook_blade_03",
+      "type": "Blade",
+      "mesh": "ta_billhook_blade_03",
+      "sculta_file": "src/sculta/billhook/ta_billhook_blade_03.sculta",
+      "name_en": "Infantry Cleaver-Bill Head",
+      "name_ru": "Укороченное пехотное навершие билла-тесака",
+      "tier": 2,
+      "culture": "Culture.battania",
+      "length_cm": 44.0,
+      "weight_kg": 1.15,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.0
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 2.0
+      },
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron2", "count": 3}
+      ]
+    },
+    {
+      "id": "ta_billhook_blade_04",
+      "type": "Blade",
+      "mesh": "ta_billhook_blade_04",
+      "sculta_file": "src/sculta/billhook/ta_billhook_blade_04.sculta",
+      "name_en": "Anti-Cavalry Double-Hook Bill Head",
+      "name_ru": "Усиленное противокавалерийское навершие с двойным крюком",
+      "tier": 5,
+      "culture": "Culture.vlandia",
+      "length_cm": 58.0,
+      "weight_kg": 1.50,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "swing": {
+        "damage_type": "Cut",
+        "damage_factor": 3.6
+      },
+      "thrust": {
+        "damage_type": "Pierce",
+        "damage_factor": 2.8
+      },
+      "flags": ["BonusAgainstShield"],
+      "materials": [
+        {"id": "Iron5", "count": 4}
+      ]
+    },
+    {
+      "id": "ta_billhook_handle_01",
+      "type": "Handle",
+      "mesh": "ta_billhook_handle_01",
+      "sculta_file": "src/sculta/billhook/ta_billhook_handle_01.sculta",
+      "name_en": "Simple Ash Billhook Shaft",
+      "name_ru": "Простое ясеневое древко билла",
+      "tier": 2,
+      "culture": "Culture.battania",
+      "length_cm": 175.0,
+      "weight_kg": 1.05,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Wood", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_billhook_handle_02",
+      "type": "Handle",
+      "mesh": "ta_billhook_handle_02",
+      "sculta_file": "src/sculta/billhook/ta_billhook_handle_02.sculta",
+      "name_en": "Reinforced Langeted Billhook Shaft",
+      "name_ru": "Усиленное древко билла с лангетами",
+      "tier": 4,
+      "culture": "Culture.vlandia",
+      "length_cm": 190.0,
+      "weight_kg": 1.45,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Wood", "count": 2},
+        {"id": "Iron3", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_billhook_handle_03",
+      "type": "Handle",
+      "mesh": "ta_billhook_handle_03",
+      "sculta_file": "src/sculta/billhook/ta_billhook_handle_03.sculta",
+      "name_en": "Guard Leather-Wrapped Iron-Ringed Shaft",
+      "name_ru": "Гвардейское древко с кожаным хватом и железными кольцами",
+      "tier": 5,
+      "culture": "Culture.empire",
+      "length_cm": 205.0,
+      "weight_kg": 1.60,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "wood_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Wood", "count": 2},
+        {"id": "Iron4", "count": 2}
+      ]
+    },
+    {
+      "id": "ta_billhook_pommel_01",
+      "type": "Pommel",
+      "mesh": "ta_billhook_pommel_01",
+      "sculta_file": "src/sculta/billhook/ta_billhook_pommel_01.sculta",
+      "name_en": "Conical Iron Butt Spike",
+      "name_ru": "Конусный железный подток",
+      "tier": 3,
+      "culture": "Culture.vlandia",
+      "length_cm": 12.0,
+      "weight_kg": 0.25,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Iron3", "count": 1}
+      ]
+    },
+    {
+      "id": "ta_billhook_pommel_02",
+      "type": "Pommel",
+      "mesh": "ta_billhook_pommel_02",
+      "sculta_file": "src/sculta/billhook/ta_billhook_pommel_02.sculta",
+      "name_en": "Flat Iron Butt-Cap Ferrule",
+      "name_ru": "Плоская оковка-стакан древка",
+      "tier": 2,
+      "culture": "Culture.battania",
+      "length_cm": 6.0,
+      "weight_kg": 0.18,
+      "full_scale": false,
+      "piece_offset_cm": 0.0,
+      "physics_material": "metal_weapon",
+      "body_name": "bo_spear_b",
+      "materials": [
+        {"id": "Iron2", "count": 1}
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ta_billhook_item_01",
+      "name_en": "Militia Ash Billhook",
+      "name_ru": "Ополченский ясеневый билл",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_01",
+        "Handle": "ta_billhook_handle_01",
+        "Pommel": "ta_billhook_pommel_02"
+      }
+    },
+    {
+      "id": "ta_billhook_item_02",
+      "name_en": "Yeoman Spiked Billhook",
+      "name_ru": "Йоменский билл с подтоком",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_01",
+        "Handle": "ta_billhook_handle_01",
+        "Pommel": "ta_billhook_pommel_01"
+      }
+    },
+    {
+      "id": "ta_billhook_item_03",
+      "name_en": "Vlandian Footman Bill",
+      "name_ru": "Вландский пехотный билл",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_01",
+        "Handle": "ta_billhook_handle_02",
+        "Pommel": "ta_billhook_pommel_02"
+      }
+    },
+    {
+      "id": "ta_billhook_item_04",
+      "name_en": "Vlandian Sergeant War Bill",
+      "name_ru": "Боевой билл вландского сержанта",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_01",
+        "Handle": "ta_billhook_handle_02",
+        "Pommel": "ta_billhook_pommel_01"
+      }
+    },
+    {
+      "id": "ta_billhook_item_05",
+      "name_en": "Royal Watchman Long Bill",
+      "name_ru": "Длинный билл королевской стражи",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_01",
+        "Handle": "ta_billhook_handle_03",
+        "Pommel": "ta_billhook_pommel_02"
+      }
+    },
+    {
+      "id": "ta_billhook_item_06",
+      "name_en": "Captain's Ringed English Bill",
+      "name_ru": "Капитанский билл с окованным древком",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_01",
+        "Handle": "ta_billhook_handle_03",
+        "Pommel": "ta_billhook_pommel_01"
+      }
+    },
+    {
+      "id": "ta_billhook_item_07",
+      "name_en": "City Watch Light Roncone",
+      "name_ru": "Лёгкий ронкон городской стражи",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_02",
+        "Handle": "ta_billhook_handle_01",
+        "Pommel": "ta_billhook_pommel_02"
+      }
+    },
+    {
+      "id": "ta_billhook_item_08",
+      "name_en": "Garrison Spiked Roncone",
+      "name_ru": "Гарнизонный ронкон с подтоком",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_02",
+        "Handle": "ta_billhook_handle_01",
+        "Pommel": "ta_billhook_pommel_01"
+      }
+    },
+    {
+      "id": "ta_billhook_item_09",
+      "name_en": "Imperial Langeted Roncone",
+      "name_ru": "Имперский ронкон с лангетами",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_02",
+        "Handle": "ta_billhook_handle_02",
+        "Pommel": "ta_billhook_pommel_02"
+      }
+    },
+    {
+      "id": "ta_billhook_item_10",
+      "name_en": "Imperial Veteran Roncone",
+      "name_ru": "Ветеранский имперский ронкон",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_02",
+        "Handle": "ta_billhook_handle_02",
+        "Pommel": "ta_billhook_pommel_01"
+      }
+    },
+    {
+      "id": "ta_billhook_item_11",
+      "name_en": "Palatine Ceremonial Roncone",
+      "name_ru": "Палатинский гвардейский ронкон",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_02",
+        "Handle": "ta_billhook_handle_03",
+        "Pommel": "ta_billhook_pommel_02"
+      }
+    },
+    {
+      "id": "ta_billhook_item_12",
+      "name_en": "Senate Guard Masterwork Roncone",
+      "name_ru": "Мастерской ронкон сенатской гвардии",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_02",
+        "Handle": "ta_billhook_handle_03",
+        "Pommel": "ta_billhook_pommel_01"
+      }
+    },
+    {
+      "id": "ta_billhook_item_13",
+      "name_en": "Highland Peasant Cleaver-Bill",
+      "name_ru": "Горский крестьянский билл-тесак",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.battania",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_03",
+        "Handle": "ta_billhook_handle_01",
+        "Pommel": "ta_billhook_pommel_02"
+      }
+    },
+    {
+      "id": "ta_billhook_item_14",
+      "name_en": "Battanian Forester War Billhook",
+      "name_ru": "Боевой билл баттанского лесничего",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.battania",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_03",
+        "Handle": "ta_billhook_handle_01",
+        "Pommel": "ta_billhook_pommel_01"
+      }
+    },
+    {
+      "id": "ta_billhook_item_15",
+      "name_en": "Clan Infantry Cleaver-Bill",
+      "name_ru": "Клановый пехотный билл-тесак",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.battania",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_03",
+        "Handle": "ta_billhook_handle_02",
+        "Pommel": "ta_billhook_pommel_02"
+      }
+    },
+    {
+      "id": "ta_billhook_item_16",
+      "name_en": "Battanian Oathsworn Heavy Bill",
+      "name_ru": "Тяжёлый билл баттанского присяжного",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.battania",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_03",
+        "Handle": "ta_billhook_handle_02",
+        "Pommel": "ta_billhook_pommel_01"
+      }
+    },
+    {
+      "id": "ta_billhook_item_17",
+      "name_en": "Borderland Long Cleaver-Bill",
+      "name_ru": "Пограничный длинный билл-тесак",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.battania",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_03",
+        "Handle": "ta_billhook_handle_03",
+        "Pommel": "ta_billhook_pommel_02"
+      }
+    },
+    {
+      "id": "ta_billhook_item_18",
+      "name_en": "Chieftain Guard Cleaver-Bill",
+      "name_ru": "Билл-тесак стражи вождя",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.battania",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_03",
+        "Handle": "ta_billhook_handle_03",
+        "Pommel": "ta_billhook_pommel_01"
+      }
+    },
+    {
+      "id": "ta_billhook_item_19",
+      "name_en": "Levy Horse-Catcher Bill",
+      "name_ru": "Ополченский коннобойный билл",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_04",
+        "Handle": "ta_billhook_handle_01",
+        "Pommel": "ta_billhook_pommel_02"
+      }
+    },
+    {
+      "id": "ta_billhook_item_20",
+      "name_en": "Skirmisher Double-Hook Bill",
+      "name_ru": "Застрельщицкий билл с двойным крюком",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_04",
+        "Handle": "ta_billhook_handle_01",
+        "Pommel": "ta_billhook_pommel_01"
+      }
+    },
+    {
+      "id": "ta_billhook_item_21",
+      "name_en": "Vlandian Anti-Cavalry War Bill",
+      "name_ru": "Вландский противокавалерийский билл",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_04",
+        "Handle": "ta_billhook_handle_02",
+        "Pommel": "ta_billhook_pommel_02"
+      }
+    },
+    {
+      "id": "ta_billhook_item_22",
+      "name_en": "Knight-Bane Reinforced Bill",
+      "name_ru": "Усиленный билл «Гроза рыцарей»",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_04",
+        "Handle": "ta_billhook_handle_02",
+        "Pommel": "ta_billhook_pommel_01"
+      }
+    },
+    {
+      "id": "ta_billhook_item_23",
+      "name_en": "Ducal Guard Double-Hook Bill",
+      "name_ru": "Билл с двойным крюком герцогской стражи",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.empire",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_04",
+        "Handle": "ta_billhook_handle_03",
+        "Pommel": "ta_billhook_pommel_02"
+      }
+    },
+    {
+      "id": "ta_billhook_item_24",
+      "name_en": "Grand Marshal's Horse-Slayer Bill",
+      "name_ru": "Тяжёлый противокавалерийский билл маршала",
+      "crafting_template": "TwoHandedPolearm",
+      "culture": "Culture.vlandia",
+      "modifier_group": "polearm",
+      "pieces": {
+        "Blade": "ta_billhook_blade_04",
+        "Handle": "ta_billhook_handle_03",
+        "Pommel": "ta_billhook_pommel_01"
+      }
+    }
+  ]
+}

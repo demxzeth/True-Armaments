@@ -1,0 +1,38 @@
+# Faceted Conical Butt-Spike / Queue (ta_poleaxe_pommel_01)
+# Length: 14.0 cm (z from 0.000 down to -0.140), Origin at top mating face z=0
+
+def oct_p(rx, ry, c=0.25) = [
+  (-rx*(1-c), -ry), (rx*(1-c), -ry), (rx, -ry*(1-c)), (rx, ry*(1-c)),
+  (rx*(1-c), ry), (-rx*(1-c), ry), (-rx, ry*(1-c)), (-rx, -ry*(1-c))
+]
+
+# Upper octagonal socket sleeve mating cleanly with the shaft (z = -0.056 to 0.000)
+_sleeve = loft([
+  (-0.056, oct_p(0.0130, 0.0148, 0.28)),
+  (-0.046, oct_p(0.0166, 0.0190, 0.26)),
+  (-0.010, oct_p(0.0174, 0.0200, 0.25)),
+  ( 0.000, oct_p(0.0168, 0.0194, 0.25))
+])
+
+# Turned decorative collar ring separating sleeve and butt-spike
+_ring = revolve([
+  (0.0000, -0.062), (0.0135, -0.062), (0.0168, -0.056),
+  (0.0175, -0.052), (0.0155, -0.048), (0.0000, -0.048)
+], segs=24)
+
+# Rigid 4-sided faceted thrusting butt-spike (z = -0.140 to -0.056)
+def diam_p(rx, ry) = [(0.0, -ry), (rx, 0.0), (0.0, ry), (-rx, 0.0)]
+_queue = loft([
+  (-0.140, diam_p(0.0006, 0.0007)),
+  (-0.122, diam_p(0.0036, 0.0040)),
+  (-0.098, diam_p(0.0074, 0.0082)),
+  (-0.074, diam_p(0.0108, 0.0118)),
+  (-0.056, diam_p(0.0124, 0.0135))
+])
+
+# Two forged side rivets on the socket sleeve
+_riv_r = sphere(0.0034, segs=10, rings=6) | scale(0.55, 1.0, 1.0) | move( 0.0170, 0.0, -0.024)
+_riv_l = sphere(0.0034, segs=10, rings=6) | scale(0.55, 1.0, 1.0) | move(-0.0170, 0.0, -0.024)
+
+ta_poleaxe_pommel_01 = _sleeve | add(_ring) | add(_queue) | add(_riv_r) | add(_riv_l)
+  | mat("ta_steel", color=(0.58, 0.60, 0.63), metallic=0.92, roughness=0.28)
