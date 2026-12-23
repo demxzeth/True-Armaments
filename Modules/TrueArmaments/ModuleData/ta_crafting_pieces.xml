@@ -10,7 +10,7 @@
     piece_type="Blade"
     mesh="ta_warhammer_1h_head"
     culture="Culture.vlandia"
-    length="7.2"
+    length="6.8"
     weight="0.95"
     full_scale="true"
     excluded_item_usage_features="thrust">
