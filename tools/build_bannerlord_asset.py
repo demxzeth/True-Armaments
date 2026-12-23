@@ -231,8 +231,8 @@ def bake_pass(obj, img, bake_type, pass_filter=None, samples=8, normal_g="NEG_Y"
     bpy.ops.object.bake(**kwargs)
 
 
-def bake_metallic_via_emit(obj, img):
-    """Bake Metallic values (0.0 or 0.92) via temporary EMIT pass."""
+def bake_socket_via_emit(obj, img, bsdf_input_name):
+    """Bake any Principled BSDF input (Base Color, Metallic, Roughness) accurately via EMIT."""
     saved_links = []
     for slot in obj.material_slots:
         mat = slot.material
@@ -243,11 +243,18 @@ def bake_metallic_via_emit(obj, img):
         bsdf = next((n for n in nt.nodes if n.type == "BSDF_PRINCIPLED"), None)
         if not out or not bsdf:
             continue
-        met_val = bsdf.inputs["Metallic"].default_value
+        inp = bsdf.inputs[bsdf_input_name]
         emit = nt.nodes.new("ShaderNodeEmission")
-        emit.name = "__TMP_MET_EMIT__"
-        emit.inputs["Color"].default_value = (met_val, met_val, met_val, 1.0)
+        emit.name = "__TMP_BAKE_EMIT__"
         emit.inputs["Strength"].default_value = 1.0
+        if inp.is_linked:
+            nt.links.new(inp.links[0].from_socket, emit.inputs["Color"])
+        else:
+            val = inp.default_value
+            if isinstance(val, (float, int)):
+                emit.inputs["Color"].default_value = (val, val, val, 1.0)
+            else:
+                emit.inputs["Color"].default_value = tuple(val)
         for link in list(out.inputs["Surface"].links):
             saved_links.append((nt, link.from_socket, out.inputs["Surface"]))
             nt.links.remove(link)
@@ -260,18 +267,20 @@ def bake_metallic_via_emit(obj, img):
         if not mat or not mat.use_nodes:
             continue
         nt = mat.node_tree
-        emit = nt.nodes.get("__TMP_MET_EMIT__")
+        emit = nt.nodes.get("__TMP_BAKE_EMIT__")
         if emit:
             nt.nodes.remove(emit)
     for nt, from_sock, to_sock in saved_links:
         nt.links.new(from_sock, to_sock)
 
 
-def save_image(img, filepath, colorspace="sRGB"):
-    img.colorspace_settings.name = colorspace
-    img.filepath_raw = filepath
+def save_image(img, filepath):
+    abs_path = os.path.abspath(filepath)
+    img.filepath_raw = abs_path
     img.file_format = "PNG"
     img.save()
+    if not os.path.exists(abs_path):
+        raise RuntimeError(f"Failed to save baked texture: {abs_path}")
 
 
 def create_lod(src_obj, lod_name, ratio, min_tris=28):
@@ -296,6 +305,8 @@ def create_lod(src_obj, lod_name, ratio, min_tris=28):
 
 def main():
     args = parse_args()
+    args.input = os.path.abspath(args.input)
+    args.out_dir = os.path.abspath(args.out_dir)
     os.makedirs(args.out_dir, exist_ok=True)
     tex_dir = os.path.join(args.out_dir, "textures")
     os.makedirs(tex_dir, exist_ok=True)
@@ -347,6 +358,12 @@ def main():
     scene.cursor.location = (0.0, 0.0, 0.0)
     bpy.ops.object.origin_set(type="ORIGIN_CURSOR")
 
+    # Ensure UV layer exists before unwrap
+    if not obj.data.uv_layers:
+        uv_layer = obj.data.uv_layers.new(name="UVMap")
+        obj.data.uv_layers.active = uv_layer
+        uv_layer.active_render = True
+
     # Clean topology: triangulate + recalculate normals outside + UV unwrap
     bpy.ops.object.mode_set(mode="EDIT")
     bpy.ops.mesh.select_all(action="SELECT")
@@ -369,27 +386,28 @@ def main():
 
     size = args.tex_size
 
-    # Bake Diffuse (_d.png, sRGB)
+    # Bake Albedo / Diffuse (_d.png, sRGB) via EMIT so metallic Base Color bakes cleanly
     img_d = bpy.data.images.new(f"{args.name}_d", width=size, height=size, alpha=False)
-    bake_pass(obj, img_d, "DIFFUSE", pass_filter={"COLOR"}, samples=2)
+    img_d.colorspace_settings.name = "sRGB"
+    bake_socket_via_emit(obj, img_d, "Base Color")
     path_d = os.path.join(tex_dir, f"{args.name}_d.png")
-    save_image(img_d, path_d, colorspace="sRGB")
+    save_image(img_d, path_d)
 
     # Bake Normal (_n.png, DirectX -Y, Non-Color)
     img_n = bpy.data.images.new(f"{args.name}_n", width=size, height=size, alpha=False)
     img_n.colorspace_settings.name = "Non-Color"
     bake_pass(obj, img_n, "NORMAL", samples=2, normal_g="NEG_Y")
     path_n = os.path.join(tex_dir, f"{args.name}_n.png")
-    save_image(img_n, path_n, colorspace="Non-Color")
+    save_image(img_n, path_n)
 
     # Bake Metallic, Roughness, AO -> Pack into Bannerlord _s.png (R=Metallic, G=1-Roughness, B=AO)
     img_met = bpy.data.images.new("__tmp_met", width=size, height=size, alpha=False)
     img_met.colorspace_settings.name = "Non-Color"
-    bake_metallic_via_emit(obj, img_met)
+    bake_socket_via_emit(obj, img_met, "Metallic")
 
     img_rgh = bpy.data.images.new("__tmp_rgh", width=size, height=size, alpha=False)
     img_rgh.colorspace_settings.name = "Non-Color"
-    bake_pass(obj, img_rgh, "ROUGHNESS", samples=2)
+    bake_socket_via_emit(obj, img_rgh, "Roughness")
 
     img_ao = bpy.data.images.new("__tmp_ao", width=size, height=size, alpha=False)
     img_ao.colorspace_settings.name = "Non-Color"
@@ -409,7 +427,7 @@ def main():
     img_s.colorspace_settings.name = "Non-Color"
     img_s.pixels.foreach_set(spec_px.ravel())
     path_s = os.path.join(tex_dir, f"{args.name}_s.png")
-    save_image(img_s, path_s, colorspace="Non-Color")
+    save_image(img_s, path_s)
 
     # Replace multi-slot procedural materials with 1 clean unified Bannerlord material
     final_mat = bpy.data.materials.new(name=f"{args.name}_mat")
