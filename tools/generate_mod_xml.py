@@ -100,10 +100,15 @@ def main():
             ET.SubElement(pe, "BuildData", bd_attrib)
 
             if ptype == "Blade":
+                raw_body = p.get("body_name", "bo_sword_one_handed")
+                BODY_NAME_FIX = {
+                    "bo_axe_two_handed": "bo_axe_longer_b",
+                    "bo_sword_two_handed": "bo_sword_one_handed",
+                }
                 blade_attrib = {
                     "stack_amount": str(p.get("stack_amount", 1)),
                     "physics_material": p.get("physics_material", "metal_weapon"),
-                    "body_name": p.get("body_name", "bo_sword_one_handed"),
+                    "body_name": BODY_NAME_FIX.get(raw_body, raw_body),
                 }
                 if p.get("holster_mesh"):
                     blade_attrib["holster_mesh"] = p["holster_mesh"]
@@ -203,6 +208,35 @@ def main():
     xslt_lines.append('</xsl:stylesheet>')
     with open(os.path.join(MODULE_DATA, "crafting_templates.xslt"), "w", encoding="utf-8") as f:
         f.write("\n".join(xslt_lines) + "\n")
+
+    # Write weapon_descriptions.xslt (CRITICAL in Bannerlord 1.5.7+: without AvailablePiece
+    # entries in WeaponDescriptions, CraftedItems generate 0 WeaponComponentData and stay invisible!)
+    wd_lines = [
+        '<?xml version="1.0" encoding="utf-8"?>',
+        '<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="">',
+        '  <xsl:output omit-xml-declaration="no" indent="yes" />',
+        '  <xsl:template match="@*|node()">',
+        '    <xsl:copy>',
+        '      <xsl:apply-templates select="@*|node()" />',
+        '    </xsl:copy>',
+        '  </xsl:template>',
+    ]
+    for wd_id, pids in sorted(template_pieces.items()):
+        seen = []
+        for pid in pids:
+            if pid not in seen:
+                seen.append(pid)
+        wd_lines.append(f'  <xsl:template match="/WeaponDescriptions[1]/WeaponDescription[@id=\'{wd_id}\']/AvailablePieces[1]">')
+        wd_lines.append('    <xsl:copy>')
+        wd_lines.append('      <xsl:copy-of select="@*" />')
+        wd_lines.append('      <xsl:apply-templates select="node()" />')
+        for pid in seen:
+            wd_lines.append(f'      <xsl:element name="AvailablePiece"><xsl:attribute name="id">{pid}</xsl:attribute></xsl:element>')
+        wd_lines.append('    </xsl:copy>')
+        wd_lines.append('  </xsl:template>')
+    wd_lines.append('</xsl:stylesheet>')
+    with open(os.path.join(MODULE_DATA, "weapon_descriptions.xslt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(wd_lines) + "\n")
 
     # Write EN/RU localization
     def write_loc(path, lang, pairs):

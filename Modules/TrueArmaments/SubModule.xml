@@ -35,6 +35,15 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
+      <XmlName id="WeaponDescriptions" path="weapon_descriptions" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+        <GameType value="CustomGame" />
+        <GameType value="EditorGame" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
       <XmlName id="Items" path="ta_items" />
       <IncludedGameTypes>
         <GameType value="Campaign" />

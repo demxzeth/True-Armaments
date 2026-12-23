@@ -2,7 +2,7 @@
 <CraftingPieces>
   <CraftingPiece id="ta_bardiche_blade_01" name="{=ta_bardiche_blade_01}Streltsy Crescent Bardiche Blade" tier="4" piece_type="Blade" mesh="ta_bardiche_blade_01" culture="Culture.sturgia" length="44.0" weight="1.35" full_scale="false" excluded_item_usage_features="thrust">
     <BuildData previous_piece_offset="0.0"/>
-    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_two_handed">
+    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
       <Swing damage_type="Cut" damage_factor="3.8"/>
     </BladeData>
     <Flags>
@@ -14,7 +14,7 @@
   </CraftingPiece>
   <CraftingPiece id="ta_bardiche_blade_02" name="{=ta_bardiche_blade_02}Heavy Pierced Streltsy Bardiche Blade" tier="6" piece_type="Blade" mesh="ta_bardiche_blade_02" culture="Culture.sturgia" length="52.0" weight="1.65" full_scale="false" excluded_item_usage_features="thrust">
     <BuildData previous_piece_offset="0.0"/>
-    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_two_handed">
+    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
       <Swing damage_type="Cut" damage_factor="4.3"/>
     </BladeData>
     <Flags>
@@ -26,7 +26,7 @@
   </CraftingPiece>
   <CraftingPiece id="ta_bardiche_blade_03" name="{=ta_bardiche_blade_03}Compact Frontier Bardiche Blade" tier="3" piece_type="Blade" mesh="ta_bardiche_blade_03" culture="Culture.vlandia" length="34.0" weight="1.10" full_scale="false" excluded_item_usage_features="thrust">
     <BuildData previous_piece_offset="0.0"/>
-    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_two_handed">
+    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
       <Swing damage_type="Cut" damage_factor="3.4"/>
     </BladeData>
     <Flags>
@@ -38,7 +38,7 @@
   </CraftingPiece>
   <CraftingPiece id="ta_bardiche_blade_04" name="{=ta_bardiche_blade_04}Northern Broad Faceted Bardiche Blade" tier="5" piece_type="Blade" mesh="ta_bardiche_blade_04" culture="Culture.sturgia" length="46.0" weight="1.48" full_scale="false" excluded_item_usage_features="thrust">
     <BuildData previous_piece_offset="0.0"/>
-    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_two_handed">
+    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
       <Swing damage_type="Cut" damage_factor="4.1"/>
     </BladeData>
     <Flags>
@@ -163,7 +163,7 @@
   </CraftingPiece>
   <CraftingPiece id="ta_dane_axe_blade_01" name="{=ta_dane_axe_blade_01}Classic Petersen Type M Dane Axe Head" tier="3" piece_type="Blade" mesh="ta_dane_axe_blade_01" culture="Culture.sturgia" length="17.5" weight="0.62" full_scale="false" excluded_item_usage_features="thrust">
     <BuildData previous_piece_offset="0.0"/>
-    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_two_handed">
+    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
       <Swing damage_type="Cut" damage_factor="3.4"/>
     </BladeData>
     <Flags>
@@ -176,7 +176,7 @@
   </CraftingPiece>
   <CraftingPiece id="ta_dane_axe_blade_02" name="{=ta_dane_axe_blade_02}Narrow Armor-Piercing Dane Axe Head" tier="4" piece_type="Blade" mesh="ta_dane_axe_blade_02" culture="Culture.sturgia" length="13.5" weight="0.70" full_scale="false" excluded_item_usage_features="thrust">
     <BuildData previous_piece_offset="0.0"/>
-    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_two_handed">
+    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
       <Swing damage_type="Cut" damage_factor="3.7"/>
     </BladeData>
     <Flags>
@@ -188,7 +188,7 @@
   </CraftingPiece>
   <CraftingPiece id="ta_dane_axe_blade_03" name="{=ta_dane_axe_blade_03}Wide Bearded Broadaxe Head" tier="5" piece_type="Blade" mesh="ta_dane_axe_blade_03" culture="Culture.battania" length="14.0" weight="0.78" full_scale="false" excluded_item_usage_features="thrust">
     <BuildData previous_piece_offset="0.0"/>
-    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_two_handed">
+    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
       <Swing damage_type="Cut" damage_factor="4.0"/>
     </BladeData>
     <Flags>
@@ -201,7 +201,7 @@
   </CraftingPiece>
   <CraftingPiece id="ta_dane_axe_blade_04" name="{=ta_dane_axe_blade_04}Ornate Huscarl Horned Dane Axe Head" tier="6" piece_type="Blade" mesh="ta_dane_axe_blade_04" culture="Culture.sturgia" length="20.5" weight="0.74" full_scale="false" excluded_item_usage_features="thrust">
     <BuildData previous_piece_offset="0.0"/>
-    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_two_handed">
+    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_axe_longer_b">
       <Swing damage_type="Cut" damage_factor="4.3"/>
     </BladeData>
     <Flags>
@@ -1019,7 +1019,7 @@
   </CraftingPiece>
   <CraftingPiece id="ta_zweihander_blade_01" name="{=ta_zweihander_blade_01}Landsknecht Straight Zweihander Blade" tier="4" piece_type="Blade" mesh="ta_zweihander_blade_01" culture="Culture.vlandia" length="126.0" weight="1.55" full_scale="true">
     <BuildData previous_piece_offset="0.0"/>
-    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_two_handed">
+    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed">
       <Swing damage_type="Cut" damage_factor="4.4"/>
       <Thrust damage_type="Pierce" damage_factor="2.6"/>
     </BladeData>
@@ -1030,7 +1030,7 @@
   </CraftingPiece>
   <CraftingPiece id="ta_zweihander_blade_02" name="{=ta_zweihander_blade_02}Flamberge Wavy Zweihander Blade" tier="6" piece_type="Blade" mesh="ta_zweihander_blade_02" culture="Culture.vlandia" length="130.0" weight="1.62" full_scale="true">
     <BuildData previous_piece_offset="0.0"/>
-    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_two_handed">
+    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed">
       <Swing damage_type="Cut" damage_factor="4.9"/>
       <Thrust damage_type="Pierce" damage_factor="2.9"/>
     </BladeData>
@@ -1041,7 +1041,7 @@
   </CraftingPiece>
   <CraftingPiece id="ta_zweihander_blade_03" name="{=ta_zweihander_blade_03}Elongated Double-Fullered Zweihander Blade" tier="5" piece_type="Blade" mesh="ta_zweihander_blade_03" culture="Culture.empire" length="136.0" weight="1.58" full_scale="true">
     <BuildData previous_piece_offset="0.0"/>
-    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_two_handed">
+    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed">
       <Swing damage_type="Cut" damage_factor="4.3"/>
       <Thrust damage_type="Pierce" damage_factor="3.2"/>
     </BladeData>
@@ -1052,7 +1052,7 @@
   </CraftingPiece>
   <CraftingPiece id="ta_zweihander_blade_04" name="{=ta_zweihander_blade_04}Heavy Broad Schlachtschwert Blade" tier="5" piece_type="Blade" mesh="ta_zweihander_blade_04" culture="Culture.vlandia" length="122.0" weight="1.82" full_scale="true">
     <BuildData previous_piece_offset="0.0"/>
-    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_two_handed">
+    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed">
       <Swing damage_type="Cut" damage_factor="4.8"/>
       <Thrust damage_type="Pierce" damage_factor="2.4"/>
     </BladeData>
