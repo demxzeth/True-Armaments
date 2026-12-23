@@ -254,8 +254,8 @@
   "items": [
     {
       "id": "ta_halberd_item_01",
-      "name_en": "Bastion Warden",
-      "name_ru": "Страж Бастиона",
+      "name_en": "Bastion",
+      "name_ru": "Бастион",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.vlandia",
       "modifier_group": "polearm",

@@ -338,7 +338,7 @@
   "items": [
     {
       "id": "ta_falchion_item_01",
-      "name_en": "Butcher Edge",
+      "name_en": "Butcher",
       "name_ru": "Мясник",
       "crafting_template": "OneHandedSword",
       "culture": "Culture.vlandia",

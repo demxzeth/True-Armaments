@@ -260,8 +260,8 @@
   "items": [
     {
       "id": "ta_dane_axe_item_01",
-      "name_en": "Northern Reaper",
-      "name_ru": "Северный Жнец",
+      "name_en": "Reaper",
+      "name_ru": "Жнец",
       "crafting_template": "TwoHandedAxe",
       "culture": "Culture.sturgia",
       "modifier_group": "axe",

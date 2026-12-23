@@ -13,7 +13,7 @@
     <string id="ta_bardiche_handle_03" text="Iron-Banded Dark Oak Shaft"/>
     <string id="ta_bardiche_pommel_01" text="Conical Iron Butt-Spike"/>
     <string id="ta_bardiche_pommel_02" text="Faceted Steel Butt-Cap"/>
-    <string id="ta_bardiche_item_01" text="Druzhina Bardiche"/>
+    <string id="ta_bardiche_item_01" text="Druzhinnik"/>
     <string id="ta_bardiche_item_02" text="Frontier Levy Bardiche"/>
     <string id="ta_bardiche_item_03" text="Streltsy Garrison Bardiche"/>
     <string id="ta_bardiche_item_04" text="Town Watch Crescent Bardiche"/>
@@ -46,7 +46,7 @@
     <string id="ta_billhook_handle_03" text="Guard Leather-Wrapped Iron-Ringed Shaft"/>
     <string id="ta_billhook_pommel_01" text="Conical Iron Butt Spike"/>
     <string id="ta_billhook_pommel_02" text="Flat Iron Butt-Cap Ferrule"/>
-    <string id="ta_billhook_item_01" text="Rider Bane"/>
+    <string id="ta_billhook_item_01" text="Billhook"/>
     <string id="ta_billhook_item_02" text="Yeoman Spiked Billhook"/>
     <string id="ta_billhook_item_03" text="Vlandian Footman Bill"/>
     <string id="ta_billhook_item_04" text="Vlandian Sergeant War Bill"/>
@@ -79,7 +79,7 @@
     <string id="ta_dane_axe_handle_03" text="Combat Ash Shaft with Leather Grip Wrap"/>
     <string id="ta_dane_axe_pommel_01" text="Conical Iron Butt-Spike"/>
     <string id="ta_dane_axe_pommel_02" text="Reinforced Flat Iron Butt-Cap"/>
-    <string id="ta_dane_axe_item_01" text="Northern Reaper"/>
+    <string id="ta_dane_axe_item_01" text="Reaper"/>
     <string id="ta_dane_axe_item_02" text="Northman Ash Broadaxe"/>
     <string id="ta_dane_axe_item_03" text="Shieldwall Skirmisher Dane Axe"/>
     <string id="ta_dane_axe_item_04" text="Raider Wrapped Dane Axe"/>
@@ -115,7 +115,7 @@
     <string id="ta_falchion_handle_03" text="Riveted Messer Scale Grip"/>
     <string id="ta_falchion_pommel_01" text="Chamfered Wheel Disc Pommel"/>
     <string id="ta_falchion_pommel_02" text="Faceted Fishtail Beak Pommel"/>
-    <string id="ta_falchion_item_01" text="Butcher Edge"/>
+    <string id="ta_falchion_item_01" text="Butcher"/>
     <string id="ta_falchion_item_02" text="Highland Skirmisher's Cleaver"/>
     <string id="ta_falchion_item_03" text="Vlandian Crossbowman's Sidearm Falchion"/>
     <string id="ta_falchion_item_04" text="Conyers Man-at-Arms Falchion"/>
@@ -149,7 +149,7 @@
     <string id="ta_flanged_mace_handle_03" text="Twisted Fluted Steel Mace Shaft"/>
     <string id="ta_flanged_mace_pommel_01" text="Faceted Pear Pommel with Lanyard Ring"/>
     <string id="ta_flanged_mace_pommel_02" text="Conical Spiked Mace Pommel"/>
-    <string id="ta_flanged_mace_item_01" text="Thunder Flange"/>
+    <string id="ta_flanged_mace_item_01" text="Thunderhead"/>
     <string id="ta_flanged_mace_item_02" text="Legionary Breacher's Spiked Mace"/>
     <string id="ta_flanged_mace_item_03" text="Imperial Officer's Compact Mace"/>
     <string id="ta_flanged_mace_item_04" text="Cataphract's Heavy Iron Mace"/>
@@ -182,7 +182,7 @@
     <string id="ta_glaive_handle_03" text="Combat Glaive Shaft with Leather Grips"/>
     <string id="ta_glaive_pommel_01" text="Conical Iron Glaive Butt-Spike"/>
     <string id="ta_glaive_pommel_02" text="Faceted Steel Glaive Butt-Socket"/>
-    <string id="ta_glaive_item_01" text="Cleavewind"/>
+    <string id="ta_glaive_item_01" text="Reaver"/>
     <string id="ta_glaive_item_02" text="Highland War Cleaver Glaive"/>
     <string id="ta_glaive_item_03" text="Breach-Knife Polearm"/>
     <string id="ta_glaive_item_04" text="Battanian Vanguard Cleaver Glaive"/>
@@ -248,7 +248,7 @@
     <string id="ta_halberd_handle_03" text="Reinforced Leather-Gripped Halberd Shaft"/>
     <string id="ta_halberd_pommel_01" text="Conical Iron Halberd Butt-Spike"/>
     <string id="ta_halberd_pommel_02" text="Heavy Faceted Steel Butt-Cap"/>
-    <string id="ta_halberd_item_01" text="Bastion Warden"/>
+    <string id="ta_halberd_item_01" text="Bastion"/>
     <string id="ta_halberd_item_02" text="Vlandian Town Watch Halberd"/>
     <string id="ta_halberd_item_03" text="Long-Shafted Alpine Pike-Halberd"/>
     <string id="ta_halberd_item_04" text="Northern Garrison Slanted Halberd"/>

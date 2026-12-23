@@ -251,7 +251,7 @@
   "items": [
     {
       "id": "ta_glaive_item_01",
-      "name_en": "Cleavewind",
+      "name_en": "Reaver",
       "name_ru": "Рассекатель",
       "crafting_template": "TwoHandedPolearm",
       "culture": "Culture.vlandia",

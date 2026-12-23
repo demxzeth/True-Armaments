@@ -244,7 +244,7 @@
   "items": [
     {
       "id": "ta_bardiche_item_01",
-      "name_en": "Druzhina Bardiche",
+      "name_en": "Druzhinnik",
       "name_ru": "Дружинник",
       "crafting_template": "TwoHandedAxe",
       "culture": "Culture.sturgia",

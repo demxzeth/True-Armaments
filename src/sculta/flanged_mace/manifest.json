@@ -270,8 +270,8 @@
   "items": [
     {
       "id": "ta_flanged_mace_item_01",
-      "name_en": "Thunder Flange",
-      "name_ru": "Шестопёр Грома",
+      "name_en": "Thunderhead",
+      "name_ru": "Громобой",
       "crafting_template": "Mace",
       "culture": "Culture.empire",
       "modifier_group": "mace",

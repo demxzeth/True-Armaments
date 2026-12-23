@@ -46,7 +46,7 @@
     <string id="ta_billhook_handle_03" text="Гвардейское древко с кожаным хватом и железными кольцами"/>
     <string id="ta_billhook_pommel_01" text="Конусный железный подток"/>
     <string id="ta_billhook_pommel_02" text="Плоская оковка-стакан древка"/>
-    <string id="ta_billhook_item_01" text="Крюк Всадника"/>
+    <string id="ta_billhook_item_01" text="Багор"/>
     <string id="ta_billhook_item_02" text="Йоменский билл с подтоком"/>
     <string id="ta_billhook_item_03" text="Вландский пехотный билл"/>
     <string id="ta_billhook_item_04" text="Боевой билл вландского сержанта"/>
@@ -79,7 +79,7 @@
     <string id="ta_dane_axe_handle_03" text="Боевое ясеневое древко с кожаной обмоткой"/>
     <string id="ta_dane_axe_pommel_01" text="Конусный железный подток"/>
     <string id="ta_dane_axe_pommel_02" text="Плоский усиленный железный стакан"/>
-    <string id="ta_dane_axe_item_01" text="Северный Жнец"/>
+    <string id="ta_dane_axe_item_01" text="Жнец"/>
     <string id="ta_dane_axe_item_02" text="Северный ясеневый бродэкс"/>
     <string id="ta_dane_axe_item_03" text="Датский топор стены щитов"/>
     <string id="ta_dane_axe_item_04" text="Налётчицкий датский топор с обмоткой"/>
@@ -149,7 +149,7 @@
     <string id="ta_flanged_mace_handle_03" text="Витая профилированная стальная рукоять"/>
     <string id="ta_flanged_mace_pommel_01" text="Грушевидное гранёное навершие с кольцом"/>
     <string id="ta_flanged_mace_pommel_02" text="Конусное навершие с шипом"/>
-    <string id="ta_flanged_mace_item_01" text="Шестопёр Грома"/>
+    <string id="ta_flanged_mace_item_01" text="Громобой"/>
     <string id="ta_flanged_mace_item_02" text="Легионерский штурмовой пернач с шипом"/>
     <string id="ta_flanged_mace_item_03" text="Офицерская компактная булава Империи"/>
     <string id="ta_flanged_mace_item_04" text="Тяжёлый железный пернач катафрактария"/>
@@ -248,7 +248,7 @@
     <string id="ta_halberd_handle_03" text="Усиленное древко алебарды с кожаным хватом и кольцами"/>
     <string id="ta_halberd_pommel_01" text="Конусный подток алебарды с шипом"/>
     <string id="ta_halberd_pommel_02" text="Массивный гранёный стакан-подток"/>
-    <string id="ta_halberd_item_01" text="Страж Бастиона"/>
+    <string id="ta_halberd_item_01" text="Бастион"/>
     <string id="ta_halberd_item_02" text="Вландийская городовая алебарда"/>
     <string id="ta_halberd_item_03" text="Длинная альпийская боевая алебарда"/>
     <string id="ta_halberd_item_04" text="Северная гарнизонная косая алебарда"/>

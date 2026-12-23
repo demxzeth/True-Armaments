@@ -175,11 +175,11 @@ def main():
     with open(os.path.join(MODULE_DATA, "ta_items.xml"), "w", encoding="utf-8") as f:
         f.write(pretty_xml(items_root))
 
-    # Write crafting_templates.xslt
+    # Write crafting_templates.xslt (exact Bannerlord 1.5.7 / NavalDLC format)
     xslt_lines = [
         '<?xml version="1.0" encoding="utf-8"?>',
-        '<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">',
-        '  <xsl:output method="xml" indent="yes" encoding="utf-8" />',
+        '<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="">',
+        '  <xsl:output omit-xml-declaration="no" indent="yes" />',
         '  <xsl:template match="@*|node()">',
         '    <xsl:copy>',
         '      <xsl:apply-templates select="@*|node()" />',
@@ -191,11 +191,12 @@ def main():
         for pid in pids:
             if pid not in seen:
                 seen.append(pid)
-        xslt_lines.append(f'  <xsl:template match="CraftingTemplate[@id=\'{tpl_id}\']/UsablePieces">')
+        xslt_lines.append(f'  <xsl:template match="/CraftingTemplates[1]/CraftingTemplate[@id=\'{tpl_id}\']/UsablePieces[1]">')
         xslt_lines.append('    <xsl:copy>')
-        xslt_lines.append('      <xsl:apply-templates select="@*|node()" />')
+        xslt_lines.append('      <xsl:copy-of select="@*" />')
+        xslt_lines.append('      <xsl:apply-templates select="node()" />')
         for pid in seen:
-            xslt_lines.append(f'      <UsablePiece piece_id="{pid}" />')
+            xslt_lines.append(f'      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">{pid}</xsl:attribute></xsl:element>')
         xslt_lines.append('    </xsl:copy>')
         xslt_lines.append('  </xsl:template>')
     xslt_lines.append('</xsl:stylesheet>')
