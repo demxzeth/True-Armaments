@@ -150,16 +150,22 @@ def main():
         for it in data.get("items", []):
             iid = it["id"]
             tpl = it.get("crafting_template", default_tpl)
-            is_merch = bool(it.get("is_merchandise", iid in CURATED_MERCHANT_IDS))
-            if is_merch:
-                merchant_items += 1
+            # Always register pieces into every template they belong to (keeps all 130 smithing pieces available)
+            for ptype, pid in it.get("pieces", {}).items():
+                template_pieces.setdefault(tpl, []).append(pid)
+
+            # Only emit curated flagship items (is_merchandise=true in manifest) into ta_items.xml
+            if not it.get("is_merchandise", False):
+                continue
+
+            merchant_items += 1
             ie = ET.SubElement(items_root, "CraftedItem", {
                 "id": iid,
                 "name": f"{{={iid}}}{it['name_en']}",
                 "crafting_template": tpl,
                 "culture": it.get("culture", "Culture.empire"),
                 "modifier_group": it.get("modifier_group", "sword"),
-                "is_merchandise": "true" if is_merch else "false",
+                "is_merchandise": "true",
             })
             pes = ET.SubElement(ie, "Pieces")
             for ptype, pid in it.get("pieces", {}).items():
@@ -168,7 +174,6 @@ def main():
                     "Type": ptype,
                     "scale_factor": str(it.get("scale_factor", 100)),
                 })
-                template_pieces.setdefault(tpl, []).append(pid)
             en_strings.append((iid, it["name_en"]))
             ru_strings.append((iid, it.get("name_ru", it["name_en"])))
             total_items += 1
