@@ -163,6 +163,7 @@ def main():
                     "Type": ptype,
                     "scale_factor": str(it.get("scale_factor", 100)),
                 })
+                template_pieces.setdefault(tpl, []).append(pid)
             en_strings.append((iid, it["name_en"]))
             ru_strings.append((iid, it.get("name_ru", it["name_en"])))
             total_items += 1

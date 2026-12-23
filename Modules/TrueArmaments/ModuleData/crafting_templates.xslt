@@ -97,6 +97,20 @@
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_dane_axe_pommel_02</xsl:attribute></xsl:element>
     </xsl:copy>
   </xsl:template>
+  <xsl:template match="/CraftingTemplates[1]/CraftingTemplate[@id='TwoHandedMace']/UsablePieces[1]">
+    <xsl:copy>
+      <xsl:copy-of select="@*" />
+      <xsl:apply-templates select="node()" />
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_blade_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_handle_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_pommel_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_pommel_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_blade_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_blade_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_handle_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_blade_04</xsl:attribute></xsl:element>
+    </xsl:copy>
+  </xsl:template>
   <xsl:template match="/CraftingTemplates[1]/CraftingTemplate[@id='TwoHandedPolearm']/UsablePieces[1]">
     <xsl:copy>
       <xsl:copy-of select="@*" />
