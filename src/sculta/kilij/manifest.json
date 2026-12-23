@@ -396,7 +396,7 @@
     {
       "id": "ta_kilij_item_05",
       "name_en": "Curved Saber",
-      "name_ru": "Кривая сабля",
+      "name_ru": "Изогнутая сабля",
       "crafting_template": "OneHandedSword",
       "culture": "Culture.aserai",
       "modifier_group": "sword",
