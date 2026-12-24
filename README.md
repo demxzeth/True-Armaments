@@ -3,7 +3,7 @@
 <h1><i>True Armaments</i></h1>
 
 <p>
-  <img src="https://img.shields.io/badge/Version-1.0.0-d4af37?style=for-the-badge" alt="Version 1.0.0" />
+  <img src="https://img.shields.io/badge/Version-1.0.1-d4af37?style=for-the-badge" alt="Version 1.0.1" />
   <img src="https://img.shields.io/badge/Bannerlord-v1.5.7+-8b6914?style=for-the-badge" alt="Bannerlord v1.5.7+" />
   <img src="https://img.shields.io/badge/Combinations-510+-4a5568?style=for-the-badge" alt="510+ Combinations" />
   <img src="https://img.shields.io/badge/Localization-EN%20%7C%20RU-2d3748?style=for-the-badge" alt="EN | RU" />
