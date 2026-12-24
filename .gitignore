@@ -12,13 +12,18 @@ __pycache__/
 .venv/
 venv/
 
-# Build / Temp / Previews
+# Build / Temp / Previews / Local dev tooling & docs
 build/
 dist/
 tmp/
 previews/
 pics/
-docs/1.txt
+tools/
+docs/
+references/
+src/
+*.md
+!README.md
 *.tmp
 *.log
 *.bak

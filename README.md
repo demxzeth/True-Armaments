@@ -12,7 +12,7 @@
 
 <br />
 
-<img src="docs/true_armaments_showcase.gif" alt="True Armaments — 13 Flagship Weapons 360° Showcase" width="800" />
+<img src="https://staticdelivery.nexusmods.com/mods/3174/images/15880/15880-1798065776-994487816.gif" alt="True Armaments — 13 Flagship Weapons 360° Showcase" width="800" />
 
 <br /><br />
 
@@ -35,7 +35,7 @@
 
 <div align="center">
   <br />
-  <img src="docs/true_armaments_modularity.gif" alt="True Armaments — Modular Smithy Customization Showcase" width="800" />
+  <img src="https://staticdelivery.nexusmods.com/mods/3174/images/15880/15880-1798066415-778535871.gif" alt="True Armaments — Modular Smithy Customization Showcase" width="800" />
 </div>
 
 ---
@@ -139,9 +139,6 @@ True-Armaments/
 │   │   ├── weapon_descriptions.xslt # WeaponDescription AvailablePieces registration
 │   │   └── Languages/               # English & Russian localization XMLs
 │   └── SceneObj/ta_weapon_showcase/ # Modding Kit showcase inspection scene
-├── src/sculta/                      # Parametric 3D weapon source scripts & manifests
-├── tools/                           # Asset pipeline, XML generators & promo renderers
-├── docs/                            # Showcase GIFs & Nexus Mods description
 ├── LICENSE                          # MIT License
 └── README.md
 ```
