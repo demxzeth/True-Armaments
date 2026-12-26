@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Polski" />
+  </tags>
+  <strings>
+    <string id="ta_ahlspiess_blade_01" text="Klasyczny wiedeński grot ahlspiessa z rondlem" />
+    <string id="ta_ahlspiess_blade_02" text="Gotycki igłowy grot ahlspiessa z żłobkowanym rondlem" />
+    <string id="ta_ahlspiess_blade_03" text="Szwajcarski romboidalny grot ahlspiessa z hakiem" />
+    <string id="ta_ahlspiess_blade_04" text="Przebijający grot ahlspiessa z Grazu ze stożkową tarczką" />
+    <string id="ta_ahlspiess_handle_01" text="Ośmiokątne jesionowe drzewce ahlspiessa z wąsami" />
+    <string id="ta_ahlspiess_handle_02" text="Spiralne drzewce ahlspiessa z ciemnego dębu" />
+    <string id="ta_ahlspiess_handle_03" text="Długie drzewce ahlspiessa okute żelaznymi obręczami" />
+    <string id="ta_ahlspiess_pommel_01" text="Fasetowany stożkowy tok z kolcem" />
+    <string id="ta_ahlspiess_pommel_02" text="Ciężki tok-przeciwwaga z brązowym obrzeżem" />
+    <string id="ta_ahlspiess_item_01" text="Przebijak" />
+    <string id="ta_ahlspiess_item_07" text="Ahlspiess" />
+    <string id="ta_bardiche_blade_01" text="Półksiężycowate strzeleckie żeleźce berdysza" />
+    <string id="ta_bardiche_blade_02" text="Ciężkie ażurowe strzeleckie żeleźce berdysza" />
+    <string id="ta_bardiche_blade_03" text="Krótkie pograniczne żeleźce berdysza" />
+    <string id="ta_bardiche_blade_04" text="Szerokie północne fasetowane żeleźce berdysza" />
+    <string id="ta_bardiche_handle_01" text="Proste jesionowe drzewce berdysza" />
+    <string id="ta_bardiche_handle_02" text="Wygięte strzeleckie drzewce owinięte skórą" />
+    <string id="ta_bardiche_handle_03" text="Drzewce z ciemnego dębu okute żelaznymi obręczami" />
+    <string id="ta_bardiche_pommel_01" text="Stożkowy żelazny tok z kolcem" />
+    <string id="ta_bardiche_pommel_02" text="Fasetowany stalowy tok" />
+    <string id="ta_bardiche_item_01" text="Drużynnik" />
+    <string id="ta_bardiche_item_03" text="Berdysz północny" />
+    <string id="ta_billhook_blade_01" text="Klasyczne angielskie żeleźce billa" />
+    <string id="ta_billhook_blade_02" text="Włoskie gwardyjskie żeleźce runkona" />
+    <string id="ta_billhook_blade_03" text="Piechotne żeleźce billa-tasaka" />
+    <string id="ta_billhook_blade_04" text="Przeciwkawalerzystyczne żeleźce billa z podwójnym hakiem" />
+    <string id="ta_billhook_handle_01" text="Proste jesionowe drzewce billa" />
+    <string id="ta_billhook_handle_02" text="Wzmocnione drzewce billa z wąsami" />
+    <string id="ta_billhook_handle_03" text="Gwardyjskie drzewce owinięte skórą z żelaznymi pierścieniami" />
+    <string id="ta_billhook_pommel_01" text="Stożkowy żelazny tok z kolcem" />
+    <string id="ta_billhook_pommel_02" text="Płaskie żelazne okucie dolne drzewca" />
+    <string id="ta_billhook_item_01" text="Bosak" />
+    <string id="ta_billhook_item_07" text="Bill bojowy" />
+    <string id="ta_braquemart_blade_01" text="Głownia katzbalgera lancknechtów z podwójnym zbroczem" />
+    <string id="ta_braquemart_blade_02" text="Szeroka głownia cinquedea-braquemarta o sztychu włóczniowym" />
+    <string id="ta_braquemart_blade_03" text="Jednosieczna głownia braquemarta ze ściętym sztychem" />
+    <string id="ta_braquemart_blade_04" text="Ciężka długa sześciokątna głownia katzbalgera" />
+    <string id="ta_braquemart_guard_01" text="Skręcany ósemkowy jelec katzbalgera" />
+    <string id="ta_braquemart_guard_02" text="Otwarty esowaty jelec braquemarta z żołędziami" />
+    <string id="ta_braquemart_guard_03" text="Oficerski ósemkowy jelec z ażurowymi tarczkami" />
+    <string id="ta_braquemart_handle_01" text="Żłobkowana rękojeść katzbalgera z ciemnego dębu" />
+    <string id="ta_braquemart_handle_02" text="Taliowana karbowana skórzana rękojeść braquemarta" />
+    <string id="ta_braquemart_handle_03" text="Spiralna jesionowa rękojeść lancknechta" />
+    <string id="ta_braquemart_pommel_01" text="Rozszerzana wachlarzowa głowica katzbalgera" />
+    <string id="ta_braquemart_pommel_02" text="Trójpłatkowa głowica koronowa inkrustowana brązem" />
+    <string id="ta_braquemart_item_01" text="Zabijaka" />
+    <string id="ta_braquemart_item_02" text="Braquemart" />
+    <string id="ta_chekan_blade_01" text="Żeleźce polskiego nadziaka o kruczym dziobie" />
+    <string id="ta_chekan_blade_02" text="Proste moskiewskie żeleźce czekana" />
+    <string id="ta_chekan_blade_03" text="Wschodnie żeleźce klewca z górnym kolcem" />
+    <string id="ta_chekan_blade_04" text="Ciężkie żeleźce czekana-toporka z kruczym dziobem" />
+    <string id="ta_chekan_handle_01" text="Jesionowe trzonisko czekana z wąsami" />
+    <string id="ta_chekan_handle_02" text="Całostalowy fasetowany trzon husarski" />
+    <string id="ta_chekan_handle_03" text="Trzon czekana z ciemnego dębu okuty brązem" />
+    <string id="ta_chekan_pommel_01" text="Stożkowy tok z kółkiem na temblak" />
+    <string id="ta_chekan_pommel_02" text="Fasetowana brązowa głowica-przeciwwaga" />
+    <string id="ta_chekan_item_01" text="Nadziak" />
+    <string id="ta_chekan_item_02" text="Czekan bojowy" />
+    <string id="ta_dane_axe_blade_01" text="Klasyczne żeleźce topora duńskiego typu M Petersena" />
+    <string id="ta_dane_axe_blade_02" text="Wąskie przeciwpancerne żeleźce topora duńskiego" />
+    <string id="ta_dane_axe_blade_03" text="Szerokie brodate żeleźce topora" />
+    <string id="ta_dane_axe_blade_04" text="Zdobione rogate żeleźce topora huskarlów" />
+    <string id="ta_dane_axe_handle_01" text="Długie jesionowe drzewce topora duńskiego" />
+    <string id="ta_dane_axe_handle_02" text="Fasetowane dębowe drzewce z żelaznymi wąsami" />
+    <string id="ta_dane_axe_handle_03" text="Bojowe jesionowe drzewce ze skórzanym oplotem" />
+    <string id="ta_dane_axe_pommel_01" text="Stożkowy żelazny tok z kolcem" />
+    <string id="ta_dane_axe_pommel_02" text="Wzmocniony płaski żelazny tok" />
+    <string id="ta_dane_axe_item_01" text="Żniwiarz" />
+    <string id="ta_dane_axe_item_07" text="Topór duński" />
+    <string id="ta_estoc_blade_01" text="Czworograniasta wklęsłoszlifowana głownia estoka" />
+    <string id="ta_estoc_blade_02" text="Burgundzka głownia estoka z ricasso do półmiecza" />
+    <string id="ta_estoc_blade_03" text="Trójgraniasta turniejowa głownia stocco ze zbroczem" />
+    <string id="ta_estoc_blade_04" text="Ciężka przeciwpancerna głownia koncerza-estoka" />
+    <string id="ta_estoc_guard_01" text="Krzyżowy jelec estoka z pierścieniem bocznym" />
+    <string id="ta_estoc_guard_02" text="Wygięty rycerski jelec estoka z podwójnym pierścieniem" />
+    <string id="ta_estoc_guard_03" text="Esowaty jelec estoka z tarczką-rondlem" />
+    <string id="ta_estoc_handle_01" text="Taliowana skórzana dwuręczna rękojeść estoka" />
+    <string id="ta_estoc_handle_02" text="Spiralnie żłobkowana rękojeść estoka z brązowymi skuwkami" />
+    <string id="ta_estoc_handle_03" text="Ośmiokątna rękojeść z ciemnego dębu z żelaznymi obręczami" />
+    <string id="ta_estoc_pommel_01" text="Fasetowana gruszkowata głowica estoka" />
+    <string id="ta_estoc_pommel_02" text="Gotycka głowica-przeciwwaga typu rybi ogon" />
+    <string id="ta_estoc_item_01" text="Igła" />
+    <string id="ta_estoc_item_07" text="Estok" />
+    <string id="ta_extra_guard_01" text="Gotycki jelec krzyżowy z podwójnym pierścieniem" />
+    <string id="ta_extra_guard_02" text="Wygięty jelec kabłąkowy typu D" />
+    <string id="ta_extra_guard_03" text="Skręcany rogatkowy jelec krzyżowy" />
+    <string id="ta_extra_guard_04" text="Długi wschodni jelec z opadającymi ramionami" />
+    <string id="ta_extra_guard_05" text="Stepowy żebrowany jelec tarczkowy" />
+    <string id="ta_extra_guard_06" text="Jelec z podwójną tarczką muszlową" />
+    <string id="ta_extra_guard_07" text="Tarczka-rondel do broni drzewcowej" />
+    <string id="ta_extra_guard_08" text="Kołnierz z wąsami do broni drzewcowej" />
+    <string id="ta_extra_handle_01" text="Rękojeść rombowa owinięta sznurem" />
+    <string id="ta_extra_handle_02" text="Wschodnia rękojeść pistoletowa" />
+    <string id="ta_extra_handle_03" text="Całostalowa żłobkowana rękojeść" />
+    <string id="ta_extra_handle_04" text="Rycerska rękojeść z podwójnym pierścieniem" />
+    <string id="ta_extra_handle_05" text="Długa okuta rękojeść miecza dwuręcznego" />
+    <string id="ta_extra_handle_06" text="Trzon buzdygana okuty żelaznymi listwami" />
+    <string id="ta_extra_handle_07" text="Drzewce broni drzewcowej z długimi wąsami" />
+    <string id="ta_extra_handle_08" text="Ciężkie okute drzewce bojowe" />
+    <string id="ta_extra_pommel_01" text="Skręcana gotycka głowica gruszkowata" />
+    <string id="ta_extra_pommel_02" text="Wklęsła głowica tarczowa" />
+    <string id="ta_extra_pommel_03" text="Zagięta szablowa głowica o ptasim dziobie" />
+    <string id="ta_extra_pommel_04" text="Trójpłatkowa głowica z kółkiem na temblak" />
+    <string id="ta_extra_pommel_05" text="Żebrowany tok z kolcem do broni drzewcowej" />
+    <string id="ta_extra_pommel_06" text="Ciężki tok-przeciwwaga do broni drzewcowej" />
+    <string id="ta_falchion_blade_01" text="Tasakowa głownia falchiona typu Conyers" />
+    <string id="ta_falchion_blade_02" text="Głownia falchiona typu Thorpe ze ściętym grzbietem" />
+    <string id="ta_falchion_blade_03" text="Ciężka głownia falchiona bojowego ze zbroczem" />
+    <string id="ta_falchion_blade_04" text="Wenecka ząbkowana głownia tasaka-falchiona" />
+    <string id="ta_falchion_guard_01" text="Kuty prosty jelec falchiona" />
+    <string id="ta_falchion_guard_02" text="Esowaty gotycki jelec z trójliśćmi" />
+    <string id="ta_falchion_guard_03" text="Wenecki jelec kabłąkowy z tarczką muszlową" />
+    <string id="ta_falchion_handle_01" text="Toczona baryłkowata jesionowa rękojeść falchiona" />
+    <string id="ta_falchion_handle_02" text="Karbowana skórzana rękojeść owinięta sznurem" />
+    <string id="ta_falchion_handle_03" text="Nitowana okładzinowa rękojeść tasaka" />
+    <string id="ta_falchion_pommel_01" text="Fazowana kołowa głowica tarczowa" />
+    <string id="ta_falchion_pommel_02" text="Fasetowana dziobasta głowica typu rybi ogon" />
+    <string id="ta_falchion_item_01" text="Rzeźnik" />
+    <string id="ta_falchion_item_07" text="Falchion bojowy" />
+    <string id="ta_flanged_mace_blade_01" text="Sześciopióra gotycka głowica buzdygana" />
+    <string id="ta_flanged_mace_blade_02" text="Siedmiopióra przeciwpancerna głowica buzdygana" />
+    <string id="ta_flanged_mace_blade_03" text="Ośmiopióra wschodnia głowica buzdygana" />
+    <string id="ta_flanged_mace_blade_04" text="Zwarta ciężka głowica o grubych piórach" />
+    <string id="ta_flanged_mace_blade_05" text="Elitarna gotycka głowica z ażurowymi piórami" />
+    <string id="ta_flanged_mace_handle_01" text="Fasetowany stalowy trzon buzdygana ze skórzanym uchwytem" />
+    <string id="ta_flanged_mace_handle_02" text="Jesionowy trzon buzdygana z obręczami i wąsami" />
+    <string id="ta_flanged_mace_handle_03" text="Skręcany żłobkowany stalowy trzon buzdygana" />
+    <string id="ta_flanged_mace_pommel_01" text="Fasetowana głowica gruszkowata z kółkiem na temblak" />
+    <string id="ta_flanged_mace_pommel_02" text="Stożkowa głowica buzdygana z kolcem" />
+    <string id="ta_flanged_mace_item_01" text="Gromobij" />
+    <string id="ta_flanged_mace_item_06" text="Buzdygan" />
+    <string id="ta_glaive_blade_01" text="Włoska zakrzywiona głownia glewii" />
+    <string id="ta_glaive_blade_02" text="Wąska przeciwpancerna głownia glewii" />
+    <string id="ta_glaive_blade_03" text="Szeroka sieczna głownia glewii" />
+    <string id="ta_glaive_blade_04" text="Wenecka gwardyjska głownia glewii" />
+    <string id="ta_glaive_handle_01" text="Jesionowe drzewce glewii z wąsami" />
+    <string id="ta_glaive_handle_02" text="Wzmocnione dębowe drzewce glewii z pierścieniami" />
+    <string id="ta_glaive_handle_03" text="Bojowe drzewce glewii ze skórzanymi uchwytami" />
+    <string id="ta_glaive_pommel_01" text="Stożkowy żelazny tok glewii z kolcem" />
+    <string id="ta_glaive_pommel_02" text="Fasetowany stalowy tok glewii" />
+    <string id="ta_glaive_item_01" text="Rozpruwacz" />
+    <string id="ta_glaive_item_07" text="Glewia gwardyjska" />
+    <string id="ta_godendag_blade_01" text="Okuta głowica goedendaga spod Courtrai" />
+    <string id="ta_godendag_blade_02" text="Żebrowana głowica goedendaga z wąsami" />
+    <string id="ta_godendag_blade_03" text="Burgundzka głowica plançon à picot" />
+    <string id="ta_godendag_blade_04" text="Ciężka cechowa głowica goedendaga z koroną" />
+    <string id="ta_godendag_handle_01" text="Klasyczne zbieżne jesionowe drzewce goedendaga" />
+    <string id="ta_godendag_handle_02" text="Ośmiokątne drzewce goedendaga z ciemnego dębu i skóry" />
+    <string id="ta_godendag_handle_03" text="Cechowe drzewce goedendaga okute żelaznymi pasami" />
+    <string id="ta_godendag_pommel_01" text="Kute żelazne okucie dolne" />
+    <string id="ta_godendag_pommel_02" text="Fasetowany tok z kolcem i brązowym kołnierzem" />
+    <string id="ta_godendag_item_06" text="Brugia" />
+    <string id="ta_godendag_item_07" text="Goedendag" />
+    <string id="ta_grossmesser_blade_01" text="Głownia kriegsmessera lancknechtów ze ściętym sztychem" />
+    <string id="ta_grossmesser_blade_02" text="Cesarska głownia kriegsmessera z podwójnym zbroczem" />
+    <string id="ta_grossmesser_blade_03" text="Ciężka piechotna głownia tasaka grossmessera" />
+    <string id="ta_grossmesser_blade_04" text="Prosta czeska głownia langmessera" />
+    <string id="ta_grossmesser_guard_01" text="Prosty jelec tasaka z muszlowym naglem" />
+    <string id="ta_grossmesser_guard_02" text="Esowaty jelec lancknechta z pierścieniem i naglem" />
+    <string id="ta_grossmesser_guard_03" text="Wygięty ku przodowi jelec tasaka z osłoną muszlową" />
+    <string id="ta_grossmesser_handle_01" text="Nitowana rękojeść nożowa z ciemnego dębu" />
+    <string id="ta_grossmesser_handle_02" text="Wygięta rękojeść ze stalowym trzpieniem owinięta skórą" />
+    <string id="ta_grossmesser_handle_03" text="Rowkowana jesionowa rękojeść tasaka na pięciu nitach" />
+    <string id="ta_grossmesser_pommel_01" text="Asymetryczna dziobasta głowica-kapturek tasaka" />
+    <string id="ta_grossmesser_pommel_02" text="Rozszerzana stalowa głowica typu rybi ogon" />
+    <string id="ta_grossmesser_item_01" text="Lancknecht" />
+    <string id="ta_grossmesser_item_02" text="Grossmesser" />
+    <string id="ta_guisarme_blade_01" text="Klasyczne hakowe żeleźce gizarmy" />
+    <string id="ta_guisarme_blade_02" text="Wydłużone żeleźce gizarmy z podwójnym hakiem" />
+    <string id="ta_guisarme_blade_03" text="Szerokie przeciwkawalerzystyczne żeleźce gizarmy" />
+    <string id="ta_guisarme_blade_04" text="Lekkie piechotne żeleźce gizarmy" />
+    <string id="ta_guisarme_handle_01" text="Olejowane jesionowe drzewce gizarmy" />
+    <string id="ta_guisarme_handle_02" text="Ośmiokątne dębowe drzewce gizarmy z wąsami" />
+    <string id="ta_guisarme_handle_03" text="Drzewce gizarmy owinięte skórą z obręczami" />
+    <string id="ta_guisarme_pommel_01" text="Stożkowy żelazny tok z kolcem" />
+    <string id="ta_guisarme_pommel_02" text="Fasetowany ośmiokątny tok" />
+    <string id="ta_guisarme_item_01" text="Kościołom" />
+    <string id="ta_guisarme_item_07" text="Gizarma" />
+    <string id="ta_halberd_blade_01" text="Wczesne szwajcarskie skośne żeleźce halabardy" />
+    <string id="ta_halberd_blade_02" text="Rozwinięte niemieckie żeleźce halabardy z długim grotem" />
+    <string id="ta_halberd_blade_03" text="Szerokie półksiężycowate gwardyjskie żeleźce halabardy" />
+    <string id="ta_halberd_blade_04" text="Ciężkie przeciwpancerne żeleźce halabardy" />
+    <string id="ta_halberd_handle_01" text="Fasetowane jesionowe drzewce halabardy z długimi wąsami" />
+    <string id="ta_halberd_handle_02" text="Nitowane drzewce halabardy z ciemnego dębu" />
+    <string id="ta_halberd_handle_03" text="Wzmocnione drzewce halabardy ze skórzanym uchwytem" />
+    <string id="ta_halberd_pommel_01" text="Stożkowy żelazny tok halabardy z kolcem" />
+    <string id="ta_halberd_pommel_02" text="Ciężki fasetowany stalowy tok" />
+    <string id="ta_halberd_item_01" text="Bastion" />
+    <string id="ta_halberd_item_07" text="Halabarda piechoty" />
+    <string id="ta_kilij_blade_01" text="Klasyczna osmańska głownia kilica" />
+    <string id="ta_kilij_blade_02" text="Wczesna zakrzywiona głownia kilica" />
+    <string id="ta_kilij_blade_03" text="Mocno zakrzywiona bułatowa głownia kilica" />
+    <string id="ta_kilij_blade_04" text="Ciężka kawaleryjska głownia kilica z szerokim piórem" />
+    <string id="ta_kilij_guard_01" text="Klasyczny romboidalny jelec kilica" />
+    <string id="ta_kilij_guard_02" text="Krótki jelec kilica z guzowatymi końcami" />
+    <string id="ta_kilij_guard_03" text="Zdobiony jelec kilica z długimi wąsami" />
+    <string id="ta_kilij_handle_01" text="Klasyczna rogowa pistoletowa rękojeść kilica" />
+    <string id="ta_kilij_handle_02" text="Szlachecka rękojeść kilica z wcięciami na palce" />
+    <string id="ta_kilij_handle_03" text="Kawaleryjska karbowana skórzana rękojeść kilica" />
+    <string id="ta_kilij_pommel_01" text="Nitowany kapturek kilica z oczkiem na temblak" />
+    <string id="ta_kilij_pommel_02" text="Fasetowany osmański kapturek głowicy" />
+    <string id="ta_kilij_item_01" text="Kilic" />
+    <string id="ta_kilij_item_05" text="Krzywa szabla" />
+    <string id="ta_morningstar_blade_01" text="Kulista kolczasta głowica morgenszterna" />
+    <string id="ta_morningstar_blade_02" text="Gruszkowata okuta żelazem głowica morgenszterna" />
+    <string id="ta_morningstar_blade_03" text="Walcowata okuta głowica kropidła bojowego" />
+    <string id="ta_morningstar_blade_04" text="Fasetowana stalowa głowica gwiazdowa" />
+    <string id="ta_morningstar_handle_01" text="Jesionowy trzon morgenszterna z wąsami" />
+    <string id="ta_morningstar_handle_02" text="Skręcany stalowy trzon kawaleryjski z rondlem" />
+    <string id="ta_morningstar_handle_03" text="Ośmiokątny okuty trzon z ciemnego dębu" />
+    <string id="ta_morningstar_pommel_01" text="Kuta żelazna głowica z kółkiem na temblak" />
+    <string id="ta_morningstar_pommel_02" text="Fasetowana głowica cebulasta z brązowym kołnierzem" />
+    <string id="ta_morningstar_item_01" text="Jutrzenka" />
+    <string id="ta_morningstar_item_02" text="Morgensztern" />
+    <string id="ta_partisan_blade_01" text="Włoski bojowy grot partyzany skrzydlatej" />
+    <string id="ta_partisan_blade_02" text="Saksoński gwardyjski ażurowy grot partyzany" />
+    <string id="ta_partisan_blade_03" text="Ciężki ażurowy grot runki-partyzany" />
+    <string id="ta_partisan_item_01" text="Partyzana skrzydlata" />
+    <string id="ta_poleaxe_blade_01" text="Klasyczne rycerskie żeleźce polaksa" />
+    <string id="ta_poleaxe_blade_02" text="Przeciwpancerne żeleźce typu kruczy dziób" />
+    <string id="ta_poleaxe_blade_03" text="Ciężkie piechotne żeleźce polaksa" />
+    <string id="ta_poleaxe_blade_04" text="Elitarne gotyckie turniejowe żeleźce polaksa" />
+    <string id="ta_poleaxe_handle_01" text="Fasetowane jesionowe drzewce polaksa z wąsami" />
+    <string id="ta_poleaxe_handle_02" text="Dębowe drzewce polaksa z tarczką-rondlem" />
+    <string id="ta_poleaxe_handle_03" text="Wzmocnione drzewce polaksa ze stalowymi obręczami" />
+    <string id="ta_poleaxe_pommel_01" text="Fasetowany stożkowy tok z kolcem" />
+    <string id="ta_poleaxe_pommel_02" text="Ciężki stalowy tok z guzem" />
+    <string id="ta_poleaxe_item_01" text="Trebusz" />
+    <string id="ta_poleaxe_item_07" text="Polaks rycerski" />
+    <string id="ta_pulwar_blade_01" text="Kabulska głownia pulwara z podwójnym zbroczem" />
+    <string id="ta_pulwar_blade_02" text="Ciężka gwardyjska głownia z Kandaharu z piórem" />
+    <string id="ta_pulwar_blade_03" text="Mocno zakrzywiona chorasańska głownia pulwara z piórem" />
+    <string id="ta_pulwar_blade_04" text="Lekka górska głownia pulwara z potrójnym zbroczem" />
+    <string id="ta_pulwar_guard_01" text="Klasyczny jelec pulwara z opadającymi pąkami" />
+    <string id="ta_pulwar_guard_02" text="Królewski stalowy jelec pulwara z tulipanami" />
+    <string id="ta_pulwar_guard_03" text="Oficerski jelec pulwara z kabłąkiem" />
+    <string id="ta_pulwar_handle_01" text="Klasyczna wrzecionowata całożelazna rękojeść pulwara" />
+    <string id="ta_pulwar_handle_02" text="Fasetowana stalowa rękojeść pulwara okuta brązem" />
+    <string id="ta_pulwar_handle_03" text="Polowa rękojeść pulwara owinięta skórą" />
+    <string id="ta_pulwar_pommel_01" text="Klasyczna kopulasta kielichowa głowica pulwara" />
+    <string id="ta_pulwar_pommel_02" text="Żłobkowana lotosowa kielichowa głowica pulwara" />
+    <string id="ta_pulwar_item_01" text="Chajber" />
+    <string id="ta_pulwar_item_02" text="Pulwar" />
+    <string id="ta_schiavona_blade_01" text="Wenecka obusieczna głownia pałasza z podwójnym zbroczem" />
+    <string id="ta_schiavona_blade_02" text="Ciężka kawaleryjska głownia schiavony ze zbroczem" />
+    <string id="ta_schiavona_blade_03" text="Jednosieczna głownia pałaszowa schiavony" />
+    <string id="ta_schiavona_blade_04" text="Oficerska romboidalna głownia schiavony" />
+    <string id="ta_schiavona_guard_01" text="Wczesny wenecki kratowany kosz rękojeści" />
+    <string id="ta_schiavona_guard_02" text="Pełny wenecki rombowy kosz schiavony" />
+    <string id="ta_schiavona_guard_03" text="Paradny kosz rękojeści zdobiony brązem" />
+    <string id="ta_schiavona_handle_01" text="Spiralnie karbowana skórzana rękojeść schiavony" />
+    <string id="ta_schiavona_handle_02" text="Żłobkowana rękojeść schiavony z brązowymi skuwkami" />
+    <string id="ta_schiavona_handle_03" text="Fasetowana rękojeść schiavony z ciemnego dębu" />
+    <string id="ta_schiavona_pommel_01" text="Klasyczna brązowa głowica o kociej głowie" />
+    <string id="ta_schiavona_pommel_02" text="Fasetowana stalowa głowica o kociej głowie" />
+    <string id="ta_schiavona_item_01" text="Doża" />
+    <string id="ta_schiavona_item_02" text="Schiavona" />
+    <string id="ta_shamshir_blade_01" text="Klasyczna perska głownia szamszira" />
+    <string id="ta_shamshir_blade_02" text="Smukła długa kawaleryjska głownia szamszira" />
+    <string id="ta_shamshir_blade_03" text="Głownia szamszira z przygrzbietowym zbroczem" />
+    <string id="ta_shamshir_blade_04" text="Ciężka chorasańska bułatowa głownia szamszira" />
+    <string id="ta_shamshir_guard_01" text="Klasyczny smukły perski jelec krzyżowy" />
+    <string id="ta_shamshir_guard_02" text="Skrócony łezkowaty jelec szamszira" />
+    <string id="ta_shamshir_guard_03" text="Zdobiony wydłużony fasetowany jelec szamszira" />
+    <string id="ta_shamshir_handle_01" text="Klasyczna pistoletowa rękojeść szamszira z ciemnego rogu" />
+    <string id="ta_shamshir_handle_02" text="Kawaleryjska skórzana rękojeść szamszira" />
+    <string id="ta_shamshir_handle_03" text="Królewska fasetowana rękojeść szamszira z jasnego drewna" />
+    <string id="ta_shamshir_pommel_01" text="Nitowane metalowe okucie dzioba głowicy" />
+    <string id="ta_shamshir_pommel_02" text="Fasetowany perski kapturek głowicy" />
+    <string id="ta_shamshir_item_01" text="Zadzior" />
+    <string id="ta_shamshir_item_04" text="Szamszir" />
+    <string id="ta_warhammer_blade_01" text="Obuch młota typu kruczy dziób" />
+    <string id="ta_warhammer_blade_02" text="Obuch młota lucerneńskiego" />
+    <string id="ta_warhammer_blade_03" text="Zwarty rycerski obuch młota bojowego" />
+    <string id="ta_warhammer_blade_04" text="Ciężki gotycki obuch młota drzewcowego" />
+    <string id="ta_warhammer_handle_01" text="Jesionowy trzon młota bojowego z wąsami" />
+    <string id="ta_warhammer_handle_02" text="Krótki jeździecki trzon owinięty skórą" />
+    <string id="ta_warhammer_handle_03" text="Dwuręczne dębowe drzewce młota bojowego" />
+    <string id="ta_warhammer_pommel_01" text="Płaski stalowy tok z guzem" />
+    <string id="ta_warhammer_pommel_02" text="Stożkowy tok z kolcem" />
+    <string id="ta_warhammer_item_01" text="Pancernik" />
+    <string id="ta_warhammer_item_05" text="Młot bojowy" />
+    <string id="ta_warhammer_item_13" text="Dwuręczny młot bojowy" />
+    <string id="ta_yatagan_blade_01" text="Klasyczna esowata głownia jatagana janczarskiego" />
+    <string id="ta_yatagan_blade_02" text="Ciężka mocno wygięta bałkańska głownia jatagana" />
+    <string id="ta_yatagan_blade_03" text="Długa pałacowa głownia jatagana z podwójnym zbroczem" />
+    <string id="ta_yatagan_blade_04" text="Anatolijska głownia jatagana o prostym grzbiecie" />
+    <string id="ta_yatagan_guard_01" text="Osmańska skrzydlata nasada z brązu" />
+    <string id="ta_yatagan_guard_02" text="Kuta stalowa nasada kołnierzowa jatagana" />
+    <string id="ta_yatagan_guard_03" text="Bałkańska żebrowana nasada z półjelcem" />
+    <string id="ta_yatagan_handle_01" text="Klasyczna uszata rękojeść jatagana z ciemnego drewna" />
+    <string id="ta_yatagan_handle_02" text="Jesionowa rękojeść jatagana z brązowymi rozetkami" />
+    <string id="ta_yatagan_handle_03" text="Polowa janczarska rękojeść owinięta skórą" />
+    <string id="ta_yatagan_pommel_01" text="Zwarty uszaty uchwyt typu kulak" />
+    <string id="ta_yatagan_pommel_02" text="Duże skrzydlate uszy bałkańskiego jatagana" />
+    <string id="ta_yatagan_item_01" text="Janczar" />
+    <string id="ta_yatagan_item_02" text="Jatagan" />
+    <string id="ta_zweihander_blade_01" text="Prosta głownia miecza dwuręcznego lancknechtów" />
+    <string id="ta_zweihander_blade_02" text="Płomienista głownia miecza dwuręcznego flamberge" />
+    <string id="ta_zweihander_blade_03" text="Wydłużona głownia miecza dwuręcznego z podwójnym zbroczem" />
+    <string id="ta_zweihander_blade_04" text="Ciężka szeroka głownia schlachtschwerta" />
+    <string id="ta_zweihander_guard_01" text="Szeroki prosty jelec lancknechtów z pierścieniami" />
+    <string id="ta_zweihander_guard_02" text="Esowaty jelec miecza dwuręcznego z podwójnymi pierścieniami" />
+    <string id="ta_zweihander_guard_03" text="Ciężki żebrowany jelec miecza dwuręcznego z opadającymi ramionami" />
+    <string id="ta_zweihander_handle_01" text="Karbowana skórzana rękojeść lancknechta ze sznurem" />
+    <string id="ta_zweihander_handle_02" text="Cesarska wydłużona rękojeść wielopierścieniowa" />
+    <string id="ta_zweihander_handle_03" text="Ciężka bojowa rękojeść skórzana ze wzmocnieniem" />
+    <string id="ta_zweihander_pommel_01" text="Fasetowana gruszkowata głowica-przeciwwaga" />
+    <string id="ta_zweihander_pommel_02" text="Ciężka żebrowana kołowa głowica-przeciwwaga" />
+    <string id="ta_zweihander_item_01" text="Miecz dwuręczny" />
+    <string id="ta_zweihander_item_07" text="Flagowiec" />
+  </strings>
+</base>

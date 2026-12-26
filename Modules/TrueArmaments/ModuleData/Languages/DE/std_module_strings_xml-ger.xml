@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Deutsch" />
+  </tags>
+  <strings>
+    <string id="ta_ahlspiess_blade_01" text="Klassische Wiener Ahlspieß-Klinge mit Rondell" />
+    <string id="ta_ahlspiess_blade_02" text="Gotische Nadel-Ahlspießspitze mit gekehltem Rondell" />
+    <string id="ta_ahlspiess_blade_03" text="Schweizer rhombische Ahlspießspitze mit Haken" />
+    <string id="ta_ahlspiess_blade_04" text="Grazer Ahlspießspitze mit konischem Parierschild" />
+    <string id="ta_ahlspiess_handle_01" text="Achtkantiger Eschen-Ahlspießschaft mit Schaftfedern" />
+    <string id="ta_ahlspiess_handle_02" text="Spiralumwickelter Ahlspießschaft aus dunkler Eiche" />
+    <string id="ta_ahlspiess_handle_03" text="Langer eisenbereifter Ahlspießschaft" />
+    <string id="ta_ahlspiess_pommel_01" text="Facettierter konischer Schaftschuh-Dorn" />
+    <string id="ta_ahlspiess_pommel_02" text="Schwerer Gegengewichts-Schaftschuh mit Bronzerand" />
+    <string id="ta_ahlspiess_item_01" text="Panzerbrecher" />
+    <string id="ta_ahlspiess_item_07" text="Ahlspieß" />
+    <string id="ta_bardiche_blade_01" text="Halbmondförmiges Strelitzen-Berdischenblatt" />
+    <string id="ta_bardiche_blade_02" text="Schweres durchbrochenes Strelitzen-Berdischenblatt" />
+    <string id="ta_bardiche_blade_03" text="Kompaktes Grenzland-Berdischenblatt" />
+    <string id="ta_bardiche_blade_04" text="Breites nordisches facettiertes Berdischenblatt" />
+    <string id="ta_bardiche_handle_01" text="Gerader Eschen-Berdischenschaft" />
+    <string id="ta_bardiche_handle_02" text="Geschwungener lederumwickelter Strelitzenschaft" />
+    <string id="ta_bardiche_handle_03" text="Eisenbereifter Schaft aus dunkler Eiche" />
+    <string id="ta_bardiche_pommel_01" text="Konischer eiserner Schaftschuh-Dorn" />
+    <string id="ta_bardiche_pommel_02" text="Facettierte stählerne Schaftkappe" />
+    <string id="ta_bardiche_item_01" text="Druschinnik" />
+    <string id="ta_bardiche_item_03" text="Nordische Berdische" />
+    <string id="ta_billhook_blade_01" text="Klassisches englisches Kriegshippen-Blatt" />
+    <string id="ta_billhook_blade_02" text="Italienischer Garde-Roncone-Kopf" />
+    <string id="ta_billhook_blade_03" text="Infanterie-Hauhippen-Kopf" />
+    <string id="ta_billhook_blade_04" text="Reiterabwehr-Doppelhaken-Kriegshippe" />
+    <string id="ta_billhook_handle_01" text="Einfacher Eschen-Hippenschaft" />
+    <string id="ta_billhook_handle_02" text="Verstärkter Hippenschaft mit Schaftfedern" />
+    <string id="ta_billhook_handle_03" text="Lederumwickelter Gardeschaft mit Eisenringen" />
+    <string id="ta_billhook_pommel_01" text="Konischer eiserner Schaftdorn" />
+    <string id="ta_billhook_pommel_02" text="Flacher eiserner Schaftschuh" />
+    <string id="ta_billhook_item_01" text="Reißhaken" />
+    <string id="ta_billhook_item_07" text="Kriegshippe" />
+    <string id="ta_braquemart_blade_01" text="Doppelt gekehlte Landsknecht-Katzbalgerklinge" />
+    <string id="ta_braquemart_blade_02" text="Breite Cinquedea-Braquemart-Klinge mit Speerspitze" />
+    <string id="ta_braquemart_blade_03" text="Einschneidige Braquemart-Klinge mit Rückenspitze" />
+    <string id="ta_braquemart_blade_04" text="Schwere lange sechskantige Katzbalgerklinge" />
+    <string id="ta_braquemart_guard_01" text="Gedrehte Achter-Parierstange des Katzbalgers" />
+    <string id="ta_braquemart_guard_02" text="Offene S-förmige Braquemart-Parierstange mit Eicheln" />
+    <string id="ta_braquemart_guard_03" text="Durchbrochene Offiziers-Achterparierstange mit Stichblättern" />
+    <string id="ta_braquemart_handle_01" text="Kannelierter Katzbalgergriff aus dunkler Eiche" />
+    <string id="ta_braquemart_handle_02" text="Taillierter gerippter Ledergriff eines Braquemarts" />
+    <string id="ta_braquemart_handle_03" text="Spiraliger Landsknecht-Eschengriff" />
+    <string id="ta_braquemart_pommel_01" text="Fächerförmiger Katzbalger-Knauf" />
+    <string id="ta_braquemart_pommel_02" text="Dreilappiger Kronenknauf mit Bronzeeinlage" />
+    <string id="ta_braquemart_item_01" text="Raufbold" />
+    <string id="ta_braquemart_item_02" text="Braquemart" />
+    <string id="ta_chekan_blade_01" text="Polnischer Nadziak-Rabenschnabelkopf" />
+    <string id="ta_chekan_blade_02" text="Moskowiter gerader Tschekankopf" />
+    <string id="ta_chekan_blade_03" text="Östlicher Klewetz-Kopf mit oberem Dorn" />
+    <string id="ta_chekan_blade_04" text="Schwerer Tschekan-Beil-Rabenschnabelkopf" />
+    <string id="ta_chekan_handle_01" text="Eschen-Tschekanschaft mit Schaftfedern" />
+    <string id="ta_chekan_handle_02" text="Facettierter Ganzstahl-Husarengriff" />
+    <string id="ta_chekan_handle_03" text="Bronzebereifter Tschekanschaft aus dunkler Eiche" />
+    <string id="ta_chekan_pommel_01" text="Konischer Schaftschuh mit Faustriemenring" />
+    <string id="ta_chekan_pommel_02" text="Facettierter Bronze-Gegengewichtsknauf" />
+    <string id="ta_chekan_item_01" text="Rabenschnabel" />
+    <string id="ta_chekan_item_02" text="Kriegstschekan" />
+    <string id="ta_dane_axe_blade_01" text="Klassisches Dänenaxt-Blatt nach Petersen Typ M" />
+    <string id="ta_dane_axe_blade_02" text="Schmales panzerbrechendes Dänenaxt-Blatt" />
+    <string id="ta_dane_axe_blade_03" text="Breites gebärtetes Breitaxt-Blatt" />
+    <string id="ta_dane_axe_blade_04" text="Verziertes gehörntes Huskarl-Dänenaxt-Blatt" />
+    <string id="ta_dane_axe_handle_01" text="Langer Eschen-Dänenaxtschaft" />
+    <string id="ta_dane_axe_handle_02" text="Facettierter Eichenschaft mit eisernen Schaftfedern" />
+    <string id="ta_dane_axe_handle_03" text="Gefechts-Eschenschaft mit Ledergriffwicklung" />
+    <string id="ta_dane_axe_pommel_01" text="Konischer eiserner Schaftschuh-Dorn" />
+    <string id="ta_dane_axe_pommel_02" text="Verstärkte flache Eisen-Schaftkappe" />
+    <string id="ta_dane_axe_item_01" text="Schnitter" />
+    <string id="ta_dane_axe_item_07" text="Dänenaxt" />
+    <string id="ta_estoc_blade_01" text="Vierkantige hohlgeschliffene Panzerstecherklinge" />
+    <string id="ta_estoc_blade_02" text="Burgundische Halbschwert-Panzerstecherklinge mit Ricasso" />
+    <string id="ta_estoc_blade_03" text="Dreikantige gekehlte Turnier-Stocco-Klinge" />
+    <string id="ta_estoc_blade_04" text="Schwere panzerbrechende Koncerz-Panzerstecherklinge" />
+    <string id="ta_estoc_guard_01" text="Kreuzförmige Panzerstecher-Parierstange mit Parierring" />
+    <string id="ta_estoc_guard_02" text="Geschwungene ritterliche Doppelring-Parierstange" />
+    <string id="ta_estoc_guard_03" text="S-förmige Panzerstecher-Parierstange mit Rondellschild" />
+    <string id="ta_estoc_handle_01" text="Taillierter zweihändiger Ledergriff des Panzerstechers" />
+    <string id="ta_estoc_handle_02" text="Spiralgekehlter Panzerstechergriff mit Bronzekappen" />
+    <string id="ta_estoc_handle_03" text="Achtkantiger eisenbereifter Griff aus dunkler Eiche" />
+    <string id="ta_estoc_pommel_01" text="Facettierter Birnenknauf des Panzerstechers" />
+    <string id="ta_estoc_pommel_02" text="Gotischer Fischschwanz-Gegengewichtsknauf" />
+    <string id="ta_estoc_item_01" text="Nadel" />
+    <string id="ta_estoc_item_07" text="Panzerstecher" />
+    <string id="ta_extra_guard_01" text="Gotische Doppelring-Parierstange" />
+    <string id="ta_extra_guard_02" text="Geschwungene D-Bügel-Parierstange" />
+    <string id="ta_extra_guard_03" text="Gedrehte gehörnte Parierstange" />
+    <string id="ta_extra_guard_04" text="Lange orientalische Parierstange mit abfallenden Armen" />
+    <string id="ta_extra_guard_05" text="Gerippte Steppen-Scheibenparierstange" />
+    <string id="ta_extra_guard_06" text="Doppelte Muschelstichblatt-Parierstange" />
+    <string id="ta_extra_guard_07" text="Stangenwaffen-Brechscheiben-Rondell" />
+    <string id="ta_extra_guard_08" text="Stangenwaffen-Kragenmuffe mit Schaftfedern" />
+    <string id="ta_extra_handle_01" text="Schnurumwickelter Rautengriff" />
+    <string id="ta_extra_handle_02" text="Pistolenförmiger orientalischer Griff" />
+    <string id="ta_extra_handle_03" text="Gekehlter Ganzstahlgriff" />
+    <string id="ta_extra_handle_04" text="Rittergriff mit Doppelwulst" />
+    <string id="ta_extra_handle_05" text="Langer bereifter Zweihändergriff" />
+    <string id="ta_extra_handle_06" text="Eisenbeschlagener Streitkolbenschaft" />
+    <string id="ta_extra_handle_07" text="Stangenwaffenschaft mit langen Schaftfedern" />
+    <string id="ta_extra_handle_08" text="Schwerer bereifter Kriegsschaft" />
+    <string id="ta_extra_pommel_01" text="Gedrehter gotischer Birnenknauf" />
+    <string id="ta_extra_pommel_02" text="Hohlgeschliffener Scheibenknauf" />
+    <string id="ta_extra_pommel_03" text="Gekrümmter Säbel-Vogelkopfknauf" />
+    <string id="ta_extra_pommel_04" text="Dreilappiger Knauf mit Faustriemenring" />
+    <string id="ta_extra_pommel_05" text="Geflügelter Stangenwaffen-Schaftdorn" />
+    <string id="ta_extra_pommel_06" text="Schwere Stangenwaffen-Gegengewichtskappe" />
+    <string id="ta_falchion_blade_01" text="Beilartige Falchionklinge Typ Conyers" />
+    <string id="ta_falchion_blade_02" text="Falchionklinge Typ Thorpe mit Rückenspitze" />
+    <string id="ta_falchion_blade_03" text="Schwere gekehlte Kriegsfalchionklinge" />
+    <string id="ta_falchion_blade_04" text="Venezianische gezackte Messer-Falchionklinge" />
+    <string id="ta_falchion_guard_01" text="Geschmiedete gerade Falchion-Parierstange" />
+    <string id="ta_falchion_guard_02" text="S-förmige gotische Kleeblatt-Parierstange" />
+    <string id="ta_falchion_guard_03" text="Venezianischer Faustbügel mit Muschelstichblatt" />
+    <string id="ta_falchion_handle_01" text="Gedrechselter tonnenförmiger Eschen-Falchiongriff" />
+    <string id="ta_falchion_handle_02" text="Schnurumwickelter gerippter Ledergriff" />
+    <string id="ta_falchion_handle_03" text="Vernieteter Messer-Schalengriff" />
+    <string id="ta_falchion_pommel_01" text="Abgeschrägter Rad-Scheibenknauf" />
+    <string id="ta_falchion_pommel_02" text="Facettierter Fischschwanz-Schnabelknauf" />
+    <string id="ta_falchion_item_01" text="Schlächter" />
+    <string id="ta_falchion_item_07" text="Kriegsfalchion" />
+    <string id="ta_flanged_mace_blade_01" text="Sechsblättriger gotischer Streitkolbenkopf" />
+    <string id="ta_flanged_mace_blade_02" text="Siebenblättriger panzerbrechender Streitkolbenkopf" />
+    <string id="ta_flanged_mace_blade_03" text="Achtblättriger östlicher Busdygan-Kopf" />
+    <string id="ta_flanged_mace_blade_04" text="Kompakter schwerer Lamellenkopf" />
+    <string id="ta_flanged_mace_blade_05" text="Gotischer Prunk-Streitkolbenkopf mit durchbrochenen Blättern" />
+    <string id="ta_flanged_mace_handle_01" text="Facettierter Stahl-Streitkolbenschaft mit Ledergriff" />
+    <string id="ta_flanged_mace_handle_02" text="Eschen-Streitkolbenschaft mit Eisenreifen und Schaftfedern" />
+    <string id="ta_flanged_mace_handle_03" text="Gedrehter gekehlter Stahl-Streitkolbenschaft" />
+    <string id="ta_flanged_mace_pommel_01" text="Facettierter Birnenknauf mit Faustriemenring" />
+    <string id="ta_flanged_mace_pommel_02" text="Konischer Dornknauf des Streitkolbens" />
+    <string id="ta_flanged_mace_item_01" text="Donnerschlag" />
+    <string id="ta_flanged_mace_item_06" text="Streitkolben" />
+    <string id="ta_glaive_blade_01" text="Italienische gekrümmte Glefenklinge" />
+    <string id="ta_glaive_blade_02" text="Schmale panzerbrechende Glefenklinge" />
+    <string id="ta_glaive_blade_03" text="Breite hauende Glefenklinge" />
+    <string id="ta_glaive_blade_04" text="Venezianische Garde-Glefenklinge" />
+    <string id="ta_glaive_handle_01" text="Eschen-Glefenschaft mit Schaftfedern" />
+    <string id="ta_glaive_handle_02" text="Verstärkter Eichen-Glefenschaft mit Ringen" />
+    <string id="ta_glaive_handle_03" text="Gefechts-Glefenschaft mit Ledergriffen" />
+    <string id="ta_glaive_pommel_01" text="Konischer eiserner Glefen-Schaftdorn" />
+    <string id="ta_glaive_pommel_02" text="Facettierter stählerner Glefen-Schaftschuh" />
+    <string id="ta_glaive_item_01" text="Spalter" />
+    <string id="ta_glaive_item_07" text="Gardeglefe" />
+    <string id="ta_godendag_blade_01" text="Bereifter Courtrai-Goedendag-Kopf" />
+    <string id="ta_godendag_blade_02" text="Gerippter Goedendag-Kopf mit Schaftfedern" />
+    <string id="ta_godendag_blade_03" text="Burgundischer Plançon-à-Picot-Kopf" />
+    <string id="ta_godendag_blade_04" text="Schwerer gekrönter Zunft-Goedendag-Kopf" />
+    <string id="ta_godendag_handle_01" text="Klassischer konischer Eschen-Goedendagschaft" />
+    <string id="ta_godendag_handle_02" text="Achtkantiger Goedendagschaft aus dunkler Eiche und Leder" />
+    <string id="ta_godendag_handle_03" text="Eisenbeschlagener Zunft-Goedendagschaft" />
+    <string id="ta_godendag_pommel_01" text="Geschmiedeter eiserner Schaftschuh" />
+    <string id="ta_godendag_pommel_02" text="Facettierte Dornkappe mit Bronzekragen" />
+    <string id="ta_godendag_item_06" text="Brügge" />
+    <string id="ta_godendag_item_07" text="Goedendag" />
+    <string id="ta_grossmesser_blade_01" text="Landsknecht-Kriegsmesserklinge mit Rückenspitze" />
+    <string id="ta_grossmesser_blade_02" text="Kaiserliche doppelt gekehlte Kriegsmesserklinge" />
+    <string id="ta_grossmesser_blade_03" text="Schwere Infanterie-Großmesserklinge" />
+    <string id="ta_grossmesser_blade_04" text="Gerade böhmische Langmesserklinge" />
+    <string id="ta_grossmesser_guard_01" text="Gerade Messer-Parierstange mit Muschelnagel" />
+    <string id="ta_grossmesser_guard_02" text="S-förmige Landsknecht-Parierstange mit Ring und Nagel" />
+    <string id="ta_grossmesser_guard_03" text="Vorwärts geschwungene Messer-Parierstange mit Muschelschutz" />
+    <string id="ta_grossmesser_handle_01" text="Vernieteter Vollerl-Messergriff aus dunkler Eiche" />
+    <string id="ta_grossmesser_handle_02" text="Gekrümmter lederumwickelter Stahlerl-Griff" />
+    <string id="ta_grossmesser_handle_03" text="Gerillter Eschen-Messergriff mit fünf Nieten" />
+    <string id="ta_grossmesser_pommel_01" text="Asymmetrische Messer-Schnabelkappe" />
+    <string id="ta_grossmesser_pommel_02" text="Ausgestellte stählerne Fischschwanzkappe" />
+    <string id="ta_grossmesser_item_01" text="Landsknecht" />
+    <string id="ta_grossmesser_item_02" text="Großmesser" />
+    <string id="ta_guisarme_blade_01" text="Klassischer Haken-Guisarmenkopf" />
+    <string id="ta_guisarme_blade_02" text="Verlängerter Doppelhaken-Guisarmenkopf" />
+    <string id="ta_guisarme_blade_03" text="Breiter Reiterabwehr-Guisarmenkopf" />
+    <string id="ta_guisarme_blade_04" text="Leichter Infanterie-Guisarmenkopf" />
+    <string id="ta_guisarme_handle_01" text="Geölter Eschen-Guisarmenschaft" />
+    <string id="ta_guisarme_handle_02" text="Achtkantiger Eichen-Guisarmenschaft mit Schaftfedern" />
+    <string id="ta_guisarme_handle_03" text="Ledergebundener bereifter Guisarmenschaft" />
+    <string id="ta_guisarme_pommel_01" text="Konischer eiserner Schaftschuh-Dorn" />
+    <string id="ta_guisarme_pommel_02" text="Facettierte achtkantige Schaftkappe" />
+    <string id="ta_guisarme_item_01" text="Knochenbrecher" />
+    <string id="ta_guisarme_item_07" text="Guisarme" />
+    <string id="ta_halberd_blade_01" text="Früher Schweizer Hellebardenkopf mit schrägem Beil" />
+    <string id="ta_halberd_blade_02" text="Später deutscher Spieß-Hellebardenkopf" />
+    <string id="ta_halberd_blade_03" text="Breiter halbmondförmiger Garde-Hellebardenkopf" />
+    <string id="ta_halberd_blade_04" text="Schwerer panzerbrechender Hellebardenkopf" />
+    <string id="ta_halberd_handle_01" text="Facettierter Eschen-Hellebardenschaft mit langen Schaftfedern" />
+    <string id="ta_halberd_handle_02" text="Vernieteter Hellebardenschaft aus dunkler Eiche" />
+    <string id="ta_halberd_handle_03" text="Verstärkter lederumwickelter Hellebardenschaft" />
+    <string id="ta_halberd_pommel_01" text="Konischer eiserner Hellebarden-Schaftdorn" />
+    <string id="ta_halberd_pommel_02" text="Schwere facettierte Stahl-Schaftkappe" />
+    <string id="ta_halberd_item_01" text="Bastion" />
+    <string id="ta_halberd_item_07" text="Infanterie-Hellebarde" />
+    <string id="ta_kilij_blade_01" text="Klassische osmanische Kılıç-Klinge" />
+    <string id="ta_kilij_blade_02" text="Frühe gekrümmte Kılıç-Klinge" />
+    <string id="ta_kilij_blade_03" text="Stark gekrümmte Wootz-Kılıç-Klinge" />
+    <string id="ta_kilij_blade_04" text="Schwere Reiter-Kılıç-Klinge mit breitem Jelman" />
+    <string id="ta_kilij_guard_01" text="Klassische rautenförmige Kılıç-Parierstange" />
+    <string id="ta_kilij_guard_02" text="Kompakte Kılıç-Parierstange mit Knaufenden" />
+    <string id="ta_kilij_guard_03" text="Verzierte Kılıç-Parierstange mit langen Parierlappen" />
+    <string id="ta_kilij_handle_01" text="Klassischer Horn-Pistolengriff des Kılıç" />
+    <string id="ta_kilij_handle_02" text="Edler Kılıç-Griff mit Fingerrillen" />
+    <string id="ta_kilij_handle_03" text="Gerippter Reiter-Ledergriff des Kılıç" />
+    <string id="ta_kilij_pommel_01" text="Vernietete Kılıç-Griffkappe mit Fangriemenöse" />
+    <string id="ta_kilij_pommel_02" text="Facettierte osmanische Knaufkappe" />
+    <string id="ta_kilij_item_01" text="Kılıç" />
+    <string id="ta_kilij_item_05" text="Krummsäbel" />
+    <string id="ta_morningstar_blade_01" text="Kugeliger bestachelter Morgensternkopf" />
+    <string id="ta_morningstar_blade_02" text="Eisenbereifter birnenförmiger Morgensternkopf" />
+    <string id="ta_morningstar_blade_03" text="Zylindrischer eisenbereifter Weihwasserwedel-Kopf" />
+    <string id="ta_morningstar_blade_04" text="Facettierter stählerner Sternkolbenkopf" />
+    <string id="ta_morningstar_handle_01" text="Eschen-Morgensternschaft mit Schaftfedern" />
+    <string id="ta_morningstar_handle_02" text="Gedrehter Stahl-Reiterschaft mit Rondell" />
+    <string id="ta_morningstar_handle_03" text="Achtkantiger bereifter Schaft aus dunkler Eiche" />
+    <string id="ta_morningstar_pommel_01" text="Geschmiedeter eiserner Faustriemenring-Knauf" />
+    <string id="ta_morningstar_pommel_02" text="Facettierter Zwiebelknauf mit Bronzekragen" />
+    <string id="ta_morningstar_item_01" text="Morgenbrecher" />
+    <string id="ta_morningstar_item_02" text="Morgenstern" />
+    <string id="ta_partisan_blade_01" text="Italienisches geflügeltes Kriegspartisanen-Blatt" />
+    <string id="ta_partisan_blade_02" text="Durchbrochenes sächsisches Garde-Partisanenblatt" />
+    <string id="ta_partisan_blade_03" text="Schweres durchbrochenes Runka-Partisanenblatt" />
+    <string id="ta_partisan_item_01" text="Flügelpartisane" />
+    <string id="ta_poleaxe_blade_01" text="Klassischer ritterlicher Mordaxtkopf" />
+    <string id="ta_poleaxe_blade_02" text="Panzerbrechender Rabenschnabel-Mordaxtkopf" />
+    <string id="ta_poleaxe_blade_03" text="Schwerer Infanterie-Mordaxtkopf" />
+    <string id="ta_poleaxe_blade_04" text="Gotischer Prunk-Turnier-Mordaxtkopf" />
+    <string id="ta_poleaxe_handle_01" text="Facettierter Eschen-Mordaxtschaft mit Schaftfedern" />
+    <string id="ta_poleaxe_handle_02" text="Eichen-Mordaxtschaft mit Handschutz-Rondell" />
+    <string id="ta_poleaxe_handle_03" text="Stahlbereifter verstärkter Mordaxtschaft" />
+    <string id="ta_poleaxe_pommel_01" text="Facettierter konischer Schaftschuh-Dorn" />
+    <string id="ta_poleaxe_pommel_02" text="Schwere Stahl-Schaftkappe mit Abschlussknopf" />
+    <string id="ta_poleaxe_item_01" text="Tribok" />
+    <string id="ta_poleaxe_item_07" text="Ritter-Mordaxt" />
+    <string id="ta_pulwar_blade_01" text="Doppelt gekehlte Kabuler Pulwarklinge" />
+    <string id="ta_pulwar_blade_02" text="Schwere Kandahar-Gardeklinge mit Jelman" />
+    <string id="ta_pulwar_blade_03" text="Stark gekrümmte Chorasan-Pulwarklinge mit Jelman" />
+    <string id="ta_pulwar_blade_04" text="Leichte dreifach gekehlte Berg-Pulwarklinge" />
+    <string id="ta_pulwar_guard_01" text="Klassische abfallende Knospen-Pulwar-Parierstange" />
+    <string id="ta_pulwar_guard_02" text="Königliche stählerne Tulpen-Pulwar-Parierstange" />
+    <string id="ta_pulwar_guard_03" text="Offiziers-Pulwar-Parierstange mit Faustbügel" />
+    <string id="ta_pulwar_handle_01" text="Klassischer spindelförmiger Ganzstahl-Pulwargriff" />
+    <string id="ta_pulwar_handle_02" text="Facettierter stahl- und bronzebereifter Pulwargriff" />
+    <string id="ta_pulwar_handle_03" text="Lederumwickelter Feld-Pulwargriff" />
+    <string id="ta_pulwar_pommel_01" text="Klassischer gewölbter Schalenknauf des Pulwars" />
+    <string id="ta_pulwar_pommel_02" text="Gekehlter Lotus-Schalenknauf des Pulwars" />
+    <string id="ta_pulwar_item_01" text="Khyber" />
+    <string id="ta_pulwar_item_02" text="Pulwar" />
+    <string id="ta_schiavona_blade_01" text="Doppelt gekehlte venezianische Breitschwertklinge" />
+    <string id="ta_schiavona_blade_02" text="Schwere gekehlte Reiter-Schiavonaklinge" />
+    <string id="ta_schiavona_blade_03" text="Einschneidige Pallasch-Schiavonaklinge" />
+    <string id="ta_schiavona_blade_04" text="Rautenförmige Offiziers-Schiavonaklinge" />
+    <string id="ta_schiavona_guard_01" text="Früher venezianischer Gitterkorb" />
+    <string id="ta_schiavona_guard_02" text="Voller venezianischer Rautenkorb" />
+    <string id="ta_schiavona_guard_03" text="Prunkvoller Korbgriff mit Bronzeverzierungen" />
+    <string id="ta_schiavona_handle_01" text="Spiralgerippter Ledergriff der Schiavona" />
+    <string id="ta_schiavona_handle_02" text="Gekehlter Schiavonagriff mit Bronzezwingen" />
+    <string id="ta_schiavona_handle_03" text="Facettierter Schiavonagriff aus dunkler Eiche" />
+    <string id="ta_schiavona_pommel_01" text="Klassischer bronzener Katzenkopfknauf" />
+    <string id="ta_schiavona_pommel_02" text="Facettierter stählerner Katzenkopfknauf" />
+    <string id="ta_schiavona_item_01" text="Doge" />
+    <string id="ta_schiavona_item_02" text="Schiavona" />
+    <string id="ta_shamshir_blade_01" text="Klassische persische Schamschirklinge" />
+    <string id="ta_shamshir_blade_02" text="Schlanke lange Reiter-Schamschirklinge" />
+    <string id="ta_shamshir_blade_03" text="Schamschirklinge mit Rückenkehle" />
+    <string id="ta_shamshir_blade_04" text="Schwere Chorasan-Wootz-Schamschirklinge" />
+    <string id="ta_shamshir_guard_01" text="Klassische schlanke persische Parierstange" />
+    <string id="ta_shamshir_guard_02" text="Verkürzte tropfenförmige Schamschir-Parierstange" />
+    <string id="ta_shamshir_guard_03" text="Verzierte verlängerte facettierte Schamschir-Parierstange" />
+    <string id="ta_shamshir_handle_01" text="Klassischer Pistolengriff aus dunklem Horn" />
+    <string id="ta_shamshir_handle_02" text="Lederumwickelter Reiter-Schamschirgriff" />
+    <string id="ta_shamshir_handle_03" text="Königlicher facettierter Schamschirgriff aus hellem Holz" />
+    <string id="ta_shamshir_pommel_01" text="Vernietete metallene Schnabel-Griffkappe" />
+    <string id="ta_shamshir_pommel_02" text="Facettierte persische Knaufkappe" />
+    <string id="ta_shamshir_item_01" text="Grat" />
+    <string id="ta_shamshir_item_04" text="Schamschir" />
+    <string id="ta_warhammer_blade_01" text="Rabenschnabel-Streithammerkopf" />
+    <string id="ta_warhammer_blade_02" text="Luzerner Hammerkopf" />
+    <string id="ta_warhammer_blade_03" text="Kompakter ritterlicher Streithammerkopf" />
+    <string id="ta_warhammer_blade_04" text="Schwerer gotischer Stangenhammerkopf" />
+    <string id="ta_warhammer_handle_01" text="Eschen-Streithammerschaft mit Schaftfedern" />
+    <string id="ta_warhammer_handle_02" text="Kurzer lederumwickelter Reiterschaft" />
+    <string id="ta_warhammer_handle_03" text="Zweihändiger Eichen-Stangenhammerschaft" />
+    <string id="ta_warhammer_pommel_01" text="Flache Stahl-Schaftkappe mit Abschlussknopf" />
+    <string id="ta_warhammer_pommel_02" text="Konischer bedornter Schaftschuh" />
+    <string id="ta_warhammer_item_01" text="Eisenpanzer" />
+    <string id="ta_warhammer_item_05" text="Streithammer" />
+    <string id="ta_warhammer_item_13" text="Zweihändiger Streithammer" />
+    <string id="ta_yatagan_blade_01" text="Klassische S-förmige Janitscharen-Yataganklinge" />
+    <string id="ta_yatagan_blade_02" text="Schwere stark geschwungene Balkan-Yataganklinge" />
+    <string id="ta_yatagan_blade_03" text="Lange doppelt gekehlte Palast-Yataganklinge" />
+    <string id="ta_yatagan_blade_04" text="Anatolische Yataganklinge mit geradem Rücken" />
+    <string id="ta_yatagan_guard_01" text="Osmanische geflügelte Bronze-Zwinge" />
+    <string id="ta_yatagan_guard_02" text="Geschmiedete stählerne Yatagan-Kragenscheibe" />
+    <string id="ta_yatagan_guard_03" text="Gerippte Balkan-Halbparier-Zwinge" />
+    <string id="ta_yatagan_handle_01" text="Klassischer Ohren-Yatagangriff aus dunklem Holz" />
+    <string id="ta_yatagan_handle_02" text="Eschen-Yatagangriff mit Bronzerosetten" />
+    <string id="ta_yatagan_handle_03" text="Ledergebundener Janitscharen-Feldgriff" />
+    <string id="ta_yatagan_pommel_01" text="Kompakter Kulak-Ohrenknauf" />
+    <string id="ta_yatagan_pommel_02" text="Großer geflügelter Balkan-Ohrenknauf" />
+    <string id="ta_yatagan_item_01" text="Janitschar" />
+    <string id="ta_yatagan_item_02" text="Yatagan" />
+    <string id="ta_zweihander_blade_01" text="Gerade Landsknecht-Zweihänderklinge" />
+    <string id="ta_zweihander_blade_02" text="Geflammte Flamberge-Zweihänderklinge" />
+    <string id="ta_zweihander_blade_03" text="Verlängerte doppelt gekehlte Zweihänderklinge" />
+    <string id="ta_zweihander_blade_04" text="Schwere breite Schlachtschwertklinge" />
+    <string id="ta_zweihander_guard_01" text="Breite gerade Landsknecht-Ringparierstange" />
+    <string id="ta_zweihander_guard_02" text="S-förmige Doppelring-Zweihänder-Parierstange" />
+    <string id="ta_zweihander_guard_03" text="Schwere gerippte abfallende Zweihänder-Parierstange" />
+    <string id="ta_zweihander_handle_01" text="Schnurgerippter Landsknecht-Ledergriff" />
+    <string id="ta_zweihander_handle_02" text="Kaiserlicher verlängerter Mehrringgriff" />
+    <string id="ta_zweihander_handle_03" text="Schwerer gefechtsverstärkter Ledergriff" />
+    <string id="ta_zweihander_pommel_01" text="Facettierter Birnen-Gegengewichtsknauf" />
+    <string id="ta_zweihander_pommel_02" text="Schwerer gerippter Rad-Gegengewichtsknauf" />
+    <string id="ta_zweihander_item_01" text="Zweihänder" />
+    <string id="ta_zweihander_item_07" text="Flaggschiff" />
+  </strings>
+</base>

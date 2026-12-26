@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Français" />
+  </tags>
+  <strings>
+    <string id="ta_ahlspiess_blade_01" text="Fer d'ahlspiess viennois classique à rondelle" />
+    <string id="ta_ahlspiess_blade_02" text="Pointe aiguille d'ahlspiess gothique à rondelle cannelée" />
+    <string id="ta_ahlspiess_blade_03" text="Fer d'ahlspiess suisse losangé à crochet" />
+    <string id="ta_ahlspiess_blade_04" text="Fer d'ahlspiess de Graz perce-mailles à garde conique" />
+    <string id="ta_ahlspiess_handle_01" text="Hampe octogonale en frêne d'ahlspiess à attelles" />
+    <string id="ta_ahlspiess_handle_02" text="Hampe d'ahlspiess en chêne sombre à spirale" />
+    <string id="ta_ahlspiess_handle_03" text="Longue hampe d'ahlspiess cerclée de fer" />
+    <string id="ta_ahlspiess_pommel_01" text="Pointe de talon conique à facettes" />
+    <string id="ta_ahlspiess_pommel_02" text="Lourde virole de contrepoids bordée de bronze" />
+    <string id="ta_ahlspiess_item_01" text="Perce-Mailles" />
+    <string id="ta_ahlspiess_item_07" text="Ahlspiess" />
+    <string id="ta_bardiche_blade_01" text="Fer de berdiche streltsy en croissant" />
+    <string id="ta_bardiche_blade_02" text="Lourd fer de berdiche streltsy ajouré" />
+    <string id="ta_bardiche_blade_03" text="Fer de berdiche frontalier compact" />
+    <string id="ta_bardiche_blade_04" text="Large fer de berdiche nordique à facettes" />
+    <string id="ta_bardiche_handle_01" text="Hampe droite en frêne de berdiche" />
+    <string id="ta_bardiche_handle_02" text="Hampe streltsy courbée gainée de cuir" />
+    <string id="ta_bardiche_handle_03" text="Hampe en chêne sombre cerclée de fer" />
+    <string id="ta_bardiche_pommel_01" text="Pointe de talon conique en fer" />
+    <string id="ta_bardiche_pommel_02" text="Sabot de talon en acier à facettes" />
+    <string id="ta_bardiche_item_01" text="Droujinnik" />
+    <string id="ta_bardiche_item_03" text="Berdiche nordique" />
+    <string id="ta_billhook_blade_01" text="Fer de vouge anglais classique" />
+    <string id="ta_billhook_blade_02" text="Fer de roncone italien de garde" />
+    <string id="ta_billhook_blade_03" text="Fer de vouge-couperet d'infanterie" />
+    <string id="ta_billhook_blade_04" text="Fer de vouge anti-cavalerie à double crochet" />
+    <string id="ta_billhook_handle_01" text="Hampe simple en frêne de vouge" />
+    <string id="ta_billhook_handle_02" text="Hampe de vouge renforcée à attelles" />
+    <string id="ta_billhook_handle_03" text="Hampe de garde gainée de cuir à anneaux de fer" />
+    <string id="ta_billhook_pommel_01" text="Pointe de talon conique en fer" />
+    <string id="ta_billhook_pommel_02" text="Virole de talon plate en fer" />
+    <string id="ta_billhook_item_01" text="Croc" />
+    <string id="ta_billhook_item_07" text="Vouge" />
+    <string id="ta_braquemart_blade_01" text="Lame de katzbalger de lansquenet à double gouttière" />
+    <string id="ta_braquemart_blade_02" text="Large lame de cinquedea-braquemart à pointe en fer de lance" />
+    <string id="ta_braquemart_blade_03" text="Lame de braquemart à simple tranchant et contre-tranchant" />
+    <string id="ta_braquemart_blade_04" text="Lourde lame longue hexagonale de katzbalger" />
+    <string id="ta_braquemart_guard_01" text="Garde en huit torsadée de katzbalger" />
+    <string id="ta_braquemart_guard_02" text="Garde ouverte en S de braquemart à glands" />
+    <string id="ta_braquemart_guard_03" text="Garde d'officier en huit à coquilles ajourées" />
+    <string id="ta_braquemart_handle_01" text="Fusée cannelée en chêne sombre de katzbalger" />
+    <string id="ta_braquemart_handle_02" text="Fusée cintrée en cuir nervuré de braquemart" />
+    <string id="ta_braquemart_handle_03" text="Fusée spiralée en frêne de lansquenet" />
+    <string id="ta_braquemart_pommel_01" text="Pommeau évasé en éventail de katzbalger" />
+    <string id="ta_braquemart_pommel_02" text="Pommeau couronne trilobé incrusté de bronze" />
+    <string id="ta_braquemart_item_01" text="Bretteur" />
+    <string id="ta_braquemart_item_02" text="Braquemart" />
+    <string id="ta_chekan_blade_01" text="Tête de nadziak polonais à bec de corbeau" />
+    <string id="ta_chekan_blade_02" text="Tête droite de tchékan moscovite" />
+    <string id="ta_chekan_blade_03" text="Tête de klevets oriental à pointe supérieure" />
+    <string id="ta_chekan_blade_04" text="Lourde tête de hache-tchékan à bec de corbeau" />
+    <string id="ta_chekan_handle_01" text="Manche en frêne de tchékan à attelles" />
+    <string id="ta_chekan_handle_02" text="Manche de hussard tout acier à facettes" />
+    <string id="ta_chekan_handle_03" text="Manche de tchékan en chêne sombre cerclé de bronze" />
+    <string id="ta_chekan_pommel_01" text="Virole de talon conique à anneau de dragonne" />
+    <string id="ta_chekan_pommel_02" text="Pommeau contrepoids en bronze à facettes" />
+    <string id="ta_chekan_item_01" text="Bec-de-Corbeau" />
+    <string id="ta_chekan_item_02" text="Tchékan de guerre" />
+    <string id="ta_dane_axe_blade_01" text="Fer de hache danoise classique Petersen type M" />
+    <string id="ta_dane_axe_blade_02" text="Fer étroit perce-armure de hache danoise" />
+    <string id="ta_dane_axe_blade_03" text="Large fer barbu de grande hache" />
+    <string id="ta_dane_axe_blade_04" text="Fer cornu et orné de hache danoise de huscarl" />
+    <string id="ta_dane_axe_handle_01" text="Longue hampe en frêne de hache danoise" />
+    <string id="ta_dane_axe_handle_02" text="Hampe en chêne à facettes à attelles de fer" />
+    <string id="ta_dane_axe_handle_03" text="Hampe de combat en frêne gainée de cuir" />
+    <string id="ta_dane_axe_pommel_01" text="Pointe de talon conique en fer" />
+    <string id="ta_dane_axe_pommel_02" text="Sabot de talon plat en fer renforcé" />
+    <string id="ta_dane_axe_item_01" text="Faucheuse" />
+    <string id="ta_dane_axe_item_07" text="Hache danoise" />
+    <string id="ta_estoc_blade_01" text="Lame d'estoc de section carrée à pans creux" />
+    <string id="ta_estoc_blade_02" text="Lame d'estoc bourguignonne à ricasso de demi-épée" />
+    <string id="ta_estoc_blade_03" text="Lame triangulaire de stocco de tournoi à gouttières" />
+    <string id="ta_estoc_blade_04" text="Lourde lame perce-armure de koncerz-estoc" />
+    <string id="ta_estoc_guard_01" text="Garde croisée d'estoc à anneau latéral" />
+    <string id="ta_estoc_guard_02" text="Garde chevaleresque recourbée d'estoc à double anneau" />
+    <string id="ta_estoc_guard_03" text="Garde en S d'estoc à bouclier-rondelle" />
+    <string id="ta_estoc_handle_01" text="Fusée cintrée en cuir d'estoc à deux mains" />
+    <string id="ta_estoc_handle_02" text="Fusée d'estoc cannelée en spirale à viroles de bronze" />
+    <string id="ta_estoc_handle_03" text="Fusée octogonale en chêne sombre cerclée de fer" />
+    <string id="ta_estoc_pommel_01" text="Pommeau piriforme à facettes d'estoc" />
+    <string id="ta_estoc_pommel_02" text="Pommeau contrepoids gothique en queue de poisson" />
+    <string id="ta_estoc_item_01" text="Aiguille" />
+    <string id="ta_estoc_item_07" text="Estoc" />
+    <string id="ta_extra_guard_01" text="Garde croisée gothique à double anneau" />
+    <string id="ta_extra_guard_02" text="Garde en D à arc de jointure recourbé" />
+    <string id="ta_extra_guard_03" text="Garde croisée torsadée à cornes" />
+    <string id="ta_extra_guard_04" text="Longue garde orientale à quillons rabattus" />
+    <string id="ta_extra_guard_05" text="Garde discoïde nervurée des steppes" />
+    <string id="ta_extra_guard_06" text="Garde à double coquille bivalve" />
+    <string id="ta_extra_guard_07" text="Rondelle-rouelle pare-main d'arme d'hast" />
+    <string id="ta_extra_guard_08" text="Collier d'arme d'hast à attelles" />
+    <string id="ta_extra_handle_01" text="Fusée losangée gainée de cordelette" />
+    <string id="ta_extra_handle_02" text="Poignée orientale recourbée en crosse de pistolet" />
+    <string id="ta_extra_handle_03" text="Fusée cannelée tout acier" />
+    <string id="ta_extra_handle_04" text="Fusée chevaleresque à double ressaut" />
+    <string id="ta_extra_handle_05" text="Longue fusée cerclée d'espadon" />
+    <string id="ta_extra_handle_06" text="Manche de masse cerclé de fer" />
+    <string id="ta_extra_handle_07" text="Hampe d'arme d'hast à longues attelles" />
+    <string id="ta_extra_handle_08" text="Lourde hampe de guerre cerclée" />
+    <string id="ta_extra_pommel_01" text="Pommeau piriforme gothique torsadé" />
+    <string id="ta_extra_pommel_02" text="Pommeau discoïde à évidement creux" />
+    <string id="ta_extra_pommel_03" text="Pommeau courbe de sabre à tête d'oiseau" />
+    <string id="ta_extra_pommel_04" text="Pommeau trilobé à anneau de dragonne" />
+    <string id="ta_extra_pommel_05" text="Pointe de talon à ailettes pour arme d'hast" />
+    <string id="ta_extra_pommel_06" text="Lourd sabot contrepoids d'arme d'hast" />
+    <string id="ta_falchion_blade_01" text="Lame de fauchon-couperet type Conyers" />
+    <string id="ta_falchion_blade_02" text="Lame de fauchon type Thorpe à pointe rabattue" />
+    <string id="ta_falchion_blade_03" text="Lourde lame de fauchon de guerre à gouttière" />
+    <string id="ta_falchion_blade_04" text="Lame vénitienne dentelée de messer-fauchon" />
+    <string id="ta_falchion_guard_01" text="Garde croisée droite forgée de fauchon" />
+    <string id="ta_falchion_guard_02" text="Garde croisée gothique en S à trèfles" />
+    <string id="ta_falchion_guard_03" text="Garde vénitienne à arc de jointure et coquille" />
+    <string id="ta_falchion_handle_01" text="Fusée en tonneau en frêne tourné de fauchon" />
+    <string id="ta_falchion_handle_02" text="Fusée en cuir nervuré cordé" />
+    <string id="ta_falchion_handle_03" text="Poignée de messer à plaquettes rivetées" />
+    <string id="ta_falchion_pommel_01" text="Pommeau discoïde chanfreiné" />
+    <string id="ta_falchion_pommel_02" text="Pommeau à facettes en bec et queue de poisson" />
+    <string id="ta_falchion_item_01" text="Boucher" />
+    <string id="ta_falchion_item_07" text="Fauchon de guerre" />
+    <string id="ta_flanged_mace_blade_01" text="Tête de masse gothique à six ailettes" />
+    <string id="ta_flanged_mace_blade_02" text="Tête perce-armure à sept ailettes" />
+    <string id="ta_flanged_mace_blade_03" text="Tête de bouzdygan oriental à huit ailettes" />
+    <string id="ta_flanged_mace_blade_04" text="Lourde tête compacte à ailettes épaisses" />
+    <string id="ta_flanged_mace_blade_05" text="Tête gothique d'élite à ailettes ajourées" />
+    <string id="ta_flanged_mace_handle_01" text="Manche de masse en acier à facettes gainé de cuir" />
+    <string id="ta_flanged_mace_handle_02" text="Manche de masse en frêne à cerclages et attelles" />
+    <string id="ta_flanged_mace_handle_03" text="Manche de masse en acier torsadé et cannelé" />
+    <string id="ta_flanged_mace_pommel_01" text="Pommeau piriforme à facettes à anneau de dragonne" />
+    <string id="ta_flanged_mace_pommel_02" text="Pommeau conique à pointe de masse" />
+    <string id="ta_flanged_mace_item_01" text="Foudroyeur" />
+    <string id="ta_flanged_mace_item_06" text="Masse d'armes" />
+    <string id="ta_glaive_blade_01" text="Lame courbe de fauchard italien" />
+    <string id="ta_glaive_blade_02" text="Lame étroite perce-armure de fauchard" />
+    <string id="ta_glaive_blade_03" text="Large lame tranchante de fauchard" />
+    <string id="ta_glaive_blade_04" text="Lame de fauchard de garde vénitien" />
+    <string id="ta_glaive_handle_01" text="Hampe en frêne de fauchard à attelles" />
+    <string id="ta_glaive_handle_02" text="Hampe en chêne renforcée de fauchard à anneaux" />
+    <string id="ta_glaive_handle_03" text="Hampe de combat de fauchard à prises de cuir" />
+    <string id="ta_glaive_pommel_01" text="Pointe de talon conique en fer de fauchard" />
+    <string id="ta_glaive_pommel_02" text="Douille de talon en acier à facettes de fauchard" />
+    <string id="ta_glaive_item_01" text="Pourfendeur" />
+    <string id="ta_glaive_item_07" text="Fauchard de garde" />
+    <string id="ta_godendag_blade_01" text="Tête cerclée de goedendag de Courtrai" />
+    <string id="ta_godendag_blade_02" text="Tête de goedendag à ailettes et attelles" />
+    <string id="ta_godendag_blade_03" text="Tête de plançon à picot bourguignon" />
+    <string id="ta_godendag_blade_04" text="Lourde tête couronnée de goedendag des guildes" />
+    <string id="ta_godendag_handle_01" text="Hampe conique classique en frêne de goedendag" />
+    <string id="ta_godendag_handle_02" text="Hampe octogonale de goedendag en chêne sombre et cuir" />
+    <string id="ta_godendag_handle_03" text="Hampe de goedendag des guildes cerclée de fer" />
+    <string id="ta_godendag_pommel_01" text="Virole de talon en fer forgé" />
+    <string id="ta_godendag_pommel_02" text="Sabot pointu à facettes et collerette de bronze" />
+    <string id="ta_godendag_item_06" text="Bruges" />
+    <string id="ta_godendag_item_07" text="Goedendag" />
+    <string id="ta_grossmesser_blade_01" text="Lame de kriegsmesser de lansquenet à pointe rabattue" />
+    <string id="ta_grossmesser_blade_02" text="Lame impériale de kriegsmesser à double gouttière" />
+    <string id="ta_grossmesser_blade_03" text="Lourde lame-couperet de grossmesser d'infanterie" />
+    <string id="ta_grossmesser_blade_04" text="Lame droite de langmesser de Bohême" />
+    <string id="ta_grossmesser_guard_01" text="Garde droite de messer à clou-coquille" />
+    <string id="ta_grossmesser_guard_02" text="Garde en S de lansquenet à anneau et clou pare-main" />
+    <string id="ta_grossmesser_guard_03" text="Garde de messer incurvée à coquille protège-doigts" />
+    <string id="ta_grossmesser_handle_01" text="Poignée de messer plate-semelle en chêne sombre riveté" />
+    <string id="ta_grossmesser_handle_02" text="Poignée courbe à soie d'acier gainée de cuir" />
+    <string id="ta_grossmesser_handle_03" text="Poignée de messer en frêne rainuré à cinq rivets" />
+    <string id="ta_grossmesser_pommel_01" text="Pommeau calotte asymétrique en bec de messer" />
+    <string id="ta_grossmesser_pommel_02" text="Pommeau calotte évasé en acier en queue de poisson" />
+    <string id="ta_grossmesser_item_01" text="Lansquenet" />
+    <string id="ta_grossmesser_item_02" text="Grossmesser" />
+    <string id="ta_guisarme_blade_01" text="Fer de guisarme classique à crochet" />
+    <string id="ta_guisarme_blade_02" text="Fer de guisarme allongé à double crochet" />
+    <string id="ta_guisarme_blade_03" text="Large fer de guisarme anti-cavalerie" />
+    <string id="ta_guisarme_blade_04" text="Fer de guisarme léger d'infanterie" />
+    <string id="ta_guisarme_handle_01" text="Hampe de guisarme en frêne huilé" />
+    <string id="ta_guisarme_handle_02" text="Hampe octogonale de guisarme en chêne à attelles" />
+    <string id="ta_guisarme_handle_03" text="Hampe de guisarme gainée de cuir et cerclée" />
+    <string id="ta_guisarme_pommel_01" text="Pointe de talon conique en fer" />
+    <string id="ta_guisarme_pommel_02" text="Sabot de talon octogonal à facettes" />
+    <string id="ta_guisarme_item_01" text="Brise-Os" />
+    <string id="ta_guisarme_item_07" text="Guisarme" />
+    <string id="ta_halberd_blade_01" text="Fer de hallebarde suisse ancienne à lame oblique" />
+    <string id="ta_halberd_blade_02" text="Fer de hallebarde-pique allemande évoluée" />
+    <string id="ta_halberd_blade_03" text="Large fer de hallebarde de garde en croissant" />
+    <string id="ta_halberd_blade_04" text="Lourd fer de hallebarde perce-armure" />
+    <string id="ta_halberd_handle_01" text="Hampe de hallebarde en frêne à facettes et longues attelles" />
+    <string id="ta_halberd_handle_02" text="Hampe de hallebarde en chêne sombre riveté" />
+    <string id="ta_halberd_handle_03" text="Hampe de hallebarde renforcée à prise de cuir" />
+    <string id="ta_halberd_pommel_01" text="Pointe de talon conique en fer de hallebarde" />
+    <string id="ta_halberd_pommel_02" text="Lourd sabot de talon en acier à facettes" />
+    <string id="ta_halberd_item_01" text="Bastion" />
+    <string id="ta_halberd_item_07" text="Hallebarde d'infanterie" />
+    <string id="ta_kilij_blade_01" text="Lame de kilij ottoman classique" />
+    <string id="ta_kilij_blade_02" text="Lame courbe de kilij ancien" />
+    <string id="ta_kilij_blade_03" text="Lame de kilij en acier wootz très courbée" />
+    <string id="ta_kilij_blade_04" text="Lourde lame de kilij de cavalerie à large yelman" />
+    <string id="ta_kilij_guard_01" text="Garde croisée losangée classique de kilij" />
+    <string id="ta_kilij_guard_02" text="Garde croisée compacte à boutons de kilij" />
+    <string id="ta_kilij_guard_03" text="Garde croisée ornée de kilij à longues languettes" />
+    <string id="ta_kilij_handle_01" text="Poignée classique en corne à crosse de kilij" />
+    <string id="ta_kilij_handle_02" text="Poignée noble de kilij à empreintes de doigts" />
+    <string id="ta_kilij_handle_03" text="Poignée de cavalerie en cuir nervuré de kilij" />
+    <string id="ta_kilij_pommel_01" text="Calotte de kilij rivetée à œillet de dragonne" />
+    <string id="ta_kilij_pommel_02" text="Pommeau calotte ottoman à facettes" />
+    <string id="ta_kilij_item_01" text="Kilij" />
+    <string id="ta_kilij_item_05" text="Sabre courbe" />
+    <string id="ta_morningstar_blade_01" text="Tête sphérique à pointes de morgenstern" />
+    <string id="ta_morningstar_blade_02" text="Tête piriforme cerclée de fer de morgenstern" />
+    <string id="ta_morningstar_blade_03" text="Tête cylindrique cerclée de goupillon d'armes" />
+    <string id="ta_morningstar_blade_04" text="Tête étoilée en acier à facettes" />
+    <string id="ta_morningstar_handle_01" text="Manche de morgenstern en frêne à attelles" />
+    <string id="ta_morningstar_handle_02" text="Manche de cavalerie en acier torsadé à rondelle" />
+    <string id="ta_morningstar_handle_03" text="Manche octogonal en chêne sombre cerclé" />
+    <string id="ta_morningstar_pommel_01" text="Pommeau en fer forgé à anneau de dragonne" />
+    <string id="ta_morningstar_pommel_02" text="Pommeau en oignon à facettes et collerette de bronze" />
+    <string id="ta_morningstar_item_01" text="Brise-Aube" />
+    <string id="ta_morningstar_item_02" text="Morgenstern" />
+    <string id="ta_partisan_blade_01" text="Fer de pertuisane ailée militaire italienne" />
+    <string id="ta_partisan_blade_02" text="Fer de pertuisane ajourée de garde saxonne" />
+    <string id="ta_partisan_blade_03" text="Lourd fer ajouré de corsèque-pertuisane" />
+    <string id="ta_partisan_item_01" text="Pertuisane ailée" />
+    <string id="ta_poleaxe_blade_01" text="Fer classique de hache d'armes chevaleresque" />
+    <string id="ta_poleaxe_blade_02" text="Fer perce-armure de bec-de-corbin" />
+    <string id="ta_poleaxe_blade_03" text="Lourd fer de hache d'armes d'infanterie" />
+    <string id="ta_poleaxe_blade_04" text="Fer de hache d'armes gothique de tournoi d'élite" />
+    <string id="ta_poleaxe_handle_01" text="Hampe de hache d'armes en frêne à facettes et attelles" />
+    <string id="ta_poleaxe_handle_02" text="Hampe de hache d'armes en chêne à rondelle pare-main" />
+    <string id="ta_poleaxe_handle_03" text="Hampe de hache d'armes renforcée cerclée d'acier" />
+    <string id="ta_poleaxe_pommel_01" text="Pointe de talon conique à facettes" />
+    <string id="ta_poleaxe_pommel_02" text="Lourd sabot de talon en acier à bouton" />
+    <string id="ta_poleaxe_item_01" text="Trébuchet" />
+    <string id="ta_poleaxe_item_07" text="Hache d'armes chevaleresque" />
+    <string id="ta_pulwar_blade_01" text="Lame de pulwar de Kaboul à double gouttière" />
+    <string id="ta_pulwar_blade_02" text="Lourde lame de garde de Kandahar à yelman" />
+    <string id="ta_pulwar_blade_03" text="Lame de pulwar du Khorassan très courbée à yelman" />
+    <string id="ta_pulwar_blade_04" text="Lame légère de pulwar des montagnes à triple gouttière" />
+    <string id="ta_pulwar_guard_01" text="Garde classique de pulwar à quillons rabattus en bourgeons" />
+    <string id="ta_pulwar_guard_02" text="Garde royale en acier de pulwar à quillons en tulipes" />
+    <string id="ta_pulwar_guard_03" text="Garde d'officier de pulwar à arc de jointure" />
+    <string id="ta_pulwar_handle_01" text="Poignée fusiforme classique tout fer de pulwar" />
+    <string id="ta_pulwar_handle_02" text="Poignée de pulwar en acier à facettes cerclée de bronze" />
+    <string id="ta_pulwar_handle_03" text="Poignée de campagne de pulwar gainée de cuir" />
+    <string id="ta_pulwar_pommel_01" text="Pommeau en coupe bombée classique de pulwar" />
+    <string id="ta_pulwar_pommel_02" text="Pommeau en coupe de lotus cannelée de pulwar" />
+    <string id="ta_pulwar_item_01" text="Khyber" />
+    <string id="ta_pulwar_item_02" text="Pulwar" />
+    <string id="ta_schiavona_blade_01" text="Lame large vénitienne à double gouttière" />
+    <string id="ta_schiavona_blade_02" text="Lourde lame de cavalerie de schiavone à gouttière" />
+    <string id="ta_schiavona_blade_03" text="Lame de schiavone à simple tranchant de forte-épée" />
+    <string id="ta_schiavona_blade_04" text="Lame d'officier de schiavone de section losangée" />
+    <string id="ta_schiavona_guard_01" text="Garde en panier treillissé vénitien primitif" />
+    <string id="ta_schiavona_guard_02" text="Garde complète en panier losangé vénitien" />
+    <string id="ta_schiavona_guard_03" text="Garde d'apparat en panier rehaussée de bronze" />
+    <string id="ta_schiavona_handle_01" text="Fusée en cuir nervuré en spirale de schiavone" />
+    <string id="ta_schiavona_handle_02" text="Fusée cannelée de schiavone à viroles de bronze" />
+    <string id="ta_schiavona_handle_03" text="Fusée en chêne sombre à facettes de schiavone" />
+    <string id="ta_schiavona_pommel_01" text="Pommeau classique en tête de chat en bronze" />
+    <string id="ta_schiavona_pommel_02" text="Pommeau en tête de chat en acier à facettes" />
+    <string id="ta_schiavona_item_01" text="Doge" />
+    <string id="ta_schiavona_item_02" text="Schiavone" />
+    <string id="ta_shamshir_blade_01" text="Lame de shamshir persan classique" />
+    <string id="ta_shamshir_blade_02" text="Fine et longue lame de shamshir de cavalerie" />
+    <string id="ta_shamshir_blade_03" text="Lame de shamshir à gouttière dorsale" />
+    <string id="ta_shamshir_blade_04" text="Lourde lame de shamshir en acier wootz du Khorassan" />
+    <string id="ta_shamshir_guard_01" text="Fine garde croisée persane classique" />
+    <string id="ta_shamshir_guard_02" text="Garde croisée courte en larme de shamshir" />
+    <string id="ta_shamshir_guard_03" text="Garde croisée allongée ornée à facettes de shamshir" />
+    <string id="ta_shamshir_handle_01" text="Poignée classique en corne sombre à crosse de shamshir" />
+    <string id="ta_shamshir_handle_02" text="Poignée de cavalerie en cuir de shamshir" />
+    <string id="ta_shamshir_handle_03" text="Poignée royale de shamshir en bois clair à facettes" />
+    <string id="ta_shamshir_pommel_01" text="Calotte métallique rivetée en bec" />
+    <string id="ta_shamshir_pommel_02" text="Pommeau calotte persan à facettes" />
+    <string id="ta_shamshir_item_01" text="Ardillon" />
+    <string id="ta_shamshir_item_04" text="Shamshir" />
+    <string id="ta_warhammer_blade_01" text="Tête de marteau d'armes bec-de-corbin" />
+    <string id="ta_warhammer_blade_02" text="Tête de marteau de Lucerne" />
+    <string id="ta_warhammer_blade_03" text="Tête compacte de marteau chevaleresque" />
+    <string id="ta_warhammer_blade_04" text="Lourde tête gothique de marteau d'hast" />
+    <string id="ta_warhammer_handle_01" text="Manche en frêne de marteau d'armes à attelles" />
+    <string id="ta_warhammer_handle_02" text="Manche court de cavalier gainé de cuir" />
+    <string id="ta_warhammer_handle_03" text="Hampe en chêne de marteau d'armes à deux mains" />
+    <string id="ta_warhammer_pommel_01" text="Sabot de talon plat en acier à bouton" />
+    <string id="ta_warhammer_pommel_02" text="Virole de talon conique à pointe" />
+    <string id="ta_warhammer_item_01" text="Cuirassé" />
+    <string id="ta_warhammer_item_05" text="Marteau d'armes" />
+    <string id="ta_warhammer_item_13" text="Marteau d'armes à deux mains" />
+    <string id="ta_yatagan_blade_01" text="Lame classique en S de yatagan de janissaire" />
+    <string id="ta_yatagan_blade_02" text="Lourde lame balkanique très recourbée de yatagan" />
+    <string id="ta_yatagan_blade_03" text="Longue lame de palais de yatagan à double gouttière" />
+    <string id="ta_yatagan_blade_04" text="Lame anatolienne à dos droit de yatagan" />
+    <string id="ta_yatagan_guard_01" text="Mitre ottomane ailée en bronze" />
+    <string id="ta_yatagan_guard_02" text="Mitre-virole en acier forgé de yatagan" />
+    <string id="ta_yatagan_guard_03" text="Mitre balkanique nervurée à demi-garde" />
+    <string id="ta_yatagan_handle_01" text="Poignée classique à oreilles en bois sombre de yatagan" />
+    <string id="ta_yatagan_handle_02" text="Poignée de yatagan en frêne à rosettes de bronze" />
+    <string id="ta_yatagan_handle_03" text="Poignée de campagne de janissaire gainée de cuir" />
+    <string id="ta_yatagan_pommel_01" text="Pommeau compact à oreilles kulak" />
+    <string id="ta_yatagan_pommel_02" text="Grand pommeau ailé à oreilles balkaniques" />
+    <string id="ta_yatagan_item_01" text="Janissaire" />
+    <string id="ta_yatagan_item_02" text="Yatagan" />
+    <string id="ta_zweihander_blade_01" text="Lame droite d'espadon de lansquenet" />
+    <string id="ta_zweihander_blade_02" text="Lame ondulée d'espadon flamberge" />
+    <string id="ta_zweihander_blade_03" text="Lame allongée d'espadon à double gouttière" />
+    <string id="ta_zweihander_blade_04" text="Lourde et large lame de schlachtschwert" />
+    <string id="ta_zweihander_guard_01" text="Large garde droite à anneaux de lansquenet" />
+    <string id="ta_zweihander_guard_02" text="Garde en S d'espadon à doubles anneaux" />
+    <string id="ta_zweihander_guard_03" text="Lourde garde nervurée d'espadon à quillons rabattus" />
+    <string id="ta_zweihander_handle_01" text="Fusée en cuir nervuré cordé de lansquenet" />
+    <string id="ta_zweihander_handle_02" text="Longue fusée impériale à anneaux multiples" />
+    <string id="ta_zweihander_handle_03" text="Lourde fusée de bataille en cuir renforcée" />
+    <string id="ta_zweihander_pommel_01" text="Pommeau contrepoids piriforme à facettes" />
+    <string id="ta_zweihander_pommel_02" text="Lourd pommeau contrepoids discoïde nervuré" />
+    <string id="ta_zweihander_item_01" text="Espadon" />
+    <string id="ta_zweihander_item_07" text="Fleuron" />
+  </strings>
+</base>

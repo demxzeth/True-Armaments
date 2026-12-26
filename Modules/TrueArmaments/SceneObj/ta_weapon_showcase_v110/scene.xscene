@@ -1,0 +1,1378 @@
+<?xml version="1.0"?>
+<scene name="ta_weapon_showcase_v110" version="2">
+	<environment_properties>
+		<property name="physics_world_min" value="-50.000, -50.000"/>
+		<property name="physics_world_max_" value="120.000, 120.000"/>
+		<property name="north_angle" value="0.000"/>
+		<property name="is_indoors" value="false"/>
+		<property name="is_fixed_atmosphere" value="false"/>
+		<property name="horizon_material_name" value=""/>
+		<property name="ground_color" value="0.250, 0.250, 0.250"/>
+		<sound_properties>
+			<property name="reverb_definition" value=""/>
+			<property name="reverb_wetness" value="0.000"/>
+			<property name="ambient_sound" value=""/>
+			<property name="ambient_sound_uses_scene_params" value="false"/>
+		</sound_properties>
+		<atmosphere_properties>
+			<property name="atmosphere_name" value="TOD_12_00_SemiCloudy"/>
+			<property name="wind" value="0.000000, 0.000000"/>
+		</atmosphere_properties>
+		<water_properties>
+			<property name="water_level" value="-100.000"/>
+			<property name="water_texture_tile" value="1.000"/>
+			<property name="water_normalmap_speed" value="1.000"/>
+			<property name="water_detail_normalmap_scale" value="1.000"/>
+			<property name="water_detail_normalmap_speed" value="1.000"/>
+			<property name="water_detail_normalmap_power" value="1.000"/>
+			<property name="water_material" value="river_flow"/>
+			<property name="water_color" value="0.000, 0.000, 0.000"/>
+		</water_properties>
+	</environment_properties>
+	<entities>
+		<game_entity name="flagship_ta_ahlspiess_item_01_pommel">
+			<transform position="0.000, 0.000, 0.230" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_ahlspiess_item_01_handle">
+			<transform position="0.000, 0.000, 1.055" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_ahlspiess_item_01_blade">
+			<transform position="0.000, 0.000, 2.270" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_braquemart_item_01_pommel">
+			<transform position="1.450, 0.000, 0.200" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_braquemart_item_01_handle">
+			<transform position="1.450, 0.000, 0.278" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_braquemart_item_01_guard">
+			<transform position="1.450, 0.000, 0.340" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_braquemart_item_01_blade">
+			<transform position="1.450, 0.000, 0.665" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_chekan_item_01_pommel">
+			<transform position="2.900, 0.000, 0.207" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_chekan_item_01_handle">
+			<transform position="2.900, 0.000, 0.584" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_chekan_item_01_blade">
+			<transform position="2.900, 0.000, 0.994" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_estoc_item_01_pommel">
+			<transform position="4.350, 0.000, 0.216" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_estoc_item_01_handle">
+			<transform position="4.350, 0.000, 0.382" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_estoc_item_01_guard">
+			<transform position="4.350, 0.000, 0.518" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_estoc_item_01_blade">
+			<transform position="4.350, 0.000, 1.034" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_godendag_item_06_pommel">
+			<transform position="5.800, 0.000, 0.235" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_godendag_item_06_handle">
+			<transform position="5.800, 0.000, 1.065" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_godendag_item_06_blade">
+			<transform position="5.800, 0.000, 2.010" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_grossmesser_item_01_pommel">
+			<transform position="7.250, 0.000, 0.208" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_grossmesser_item_01_handle">
+			<transform position="7.250, 0.000, 0.363" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_grossmesser_item_01_guard">
+			<transform position="7.250, 0.000, 0.496" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_grossmesser_item_01_blade">
+			<transform position="7.250, 0.000, 0.962" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_morningstar_item_01_pommel">
+			<transform position="8.700, 0.000, 0.210" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_morningstar_item_01_handle">
+			<transform position="8.700, 0.000, 0.510" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_morningstar_item_01_blade">
+			<transform position="8.700, 0.000, 0.890" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_pulwar_item_01_pommel">
+			<transform position="10.150, 0.000, 0.206" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_pulwar_item_01_handle">
+			<transform position="10.150, 0.000, 0.285" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_pulwar_item_01_guard">
+			<transform position="10.150, 0.000, 0.343" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_pulwar_item_01_blade">
+			<transform position="10.150, 0.000, 0.749" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_schiavona_item_01_pommel">
+			<transform position="11.600, 0.000, 0.203" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_schiavona_item_01_handle">
+			<transform position="11.600, 0.000, 0.283" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_schiavona_item_01_guard">
+			<transform position="11.600, 0.000, 0.346" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_guard_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_schiavona_item_01_blade">
+			<transform position="11.600, 0.000, 0.791" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_yatagan_item_01_pommel">
+			<transform position="13.050, 0.000, 0.204" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_yatagan_item_01_handle">
+			<transform position="13.050, 0.000, 0.290" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_yatagan_item_01_guard">
+			<transform position="13.050, 0.000, 0.358" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="flagship_ta_yatagan_item_01_blade">
+			<transform position="13.050, 0.000, 0.674" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_ahlspiess_item_07_pommel">
+			<transform position="0.000, 2.600, 0.240" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_ahlspiess_item_07_handle">
+			<transform position="0.000, 2.600, 1.025" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_ahlspiess_item_07_blade">
+			<transform position="0.000, 2.600, 2.160" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_braquemart_item_02_pommel">
+			<transform position="1.450, 2.600, 0.202" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_braquemart_item_02_handle">
+			<transform position="1.450, 2.600, 0.279" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_braquemart_item_02_guard">
+			<transform position="1.450, 2.600, 0.339" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_braquemart_item_02_blade">
+			<transform position="1.450, 2.600, 0.653" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_chekan_item_02_pommel">
+			<transform position="2.900, 2.600, 0.210" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_chekan_item_02_handle">
+			<transform position="2.900, 2.600, 0.560" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_chekan_item_02_blade">
+			<transform position="2.900, 2.600, 0.945" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_estoc_item_07_pommel">
+			<transform position="4.350, 2.600, 0.212" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_estoc_item_07_handle">
+			<transform position="4.350, 2.600, 0.365" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_estoc_item_07_guard">
+			<transform position="4.350, 2.600, 0.490" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_estoc_item_07_blade">
+			<transform position="4.350, 2.600, 1.025" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_godendag_item_07_pommel">
+			<transform position="5.800, 2.600, 0.220" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_godendag_item_07_handle">
+			<transform position="5.800, 2.600, 0.935" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_godendag_item_07_blade">
+			<transform position="5.800, 2.600, 1.800" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_grossmesser_item_02_pommel">
+			<transform position="7.250, 2.600, 0.204" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_grossmesser_item_02_handle">
+			<transform position="7.250, 2.600, 0.348" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_grossmesser_item_02_guard">
+			<transform position="7.250, 2.600, 0.473" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_grossmesser_item_02_blade">
+			<transform position="7.250, 2.600, 0.968" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_morningstar_item_02_pommel">
+			<transform position="8.700, 2.600, 0.207" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_morningstar_item_02_handle">
+			<transform position="8.700, 2.600, 0.514" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_morningstar_item_02_blade">
+			<transform position="8.700, 2.600, 0.899" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_partisan_item_01_pommel">
+			<transform position="10.150, 2.600, 0.247" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_halberd_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_partisan_item_01_handle">
+			<transform position="10.150, 2.600, 1.290" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_halberd_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_partisan_item_01_blade">
+			<transform position="10.150, 2.600, 2.545" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_partisan_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_pulwar_item_02_pommel">
+			<transform position="11.600, 2.600, 0.204" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_pulwar_item_02_handle">
+			<transform position="11.600, 2.600, 0.280" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_pulwar_item_02_guard">
+			<transform position="11.600, 2.600, 0.337" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_pulwar_item_02_blade">
+			<transform position="11.600, 2.600, 0.762" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_schiavona_item_02_pommel">
+			<transform position="13.050, 2.600, 0.205" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_schiavona_item_02_handle">
+			<transform position="13.050, 2.600, 0.285" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_schiavona_item_02_guard">
+			<transform position="13.050, 2.600, 0.345" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_schiavona_item_02_blade">
+			<transform position="13.050, 2.600, 0.775" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_yatagan_item_02_pommel">
+			<transform position="14.500, 2.600, 0.199" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_yatagan_item_02_handle">
+			<transform position="14.500, 2.600, 0.278" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_yatagan_item_02_guard">
+			<transform position="14.500, 2.600, 0.343" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="standard_ta_yatagan_item_02_blade">
+			<transform position="14.500, 2.600, 0.668" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_ahlspiess_blade_01">
+			<transform position="0.000, 6.000, 0.590" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_ahlspiess_blade_02">
+			<transform position="1.050, 6.000, 0.620" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_ahlspiess_blade_03">
+			<transform position="2.100, 6.000, 0.560" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_ahlspiess_blade_04">
+			<transform position="3.150, 6.000, 0.580" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_ahlspiess_handle_01">
+			<transform position="4.200, 6.000, 0.875" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_ahlspiess_handle_02">
+			<transform position="5.250, 6.000, 0.925" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_ahlspiess_handle_03">
+			<transform position="6.300, 6.000, 0.990" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_ahlspiess_pommel_01">
+			<transform position="7.350, 6.000, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_ahlspiess_pommel_02">
+			<transform position="8.400, 6.000, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_ahlspiess_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_blade_01">
+			<transform position="0.000, 8.300, 0.470" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_blade_01_scabbard">
+			<transform position="1.050, 8.300, 0.470" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_blade_01_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_blade_02">
+			<transform position="2.100, 8.300, 0.460" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_blade_02_scabbard">
+			<transform position="3.150, 8.300, 0.460" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_blade_02_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_blade_03">
+			<transform position="4.200, 8.300, 0.450" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_blade_03_scabbard">
+			<transform position="5.250, 8.300, 0.450" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_blade_03_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_blade_04">
+			<transform position="6.300, 8.300, 0.500" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_blade_04_scabbard">
+			<transform position="7.350, 8.300, 0.500" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_blade_04_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_guard_01">
+			<transform position="8.400, 8.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_guard_02">
+			<transform position="9.450, 8.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_guard_03">
+			<transform position="10.500, 8.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_guard_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_handle_01">
+			<transform position="11.550, 8.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_handle_02">
+			<transform position="12.600, 8.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_handle_03">
+			<transform position="13.650, 8.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_pommel_01">
+			<transform position="14.700, 8.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_braquemart_pommel_02">
+			<transform position="15.750, 8.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_braquemart_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_chekan_blade_01">
+			<transform position="0.000, 10.600, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_chekan_blade_02">
+			<transform position="1.050, 10.600, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_chekan_blade_03">
+			<transform position="2.100, 10.600, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_chekan_blade_04">
+			<transform position="3.150, 10.600, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_chekan_handle_01">
+			<transform position="4.200, 10.600, 0.470" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_chekan_handle_02">
+			<transform position="5.250, 10.600, 0.450" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_chekan_handle_03">
+			<transform position="6.300, 10.600, 0.500" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_chekan_pommel_01">
+			<transform position="7.350, 10.600, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_chekan_pommel_02">
+			<transform position="8.400, 10.600, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_chekan_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_estoc_blade_01">
+			<transform position="0.000, 12.900, 0.660" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_estoc_blade_02">
+			<transform position="1.050, 12.900, 0.680" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_estoc_blade_03">
+			<transform position="2.100, 12.900, 0.640" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_estoc_blade_04">
+			<transform position="3.150, 12.900, 0.710" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_estoc_guard_01">
+			<transform position="4.200, 12.900, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_estoc_guard_02">
+			<transform position="5.250, 12.900, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_estoc_guard_03">
+			<transform position="6.300, 12.900, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_guard_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_estoc_handle_01">
+			<transform position="7.350, 12.900, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_estoc_handle_02">
+			<transform position="8.400, 12.900, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_estoc_handle_03">
+			<transform position="9.450, 12.900, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_estoc_pommel_01">
+			<transform position="10.500, 12.900, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_estoc_pommel_02">
+			<transform position="11.550, 12.900, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_estoc_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_guard_01">
+			<transform position="0.000, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_guard_02">
+			<transform position="1.050, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_guard_03">
+			<transform position="2.100, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_guard_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_guard_04">
+			<transform position="3.150, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_guard_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_guard_05">
+			<transform position="4.200, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_guard_05"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_guard_06">
+			<transform position="5.250, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_guard_06"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_guard_07">
+			<transform position="6.300, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_guard_07"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_guard_08">
+			<transform position="7.350, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_guard_08"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_handle_01">
+			<transform position="8.400, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_handle_02">
+			<transform position="9.450, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_handle_03">
+			<transform position="10.500, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_handle_04">
+			<transform position="11.550, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_handle_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_handle_05">
+			<transform position="12.600, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_handle_05"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_handle_06">
+			<transform position="13.650, 15.200, 0.430" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_handle_06"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_handle_07">
+			<transform position="14.700, 15.200, 0.925" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_handle_07"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_handle_08">
+			<transform position="15.750, 15.200, 0.850" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_handle_08"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_pommel_01">
+			<transform position="16.800, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_pommel_02">
+			<transform position="17.850, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_pommel_03">
+			<transform position="18.900, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_pommel_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_pommel_04">
+			<transform position="19.950, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_pommel_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_pommel_05">
+			<transform position="21.000, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_pommel_05"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_extra_pommel_06">
+			<transform position="22.050, 15.200, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_extra_pommel_06"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_godendag_blade_01">
+			<transform position="0.000, 17.500, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_godendag_blade_02">
+			<transform position="1.050, 17.500, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_godendag_blade_03">
+			<transform position="2.100, 17.500, 0.360" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_godendag_blade_04">
+			<transform position="3.150, 17.500, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_godendag_handle_01">
+			<transform position="4.200, 17.500, 0.825" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_godendag_handle_02">
+			<transform position="5.250, 17.500, 0.875" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_godendag_handle_03">
+			<transform position="6.300, 17.500, 0.925" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_godendag_pommel_01">
+			<transform position="7.350, 17.500, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_godendag_pommel_02">
+			<transform position="8.400, 17.500, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_godendag_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_grossmesser_blade_01">
+			<transform position="0.000, 19.800, 0.610" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_grossmesser_blade_02">
+			<transform position="1.050, 19.800, 0.640" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_grossmesser_blade_03">
+			<transform position="2.100, 19.800, 0.575" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_grossmesser_blade_04">
+			<transform position="3.150, 19.800, 0.600" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_grossmesser_guard_01">
+			<transform position="4.200, 19.800, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_grossmesser_guard_02">
+			<transform position="5.250, 19.800, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_grossmesser_guard_03">
+			<transform position="6.300, 19.800, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_guard_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_grossmesser_handle_01">
+			<transform position="7.350, 19.800, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_grossmesser_handle_02">
+			<transform position="8.400, 19.800, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_grossmesser_handle_03">
+			<transform position="9.450, 19.800, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_grossmesser_pommel_01">
+			<transform position="10.500, 19.800, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_grossmesser_pommel_02">
+			<transform position="11.550, 19.800, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_grossmesser_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_morningstar_blade_01">
+			<transform position="0.000, 22.100, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_morningstar_blade_02">
+			<transform position="1.050, 22.100, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_morningstar_blade_03">
+			<transform position="2.100, 22.100, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_morningstar_blade_04">
+			<transform position="3.150, 22.100, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_morningstar_handle_01">
+			<transform position="4.200, 22.100, 0.430" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_morningstar_handle_02">
+			<transform position="5.250, 22.100, 0.420" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_morningstar_handle_03">
+			<transform position="6.300, 22.100, 0.470" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_morningstar_pommel_01">
+			<transform position="7.350, 22.100, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_morningstar_pommel_02">
+			<transform position="8.400, 22.100, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_morningstar_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_partisan_blade_01">
+			<transform position="0.000, 24.400, 0.430" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_partisan_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_partisan_blade_02">
+			<transform position="1.050, 24.400, 0.470" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_partisan_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_partisan_blade_03">
+			<transform position="2.100, 24.400, 0.450" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_partisan_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_blade_01">
+			<transform position="0.000, 26.700, 0.550" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_blade_01_scabbard">
+			<transform position="1.050, 26.700, 0.550" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_blade_01_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_blade_02">
+			<transform position="2.100, 26.700, 0.540" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_blade_02_scabbard">
+			<transform position="3.150, 26.700, 0.540" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_blade_02_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_blade_03">
+			<transform position="4.200, 26.700, 0.570" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_blade_03_scabbard">
+			<transform position="5.250, 26.700, 0.570" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_blade_03_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_blade_04">
+			<transform position="6.300, 26.700, 0.530" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_blade_04_scabbard">
+			<transform position="7.350, 26.700, 0.530" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_blade_04_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_guard_01">
+			<transform position="8.400, 26.700, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_guard_02">
+			<transform position="9.450, 26.700, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_guard_03">
+			<transform position="10.500, 26.700, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_guard_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_handle_01">
+			<transform position="11.550, 26.700, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_handle_02">
+			<transform position="12.600, 26.700, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_handle_03">
+			<transform position="13.650, 26.700, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_pommel_01">
+			<transform position="14.700, 26.700, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_pulwar_pommel_02">
+			<transform position="15.750, 26.700, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_pulwar_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_blade_01">
+			<transform position="0.000, 29.000, 0.590" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_blade_01_scabbard">
+			<transform position="1.050, 29.000, 0.590" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_blade_01_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_blade_02">
+			<transform position="2.100, 29.000, 0.575" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_blade_02_scabbard">
+			<transform position="3.150, 29.000, 0.575" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_blade_02_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_blade_03">
+			<transform position="4.200, 29.000, 0.595" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_blade_03_scabbard">
+			<transform position="5.250, 29.000, 0.595" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_blade_03_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_blade_04">
+			<transform position="6.300, 29.000, 0.610" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_blade_04_scabbard">
+			<transform position="7.350, 29.000, 0.610" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_blade_04_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_guard_01">
+			<transform position="8.400, 29.000, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_guard_02">
+			<transform position="9.450, 29.000, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_guard_03">
+			<transform position="10.500, 29.000, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_guard_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_handle_01">
+			<transform position="11.550, 29.000, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_handle_02">
+			<transform position="12.600, 29.000, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_handle_03">
+			<transform position="13.650, 29.000, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_pommel_01">
+			<transform position="14.700, 29.000, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_schiavona_pommel_02">
+			<transform position="15.750, 29.000, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_schiavona_pommel_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_blade_01">
+			<transform position="0.000, 31.300, 0.460" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_blade_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_blade_01_scabbard">
+			<transform position="1.050, 31.300, 0.460" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_blade_01_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_blade_02">
+			<transform position="2.100, 31.300, 0.440" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_blade_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_blade_02_scabbard">
+			<transform position="3.150, 31.300, 0.440" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_blade_02_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_blade_03">
+			<transform position="4.200, 31.300, 0.490" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_blade_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_blade_03_scabbard">
+			<transform position="5.250, 31.300, 0.490" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_blade_03_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_blade_04">
+			<transform position="6.300, 31.300, 0.470" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_blade_04"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_blade_04_scabbard">
+			<transform position="7.350, 31.300, 0.470" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_blade_04_scabbard"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_guard_01">
+			<transform position="8.400, 31.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_guard_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_guard_02">
+			<transform position="9.450, 31.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_guard_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_guard_03">
+			<transform position="10.500, 31.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_guard_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_handle_01">
+			<transform position="11.550, 31.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_handle_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_handle_02">
+			<transform position="12.600, 31.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_handle_02"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_handle_03">
+			<transform position="13.650, 31.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_handle_03"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_pommel_01">
+			<transform position="14.700, 31.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_pommel_01"/>
+			</components>
+		</game_entity>
+		<game_entity name="piece_ta_yatagan_pommel_02">
+			<transform position="15.750, 31.300, 0.350" rotation_euler="0.000, 0.000, 0.000" scale="1.000, 1.000, 1.000"/>
+			<components>
+				<meta_mesh_component name="ta_yatagan_pommel_02"/>
+			</components>
+		</game_entity>
+	</entities>
+</scene>

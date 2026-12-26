@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Türkçe" />
+  </tags>
+  <strings>
+    <string id="ta_ahlspiess_blade_01" text="Viyana Klasik Rondelli Ahlspiess Ucu" />
+    <string id="ta_ahlspiess_blade_02" text="Gotik Oluklu Rondel İğne Ahlspiess Ucu" />
+    <string id="ta_ahlspiess_blade_03" text="İsviçre Eşkenar Kancalı Ahlspiess Ucu" />
+    <string id="ta_ahlspiess_blade_04" text="Graz Konik Siperli Zırhdelen Ahlspiess Ucu" />
+    <string id="ta_ahlspiess_handle_01" text="Yan Şeritli Sekizgen Dişbudak Ahlspiess Sapı" />
+    <string id="ta_ahlspiess_handle_02" text="Burgu Sarımlı Kara Meşe Ahlspiess Sapı" />
+    <string id="ta_ahlspiess_handle_03" text="Demir Çemberli Uzun Ahlspiess Sapı" />
+    <string id="ta_ahlspiess_pommel_01" text="Fasetli Konik Dipçik Sivrisi" />
+    <string id="ta_ahlspiess_pommel_02" text="Bronz Kenarlı Ağır Denge Dipçiği" />
+    <string id="ta_ahlspiess_item_01" text="Zırhdelen" />
+    <string id="ta_ahlspiess_item_07" text="Ahlspiess" />
+    <string id="ta_bardiche_blade_01" text="Streltsi Hilal Berdiş Baltası" />
+    <string id="ta_bardiche_blade_02" text="Ağır Delikli Streltsi Berdiş Baltası" />
+    <string id="ta_bardiche_blade_03" text="Kısa Sınır Berdiş Baltası" />
+    <string id="ta_bardiche_blade_04" text="Kuzey Geniş Fasetli Berdiş Baltası" />
+    <string id="ta_bardiche_handle_01" text="Düz Dişbudak Berdiş Sapı" />
+    <string id="ta_bardiche_handle_02" text="Eğri Deri Sarımlı Streltsi Sapı" />
+    <string id="ta_bardiche_handle_03" text="Demir Çemberli Kara Meşe Sap" />
+    <string id="ta_bardiche_pommel_01" text="Konik Demir Dipçik Sivrisi" />
+    <string id="ta_bardiche_pommel_02" text="Fasetli Çelik Dipçik Başlığı" />
+    <string id="ta_bardiche_item_01" text="Drujinnik" />
+    <string id="ta_bardiche_item_03" text="Kuzey Berdişi" />
+    <string id="ta_billhook_blade_01" text="Klasik İngiliz Kancalı Teber Başı" />
+    <string id="ta_billhook_blade_02" text="İtalyan Muhafız Roncone Başı" />
+    <string id="ta_billhook_blade_03" text="Piyade Satır Kancalı Teber Başı" />
+    <string id="ta_billhook_blade_04" text="Süvari Karşıtı Çift Kancalı Teber Başı" />
+    <string id="ta_billhook_handle_01" text="Sade Dişbudak Kancalı Teber Sapı" />
+    <string id="ta_billhook_handle_02" text="Yan Şeritli Güçlendirilmiş Teber Sapı" />
+    <string id="ta_billhook_handle_03" text="Muhafız Deri Sarımlı Demir Halkalı Sap" />
+    <string id="ta_billhook_pommel_01" text="Konik Demir Dipçik Sivrisi" />
+    <string id="ta_billhook_pommel_02" text="Düz Demir Dipçik Bileziği" />
+    <string id="ta_billhook_item_01" text="Kanca" />
+    <string id="ta_billhook_item_07" text="Kancalı Teber" />
+    <string id="ta_braquemart_blade_01" text="Landsknecht Çift Oluklu Katzbalger Namlusu" />
+    <string id="ta_braquemart_blade_02" text="Geniş Cinquedea-Braquemart Mızrak Uçlu Namlu" />
+    <string id="ta_braquemart_blade_03" text="Tek Ağızlı Kesik Uçlu Braquemart Namlusu" />
+    <string id="ta_braquemart_blade_04" text="Ağır Uzun Altıgen Katzbalger Namlusu" />
+    <string id="ta_braquemart_guard_01" text="Burmalı Sekiz Biçimli Katzbalger Balçağı" />
+    <string id="ta_braquemart_guard_02" text="Açık S-Kıvrımlı Palamut Braquemart Balçağı" />
+    <string id="ta_braquemart_guard_03" text="Subay Delikli Kabuk Sekiz Balçağı" />
+    <string id="ta_braquemart_handle_01" text="Oluklu Kara Meşe Katzbalger Kabzası" />
+    <string id="ta_braquemart_handle_02" text="İnce Belli Nervürlü Deri Braquemart Kabzası" />
+    <string id="ta_braquemart_handle_03" text="Burgu Dişbudak Landsknecht Kabzası" />
+    <string id="ta_braquemart_pommel_01" text="Yelpaze Biçimli Katzbalger Kabza Başlığı" />
+    <string id="ta_braquemart_pommel_02" text="Üç Loblu Bronz Kakmalı Taç Kabza Başlığı" />
+    <string id="ta_braquemart_item_01" text="Kavgacı" />
+    <string id="ta_braquemart_item_02" text="Braquemart" />
+    <string id="ta_chekan_blade_01" text="Leh Nadziak Kuzgun Gagası Başı" />
+    <string id="ta_chekan_blade_02" text="Moskova Düz Çekan Başı" />
+    <string id="ta_chekan_blade_03" text="Doğu Sivri Uçlu Klevets Başı" />
+    <string id="ta_chekan_blade_04" text="Ağır Nacak-Çekan Kuzgun Gagası Başı" />
+    <string id="ta_chekan_handle_01" text="Yan Şeritli Dişbudak Çekan Sapı" />
+    <string id="ta_chekan_handle_02" text="Hüsar Tam Çelik Fasetli Sap" />
+    <string id="ta_chekan_handle_03" text="Bronz Çemberli Kara Meşe Çekan Sapı" />
+    <string id="ta_chekan_pommel_01" text="Konik Kayış Halkalı Dipçik Bileziği" />
+    <string id="ta_chekan_pommel_02" text="Fasetli Bronz Denge Topuzu" />
+    <string id="ta_chekan_item_01" text="Kuzgun Gagası" />
+    <string id="ta_chekan_item_02" text="Savaş Çekanı" />
+    <string id="ta_dane_axe_blade_01" text="Klasik Petersen Tip M Danimarka Baltası Başı" />
+    <string id="ta_dane_axe_blade_02" text="Dar Zırh Delici Danimarka Baltası Başı" />
+    <string id="ta_dane_axe_blade_03" text="Geniş Sakallı İri Balta Başı" />
+    <string id="ta_dane_axe_blade_04" text="Süslü Huskarl Boynuzlu Danimarka Baltası Başı" />
+    <string id="ta_dane_axe_handle_01" text="Uzun Dişbudak Danimarka Baltası Sapı" />
+    <string id="ta_dane_axe_handle_02" text="Demir Yan Şeritli Fasetli Meşe Sap" />
+    <string id="ta_dane_axe_handle_03" text="Deri Sarımlı Savaş Dişbudak Sapı" />
+    <string id="ta_dane_axe_pommel_01" text="Konik Demir Dipçik Sivrisi" />
+    <string id="ta_dane_axe_pommel_02" text="Güçlendirilmiş Düz Demir Dipçik Başlığı" />
+    <string id="ta_dane_axe_item_01" text="Biçici" />
+    <string id="ta_dane_axe_item_07" text="Danimarka Baltası" />
+    <string id="ta_estoc_blade_01" text="Dört Köşe İçbükey Oluklu Panzerstecher Namlusu" />
+    <string id="ta_estoc_blade_02" text="Burgonya Yarı Kılıç Rikassolu Estok Namlusu" />
+    <string id="ta_estoc_blade_03" text="Üçgen Oluklu Turnuva Stocco Namlusu" />
+    <string id="ta_estoc_blade_04" text="Ağır Zırh Delici Koncerz-Estok Namlusu" />
+    <string id="ta_estoc_guard_01" text="Yan Halkalı Haç Estok Balçağı" />
+    <string id="ta_estoc_guard_02" text="Kıvrımlı Şövalye Çift Halkalı Estok Balçağı" />
+    <string id="ta_estoc_guard_03" text="S-Kıvrımlı Rondel Siperli Estok Balçağı" />
+    <string id="ta_estoc_handle_01" text="İnce Belli Deri Çift Elli Estok Kabzası" />
+    <string id="ta_estoc_handle_02" text="Burgu Oluklu Bronz Bilezikli Estok Kabzası" />
+    <string id="ta_estoc_handle_03" text="Sekizgen Kara Meşe ve Demir Çemberli Kabza" />
+    <string id="ta_estoc_pommel_01" text="Fasetli Armut Estok Topuzu" />
+    <string id="ta_estoc_pommel_02" text="Gotik Balık Kuyruğu Denge Topuzu" />
+    <string id="ta_estoc_item_01" text="İğne" />
+    <string id="ta_estoc_item_07" text="Estok" />
+    <string id="ta_extra_guard_01" text="Gotik Çift Halkalı Haç Balçak" />
+    <string id="ta_extra_guard_02" text="Kıvrımlı Parmak Yaylı D-Balçak" />
+    <string id="ta_extra_guard_03" text="Burmalı Boynuzlu Haç Balçak" />
+    <string id="ta_extra_guard_04" text="Uzun Doğu Sarkık Kollu Balçak" />
+    <string id="ta_extra_guard_05" text="Bozkır Nervürlü Disk Balçak" />
+    <string id="ta_extra_guard_06" text="Çift İstiridye Kabuğu Balçak" />
+    <string id="ta_extra_guard_07" text="Gönderli Silah Rondel Siperlik" />
+    <string id="ta_extra_guard_08" text="Gönderli Silah Yakalı Yan Şerit Siper" />
+    <string id="ta_extra_handle_01" text="Sicim Sarımlı Baklava Desenli Kabza" />
+    <string id="ta_extra_handle_02" text="Tabanca Eğimli Doğu Kabzası" />
+    <string id="ta_extra_handle_03" text="Tam Çelik Oluklu Kabza" />
+    <string id="ta_extra_handle_04" text="Çift Boğumlu Şövalye Kabzası" />
+    <string id="ta_extra_handle_05" text="Çemberli Uzun Zweihänder Kabzası" />
+    <string id="ta_extra_handle_06" text="Demir Şeritli Gürz Sapı" />
+    <string id="ta_extra_handle_07" text="Tam Yan Şeritli Gönderli Silah Sapı" />
+    <string id="ta_extra_handle_08" text="Ağır Çemberli Savaş Gönderi" />
+    <string id="ta_extra_pommel_01" text="Burmalı Gotik Armut Topuz" />
+    <string id="ta_extra_pommel_02" text="İçbükey Oluklu Tekerlek Topuz" />
+    <string id="ta_extra_pommel_03" text="Eğri Kılıç Kuşbaşı Kabza Başlığı" />
+    <string id="ta_extra_pommel_04" text="Üç Loblu Kayış Halkalı Topuz" />
+    <string id="ta_extra_pommel_05" text="Gönderli Silah Dilimli Dipçik Sivrisi" />
+    <string id="ta_extra_pommel_06" text="Ağır Gönderli Silah Denge Başlığı" />
+    <string id="ta_falchion_blade_01" text="Conyers Satır Falchion Namlusu" />
+    <string id="ta_falchion_blade_02" text="Thorpe Kesik Uçlu Falchion Namlusu" />
+    <string id="ta_falchion_blade_03" text="Ağır Oluklu Savaş Falchion Namlusu" />
+    <string id="ta_falchion_blade_04" text="Venedik Dişli Messer-Falchion Namlusu" />
+    <string id="ta_falchion_guard_01" text="Dövme Düz Falchion Haç Balçağı" />
+    <string id="ta_falchion_guard_02" text="S-Kıvrımlı Gotik Yonca Haç Balçağı" />
+    <string id="ta_falchion_guard_03" text="Venedik Parmak Yaylı ve Kabuklu Balçak" />
+    <string id="ta_falchion_handle_01" text="Tornalı Fıçı Dişbudak Falchion Kabzası" />
+    <string id="ta_falchion_handle_02" text="Sicim Sarımlı Nervürlü Deri Kabza" />
+    <string id="ta_falchion_handle_03" text="Perçinli Messer Kaplama Kabza" />
+    <string id="ta_falchion_pommel_01" text="Pahlı Tekerlek Disk Topuz" />
+    <string id="ta_falchion_pommel_02" text="Fasetli Balık Kuyruğu Gaga Topuz" />
+    <string id="ta_falchion_item_01" text="Kasap" />
+    <string id="ta_falchion_item_07" text="Savaş Falchionu" />
+    <string id="ta_flanged_mace_blade_01" text="Altı Dilimli Gotik Şeşper Başı" />
+    <string id="ta_flanged_mace_blade_02" text="Yedi Dilimli Zırh Delici Bozdoğan Başı" />
+    <string id="ta_flanged_mace_blade_03" text="Sekiz Dilimli Doğu Bozdoğan Başı" />
+    <string id="ta_flanged_mace_blade_04" text="Kısa Ağır Dilimli Gürz Başı" />
+    <string id="ta_flanged_mace_blade_05" text="Seçkin Gotik Delikli Dilimli Gürz Başı" />
+    <string id="ta_flanged_mace_handle_01" text="Deri Kabzalı Fasetli Çelik Gürz Sapı" />
+    <string id="ta_flanged_mace_handle_02" text="Demir Çemberli ve Şeritli Dişbudak Gürz Sapı" />
+    <string id="ta_flanged_mace_handle_03" text="Burmalı Oluklu Çelik Gürz Sapı" />
+    <string id="ta_flanged_mace_pommel_01" text="Kayış Halkalı Fasetli Armut Topuz" />
+    <string id="ta_flanged_mace_pommel_02" text="Konik Sivri Gürz Topuzu" />
+    <string id="ta_flanged_mace_item_01" text="Gök Gürültüsü" />
+    <string id="ta_flanged_mace_item_06" text="Şeşper" />
+    <string id="ta_glaive_blade_01" text="İtalyan Eğri Glaive Namlusu" />
+    <string id="ta_glaive_blade_02" text="Dar Zırh Delici Glaive Namlusu" />
+    <string id="ta_glaive_blade_03" text="Geniş Biçici Glaive Namlusu" />
+    <string id="ta_glaive_blade_04" text="Venedik Muhafız Glaive Namlusu" />
+    <string id="ta_glaive_handle_01" text="Yan Şeritli Dişbudak Glaive Sapı" />
+    <string id="ta_glaive_handle_02" text="Halkalı Güçlendirilmiş Meşe Glaive Sapı" />
+    <string id="ta_glaive_handle_03" text="Deri Tutamaklı Savaş Glaive Sapı" />
+    <string id="ta_glaive_pommel_01" text="Konik Demir Glaive Dipçik Sivrisi" />
+    <string id="ta_glaive_pommel_02" text="Fasetli Çelik Glaive Dipçik Yuvası" />
+    <string id="ta_glaive_item_01" text="Yarıcı" />
+    <string id="ta_glaive_item_07" text="Muhafız Glaive'i" />
+    <string id="ta_godendag_blade_01" text="Courtrai Çemberli Goedendag Başı" />
+    <string id="ta_godendag_blade_02" text="Dilimli ve Yan Şeritli Goedendag Başı" />
+    <string id="ta_godendag_blade_03" text="Burgonya Plançon à Picot Başı" />
+    <string id="ta_godendag_blade_04" text="Lonca Ağır Taçlı Goedendag Başı" />
+    <string id="ta_godendag_handle_01" text="Klasik Konik Dişbudak Goedendag Sapı" />
+    <string id="ta_godendag_handle_02" text="Sekizgen Kara Meşe ve Deri Goedendag Sapı" />
+    <string id="ta_godendag_handle_03" text="Demir Şeritli Lonca Goedendag Sapı" />
+    <string id="ta_godendag_pommel_01" text="Dövme Demir Dipçik Bileziği" />
+    <string id="ta_godendag_pommel_02" text="Bronz Yakalı Fasetli Sivri Dipçik Başlığı" />
+    <string id="ta_godendag_item_06" text="Brugge" />
+    <string id="ta_godendag_item_07" text="Goedendag" />
+    <string id="ta_grossmesser_blade_01" text="Landsknecht Kesik Uçlu Kriegsmesser Namlusu" />
+    <string id="ta_grossmesser_blade_02" text="İmparatorluk Çift Oluklu Kriegsmesser Namlusu" />
+    <string id="ta_grossmesser_blade_03" text="Ağır Piyade Satır Grossmesser Namlusu" />
+    <string id="ta_grossmesser_blade_04" text="Düz Bohemya Langmesser Namlusu" />
+    <string id="ta_grossmesser_guard_01" text="Kabuk Nagelli Düz Messer Haç Balçağı" />
+    <string id="ta_grossmesser_guard_02" text="Halkalı ve Nagelli S-Kıvrımlı Landsknecht Balçağı" />
+    <string id="ta_grossmesser_guard_03" text="İleri Kıvrık Kabuk Siperli Messer Balçağı" />
+    <string id="ta_grossmesser_handle_01" text="Perçinli Kara Meşe Tam Kuyruk Messer Kabzası" />
+    <string id="ta_grossmesser_handle_02" text="Eğri Deri Sarımlı Çelik Kuyruk Kabza" />
+    <string id="ta_grossmesser_handle_03" text="Oluklu Dişbudak Beş Perçinli Messer Kabzası" />
+    <string id="ta_grossmesser_pommel_01" text="Asimetrik Messer Gaga Başlığı" />
+    <string id="ta_grossmesser_pommel_02" text="Genişleyen Çelik Balık Kuyruğu Başlık" />
+    <string id="ta_grossmesser_item_01" text="Landsknecht" />
+    <string id="ta_grossmesser_item_02" text="Grossmesser" />
+    <string id="ta_guisarme_blade_01" text="Klasik Kancalı Guisarme Başı" />
+    <string id="ta_guisarme_blade_02" text="Uzun Çift Kancalı Guisarme Başı" />
+    <string id="ta_guisarme_blade_03" text="Geniş Süvari Karşıtı Guisarme Başı" />
+    <string id="ta_guisarme_blade_04" text="Hafif Piyade Guisarme Başı" />
+    <string id="ta_guisarme_handle_01" text="Yağlanmış Dişbudak Guisarme Sapı" />
+    <string id="ta_guisarme_handle_02" text="Yan Şeritli Sekizgen Meşe Guisarme Sapı" />
+    <string id="ta_guisarme_handle_03" text="Deri Sarımlı Çemberli Guisarme Sapı" />
+    <string id="ta_guisarme_pommel_01" text="Konik Demir Dipçik Sivrisi" />
+    <string id="ta_guisarme_pommel_02" text="Fasetli Sekizgen Dipçik Başlığı" />
+    <string id="ta_guisarme_item_01" text="Kemikkıran" />
+    <string id="ta_guisarme_item_07" text="Guisarme" />
+    <string id="ta_halberd_blade_01" text="Erken İsviçre Eğik Teber Başı" />
+    <string id="ta_halberd_blade_02" text="Gelişmiş Alman Mızraklı Teber Başı" />
+    <string id="ta_halberd_blade_03" text="Geniş Hilal Muhafız Teber Başı" />
+    <string id="ta_halberd_blade_04" text="Ağır Zırh Delici Baltalı Mızrak Başı" />
+    <string id="ta_halberd_handle_01" text="Uzun Yan Şeritli Fasetli Dişbudak Teber Sapı" />
+    <string id="ta_halberd_handle_02" text="Perçinli Kara Meşe Teber Sapı" />
+    <string id="ta_halberd_handle_03" text="Deri Tutamaklı Güçlendirilmiş Teber Sapı" />
+    <string id="ta_halberd_pommel_01" text="Konik Demir Teber Dipçik Sivrisi" />
+    <string id="ta_halberd_pommel_02" text="Ağır Fasetli Çelik Dipçik Başlığı" />
+    <string id="ta_halberd_item_01" text="Burç" />
+    <string id="ta_halberd_item_07" text="Piyade Teberi" />
+    <string id="ta_kilij_blade_01" text="Klasik Osmanlı Kılıç Namlusu" />
+    <string id="ta_kilij_blade_02" text="Erken Dönem Eğri Kılıç Namlusu" />
+    <string id="ta_kilij_blade_03" text="Derin Eğimli Pulat Çeliği Kılıç Namlusu" />
+    <string id="ta_kilij_blade_04" text="Ağır Süvari Yelmanlı Kılıç Namlusu" />
+    <string id="ta_kilij_guard_01" text="Klasik Baklava Kılıç Balçağı" />
+    <string id="ta_kilij_guard_02" text="Kısa Topuzlu Kılıç Balçağı" />
+    <string id="ta_kilij_guard_03" text="Süslü Uzun Tırnaklı Kılıç Balçağı" />
+    <string id="ta_kilij_handle_01" text="Klasik Boynuz Tabanca Biçimli Kılıç Kabzası" />
+    <string id="ta_kilij_handle_02" text="Parmak Oluklu Asil Kılıç Kabzası" />
+    <string id="ta_kilij_handle_03" text="Nervürlü Deri Süvari Kılıç Kabzası" />
+    <string id="ta_kilij_pommel_01" text="Perçinli Kayış Delikli Kılıç Kabza Başlığı" />
+    <string id="ta_kilij_pommel_02" text="Fasetli Osmanlı Şapka Kabza Başlığı" />
+    <string id="ta_kilij_item_01" text="Kılıç" />
+    <string id="ta_kilij_item_05" text="Eğri Kılıç" />
+    <string id="ta_morningstar_blade_01" text="Küre Dikenli Sabah Yıldızı Başı" />
+    <string id="ta_morningstar_blade_02" text="Demir Çemberli Armut Sabah Yıldızı Başı" />
+    <string id="ta_morningstar_blade_03" text="Silindirik Demir Çemberli Dikenli Topuz Başı" />
+    <string id="ta_morningstar_blade_04" text="Fasetli Çelik Yıldız Gürz Başı" />
+    <string id="ta_morningstar_handle_01" text="Yan Şeritli Dişbudak Sabah Yıldızı Sapı" />
+    <string id="ta_morningstar_handle_02" text="Rondelli Burmalı Çelik Süvari Sapı" />
+    <string id="ta_morningstar_handle_03" text="Sekizgen Çemberli Kara Meşe Sap" />
+    <string id="ta_morningstar_pommel_01" text="Dövme Demir Kayış Halkalı Topuz" />
+    <string id="ta_morningstar_pommel_02" text="Bronz Yakalı Fasetli Soğan Topuz" />
+    <string id="ta_morningstar_item_01" text="Şafak Söken" />
+    <string id="ta_morningstar_item_02" text="Sabah Yıldızı" />
+    <string id="ta_partisan_blade_01" text="İtalyan Askeri Kanatlı Partizan Ucu" />
+    <string id="ta_partisan_blade_02" text="Sakson Muhafız Delikli Partizan Ucu" />
+    <string id="ta_partisan_blade_03" text="Ağır Delikli Runka-Partizan Ucu" />
+    <string id="ta_partisan_item_01" text="Kanatlı Partizan" />
+    <string id="ta_poleaxe_blade_01" text="Klasik Şövalye Uzun Savaş Baltası Başı" />
+    <string id="ta_poleaxe_blade_02" text="Zırh Delici Bec-de-Corbin Başı" />
+    <string id="ta_poleaxe_blade_03" text="Ağır Piyade Uzun Savaş Baltası Başı" />
+    <string id="ta_poleaxe_blade_04" text="Seçkin Gotik Turnuva Uzun Baltası Başı" />
+    <string id="ta_poleaxe_handle_01" text="Yan Şeritli Fasetli Dişbudak Uzun Balta Sapı" />
+    <string id="ta_poleaxe_handle_02" text="Rondel Siperli Meşe Uzun Balta Sapı" />
+    <string id="ta_poleaxe_handle_03" text="Çelik Çemberli Güçlendirilmiş Uzun Balta Sapı" />
+    <string id="ta_poleaxe_pommel_01" text="Fasetli Konik Dipçik Sivrisi" />
+    <string id="ta_poleaxe_pommel_02" text="Düğmeli Ağır Çelik Dipçik Başlığı" />
+    <string id="ta_poleaxe_item_01" text="Mancınık" />
+    <string id="ta_poleaxe_item_07" text="Şövalye Uzun Baltası" />
+    <string id="ta_pulwar_blade_01" text="Kabil Çift Oluklu Pulvar Namlusu" />
+    <string id="ta_pulwar_blade_02" text="Ağır Kandahar Muhafız Yelmanlı Namlu" />
+    <string id="ta_pulwar_blade_03" text="Derin Eğimli Horasan Yelmanlı Pulvar Namlusu" />
+    <string id="ta_pulwar_blade_04" text="Hafif Dağ Üç Oluklu Pulvar Namlusu" />
+    <string id="ta_pulwar_guard_01" text="Klasik Sarkık Tomurcuklu Pulvar Balçağı" />
+    <string id="ta_pulwar_guard_02" text="Kraliyet Çelik Lale Kollu Pulvar Balçağı" />
+    <string id="ta_pulwar_guard_03" text="Subay Parmak Yaylı Pulvar Balçağı" />
+    <string id="ta_pulwar_handle_01" text="Klasik Tam Demir Mekik Pulvar Kabzası" />
+    <string id="ta_pulwar_handle_02" text="Fasetli Çelik ve Bronz Çemberli Pulvar Kabzası" />
+    <string id="ta_pulwar_handle_03" text="Deri Sarımlı Sefer Pulvar Kabzası" />
+    <string id="ta_pulwar_pommel_01" text="Klasik Kubbeli Kase Pulvar Başlığı" />
+    <string id="ta_pulwar_pommel_02" text="Oluklu Nilüfer Kase Pulvar Başlığı" />
+    <string id="ta_pulwar_item_01" text="Hayber" />
+    <string id="ta_pulwar_item_02" text="Pulvar" />
+    <string id="ta_schiavona_blade_01" text="Çift Oluklu Venedik Geniş Kılıç Namlusu" />
+    <string id="ta_schiavona_blade_02" text="Ağır Süvari Oluklu Schiavona Namlusu" />
+    <string id="ta_schiavona_blade_03" text="Tek Ağızlı Sırtlı Schiavona Namlusu" />
+    <string id="ta_schiavona_blade_04" text="Baklava Kesitli Subay Schiavona Namlusu" />
+    <string id="ta_schiavona_guard_01" text="Erken Kafesli Venedik Sepet Balçağı" />
+    <string id="ta_schiavona_guard_02" text="Tam Venedik Baklava Örgülü Sepet Balçağı" />
+    <string id="ta_schiavona_guard_03" text="Tören Bronz İşlemeli Sepet Balçağı" />
+    <string id="ta_schiavona_handle_01" text="Burgu Nervürlü Deri Schiavona Kabzası" />
+    <string id="ta_schiavona_handle_02" text="Oluklu Bronz Bilezikli Schiavona Kabzası" />
+    <string id="ta_schiavona_handle_03" text="Fasetli Kara Meşe Schiavona Kabzası" />
+    <string id="ta_schiavona_pommel_01" text="Klasik Bronz Kedi Başı Topuz" />
+    <string id="ta_schiavona_pommel_02" text="Fasetli Çelik Kedi Başı Topuz" />
+    <string id="ta_schiavona_item_01" text="Doç" />
+    <string id="ta_schiavona_item_02" text="Schiavona" />
+    <string id="ta_shamshir_blade_01" text="Klasik Pers Şemşir Namlusu" />
+    <string id="ta_shamshir_blade_02" text="İnce Uzun Süvari Şemşir Namlusu" />
+    <string id="ta_shamshir_blade_03" text="Sırtı Oluklu Şemşir Namlusu" />
+    <string id="ta_shamshir_blade_04" text="Ağır Horasan Pulat Çeliği Şemşir Namlusu" />
+    <string id="ta_shamshir_guard_01" text="Klasik İnce Pers Haç Balçağı" />
+    <string id="ta_shamshir_guard_02" text="Kısa Damla Uçlu Şemşir Balçağı" />
+    <string id="ta_shamshir_guard_03" text="Süslü Uzun Fasetli Şemşir Balçağı" />
+    <string id="ta_shamshir_handle_01" text="Klasik Koyu Boynuz Tabanca Biçimli Şemşir Kabzası" />
+    <string id="ta_shamshir_handle_02" text="Deri Sarımlı Süvari Şemşir Kabzası" />
+    <string id="ta_shamshir_handle_03" text="Saray Fasetli Açık Ahşap Şemşir Kabzası" />
+    <string id="ta_shamshir_pommel_01" text="Perçinli Metal Gaga Kabza Başlığı" />
+    <string id="ta_shamshir_pommel_02" text="Fasetli Pers Şapka Kabza Başlığı" />
+    <string id="ta_shamshir_item_01" text="Kıymık" />
+    <string id="ta_shamshir_item_04" text="Şemşir" />
+    <string id="ta_warhammer_blade_01" text="Bec-de-Corbin Savaş Çekici Başı" />
+    <string id="ta_warhammer_blade_02" text="Luzern Çekici Başı" />
+    <string id="ta_warhammer_blade_03" text="Kısa Şövalye Savaş Çekici Başı" />
+    <string id="ta_warhammer_blade_04" text="Ağır Gotik Uzun Çekiç Başı" />
+    <string id="ta_warhammer_handle_01" text="Yan Şeritli Dişbudak Savaş Çekici Sapı" />
+    <string id="ta_warhammer_handle_02" text="Kısa Deri Sarımlı Süvari Çekiç Sapı" />
+    <string id="ta_warhammer_handle_03" text="Çift Elli Meşe Uzun Çekiç Sapı" />
+    <string id="ta_warhammer_pommel_01" text="Düğmeli Düz Çelik Dipçik Başlığı" />
+    <string id="ta_warhammer_pommel_02" text="Konik Sivri Dipçik Bileziği" />
+    <string id="ta_warhammer_item_01" text="Zırhlı" />
+    <string id="ta_warhammer_item_05" text="Savaş Çekici" />
+    <string id="ta_warhammer_item_13" text="Çift Elli Savaş Çekici" />
+    <string id="ta_yatagan_blade_01" text="Klasik Yeniçeri S-Kıvrımlı Yatağan Namlusu" />
+    <string id="ta_yatagan_blade_02" text="Ağır Balkan Derin Kavisli Yatağan Namlusu" />
+    <string id="ta_yatagan_blade_03" text="Uzun Saray Çift Oluklu Yatağan Namlusu" />
+    <string id="ta_yatagan_blade_04" text="Düz Sırtlı Anadolu Yatağan Namlusu" />
+    <string id="ta_yatagan_guard_01" text="Osmanlı Kanatlı Bronz Parazvana" />
+    <string id="ta_yatagan_guard_02" text="Dövme Çelik Yatağan Yaka Parazvanası" />
+    <string id="ta_yatagan_guard_03" text="Balkan Nervürlü Yarı Balçaklı Parazvana" />
+    <string id="ta_yatagan_handle_01" text="Klasik Kulaklı Koyu Ahşap Yatağan Kabzası" />
+    <string id="ta_yatagan_handle_02" text="Dişbudak ve Bronz Rozetli Yatağan Kabzası" />
+    <string id="ta_yatagan_handle_03" text="Deri Sarımlı Yeniçeri Sefer Kabzası" />
+    <string id="ta_yatagan_pommel_01" text="Kısa Kulaklı Yeniçeri Kabza Başlığı" />
+    <string id="ta_yatagan_pommel_02" text="Büyük Kanatlı Balkan Kulak Kabza Başlığı" />
+    <string id="ta_yatagan_item_01" text="Yeniçeri" />
+    <string id="ta_yatagan_item_02" text="Yatağan" />
+    <string id="ta_zweihander_blade_01" text="Landsknecht Düz Zweihänder Namlusu" />
+    <string id="ta_zweihander_blade_02" text="Flamberge Dalgalı Zweihänder Namlusu" />
+    <string id="ta_zweihander_blade_03" text="Uzun Çift Oluklu Zweihänder Namlusu" />
+    <string id="ta_zweihander_blade_04" text="Ağır Geniş Schlachtschwert Namlusu" />
+    <string id="ta_zweihander_guard_01" text="Geniş Düz Landsknecht Halkalı Balçağı" />
+    <string id="ta_zweihander_guard_02" text="S-Kıvrımlı Çift Halkalı Zweihänder Balçağı" />
+    <string id="ta_zweihander_guard_03" text="Ağır Nervürlü Sarkık Zweihänder Balçağı" />
+    <string id="ta_zweihander_handle_01" text="Landsknecht Sicim Nervürlü Deri Kabza" />
+    <string id="ta_zweihander_handle_02" text="İmparatorluk Çok Halkalı Uzun Kabza" />
+    <string id="ta_zweihander_handle_03" text="Ağır Savaş Boğumlu Deri Kabza" />
+    <string id="ta_zweihander_pommel_01" text="Fasetli Armut Denge Topuzu" />
+    <string id="ta_zweihander_pommel_02" text="Ağır Nervürlü Tekerlek Denge Topuzu" />
+    <string id="ta_zweihander_item_01" text="Zweihänder" />
+    <string id="ta_zweihander_item_07" text="Sancak Gemisi" />
+  </strings>
+</base>

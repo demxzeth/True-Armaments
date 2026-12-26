@@ -4,6 +4,17 @@
     <tag language="English"/>
   </tags>
   <strings>
+    <string id="ta_ahlspiess_blade_01" text="Vienna Classic Rondel Ahlspiess Head"/>
+    <string id="ta_ahlspiess_blade_02" text="Gothic Fluted-Rondel Needle Ahlspiess Head"/>
+    <string id="ta_ahlspiess_blade_03" text="Swiss Rhombic Hooked Ahlspiess Head"/>
+    <string id="ta_ahlspiess_blade_04" text="Graz Conical-Guard Bodkin Ahlspiess Head"/>
+    <string id="ta_ahlspiess_handle_01" text="Octagonal Ash Ahlspiess Shaft with Langets"/>
+    <string id="ta_ahlspiess_handle_02" text="Spiraled Dark Oak Ahlspiess Shaft"/>
+    <string id="ta_ahlspiess_handle_03" text="Iron-Banded Long Ahlspiess Shaft"/>
+    <string id="ta_ahlspiess_pommel_01" text="Faceted Conical Butt-Spike"/>
+    <string id="ta_ahlspiess_pommel_02" text="Heavy Bronze-Rimmed Counterweight Ferrule"/>
+    <string id="ta_ahlspiess_item_01" text="Piercer"/>
+    <string id="ta_ahlspiess_item_07" text="Ahlspiess"/>
     <string id="ta_bardiche_blade_01" text="Streltsy Crescent Bardiche Blade"/>
     <string id="ta_bardiche_blade_02" text="Heavy Pierced Streltsy Bardiche Blade"/>
     <string id="ta_bardiche_blade_03" text="Compact Frontier Bardiche Blade"/>
@@ -26,6 +37,31 @@
     <string id="ta_billhook_pommel_02" text="Flat Iron Butt-Cap Ferrule"/>
     <string id="ta_billhook_item_01" text="Gaff"/>
     <string id="ta_billhook_item_07" text="Billhook"/>
+    <string id="ta_braquemart_blade_01" text="Landsknecht Double-Fullered Katzbalger Blade"/>
+    <string id="ta_braquemart_blade_02" text="Wide Cinquedea-Braquemart Spear-Point Blade"/>
+    <string id="ta_braquemart_blade_03" text="Single-Edged Clip-Point Braquemart Blade"/>
+    <string id="ta_braquemart_blade_04" text="Heavy Long Hexagonal Katzbalger Blade"/>
+    <string id="ta_braquemart_guard_01" text="Twisted Figure-of-Eight Katzbalger Guard"/>
+    <string id="ta_braquemart_guard_02" text="Open S-Scroll Acorn Braquemart Guard"/>
+    <string id="ta_braquemart_guard_03" text="Officer's Pierced Shell Figure-8 Guard"/>
+    <string id="ta_braquemart_handle_01" text="Fluted Dark Oak Katzbalger Grip"/>
+    <string id="ta_braquemart_handle_02" text="Waisted Ribbed Leather Braquemart Grip"/>
+    <string id="ta_braquemart_handle_03" text="Spiraled Ash Landsknecht Grip"/>
+    <string id="ta_braquemart_pommel_01" text="Flared Katzbalger Fan Pommel"/>
+    <string id="ta_braquemart_pommel_02" text="Trilobed Bronze-Inlaid Crown Pommel"/>
+    <string id="ta_braquemart_item_01" text="Brawler"/>
+    <string id="ta_braquemart_item_02" text="Braquemart"/>
+    <string id="ta_chekan_blade_01" text="Polish Nadziak Ravenbeak Head"/>
+    <string id="ta_chekan_blade_02" text="Muscovite Straight Chekan Head"/>
+    <string id="ta_chekan_blade_03" text="Eastern Spiked Klevets Head"/>
+    <string id="ta_chekan_blade_04" text="Heavy Chekan-Axe Ravenbeak Head"/>
+    <string id="ta_chekan_handle_01" text="Ash Langeted Chekan Shaft"/>
+    <string id="ta_chekan_handle_02" text="Hussar All-Steel Faceted Handle"/>
+    <string id="ta_chekan_handle_03" text="Dark Oak Bronze-Banded Chekan Shaft"/>
+    <string id="ta_chekan_pommel_01" text="Conical Lanyard Butt-Ferrule"/>
+    <string id="ta_chekan_pommel_02" text="Faceted Bronze Counterweight Pommel"/>
+    <string id="ta_chekan_item_01" text="Ravenbeak"/>
+    <string id="ta_chekan_item_02" text="War Chekan"/>
     <string id="ta_dane_axe_blade_01" text="Classic Petersen Type M Dane Axe Head"/>
     <string id="ta_dane_axe_blade_02" text="Narrow Armor-Piercing Dane Axe Head"/>
     <string id="ta_dane_axe_blade_03" text="Wide Bearded Broadaxe Head"/>
@@ -37,6 +73,42 @@
     <string id="ta_dane_axe_pommel_02" text="Reinforced Flat Iron Butt-Cap"/>
     <string id="ta_dane_axe_item_01" text="Reaper"/>
     <string id="ta_dane_axe_item_07" text="Dane Axe"/>
+    <string id="ta_estoc_blade_01" text="Square-Section Hollow-Ground Panzerstecher Blade"/>
+    <string id="ta_estoc_blade_02" text="Burgundian Half-Sword Ricasso Estoc Blade"/>
+    <string id="ta_estoc_blade_03" text="Triangular Fullered Tournament Stocco Blade"/>
+    <string id="ta_estoc_blade_04" text="Heavy Armor-Piercing Koncerz-Estoc Blade"/>
+    <string id="ta_estoc_guard_01" text="Cruciform Side-Ring Estoc Guard"/>
+    <string id="ta_estoc_guard_02" text="Swept Knightly Double-Ring Estoc Guard"/>
+    <string id="ta_estoc_guard_03" text="S-Curved Rondel-Shield Estoc Guard"/>
+    <string id="ta_estoc_handle_01" text="Waisted Leather Two-Handed Estoc Grip"/>
+    <string id="ta_estoc_handle_02" text="Spiral-Fluted Bronze-Capped Estoc Grip"/>
+    <string id="ta_estoc_handle_03" text="Octagonal Dark Oak &amp; Iron-Banded Grip"/>
+    <string id="ta_estoc_pommel_01" text="Faceted Pear Estoc Pommel"/>
+    <string id="ta_estoc_pommel_02" text="Gothic Fishtail Counterweight Pommel"/>
+    <string id="ta_estoc_item_01" text="Needle"/>
+    <string id="ta_estoc_item_07" text="Estoc"/>
+    <string id="ta_extra_guard_01" text="Gothic Double-Ring Crossguard"/>
+    <string id="ta_extra_guard_02" text="Swept Knuckle-Bow D-Guard"/>
+    <string id="ta_extra_guard_03" text="Twisted Horned Crossguard"/>
+    <string id="ta_extra_guard_04" text="Long Oriental Drop-Quillon Guard"/>
+    <string id="ta_extra_guard_05" text="Steppe Ribbed Disc Guard"/>
+    <string id="ta_extra_guard_06" text="Double Clam-Shell Guard"/>
+    <string id="ta_extra_guard_07" text="Polearm Vamplate Rondel Guard"/>
+    <string id="ta_extra_guard_08" text="Polearm Collared Langet Guard"/>
+    <string id="ta_extra_handle_01" text="Cord-Wrapped Diamond Grip"/>
+    <string id="ta_extra_handle_02" text="Pistol-Curved Oriental Grip"/>
+    <string id="ta_extra_handle_03" text="All-Steel Fluted Grip"/>
+    <string id="ta_extra_handle_04" text="Double-Riser Knightly Grip"/>
+    <string id="ta_extra_handle_05" text="Zweihander Banded Long Grip"/>
+    <string id="ta_extra_handle_06" text="Iron-Strapped Mace Shaft"/>
+    <string id="ta_extra_handle_07" text="Full-Langet Polearm Shaft"/>
+    <string id="ta_extra_handle_08" text="Heavy Banded War-Shaft"/>
+    <string id="ta_extra_pommel_01" text="Twisted Gothic Pear Pommel"/>
+    <string id="ta_extra_pommel_02" text="Hollow-Ground Wheel Pommel"/>
+    <string id="ta_extra_pommel_03" text="Curved Saber Bird-Head Pommel"/>
+    <string id="ta_extra_pommel_04" text="Trilobed Lanyard Pommel"/>
+    <string id="ta_extra_pommel_05" text="Polearm Flanged Butt-Spike"/>
+    <string id="ta_extra_pommel_06" text="Heavy Polearm Counterweight Cap"/>
     <string id="ta_falchion_blade_01" text="Conyers Cleaver Falchion Blade"/>
     <string id="ta_falchion_blade_02" text="Thorpe Clip-Point Falchion Blade"/>
     <string id="ta_falchion_blade_03" text="Heavy Fullered War Falchion Blade"/>
@@ -74,6 +146,31 @@
     <string id="ta_glaive_pommel_02" text="Faceted Steel Glaive Butt-Socket"/>
     <string id="ta_glaive_item_01" text="Reaver"/>
     <string id="ta_glaive_item_07" text="Guard Glaive"/>
+    <string id="ta_godendag_blade_01" text="Courtrai Banded Goedendag Head"/>
+    <string id="ta_godendag_blade_02" text="Flanged &amp; Langeted Goedendag Head"/>
+    <string id="ta_godendag_blade_03" text="Burgundian Plancon a Picot Head"/>
+    <string id="ta_godendag_blade_04" text="Guild Heavy Crowned Goedendag Head"/>
+    <string id="ta_godendag_handle_01" text="Classic Tapered Ash Goedendag Shaft"/>
+    <string id="ta_godendag_handle_02" text="Octagonal Dark Oak &amp; Leather Goedendag Shaft"/>
+    <string id="ta_godendag_handle_03" text="Iron-Strapped Guild Goedendag Shaft"/>
+    <string id="ta_godendag_pommel_01" text="Forged Iron Butt Ferrule"/>
+    <string id="ta_godendag_pommel_02" text="Faceted Spiked Butt Cap with Bronze Collar"/>
+    <string id="ta_godendag_item_06" text="Bruges"/>
+    <string id="ta_godendag_item_07" text="Godendag"/>
+    <string id="ta_grossmesser_blade_01" text="Landsknecht Clip-Point Kriegsmesser Blade"/>
+    <string id="ta_grossmesser_blade_02" text="Imperial Double-Fullered Kriegsmesser Blade"/>
+    <string id="ta_grossmesser_blade_03" text="Heavy Infantry Cleaver Grossmesser Blade"/>
+    <string id="ta_grossmesser_blade_04" text="Straight Bohemian Langmesser Blade"/>
+    <string id="ta_grossmesser_guard_01" text="Straight Messer Crossguard with Shell Nagel"/>
+    <string id="ta_grossmesser_guard_02" text="S-Curved Landsknecht Guard with Ring and Nagel"/>
+    <string id="ta_grossmesser_guard_03" text="Forward-Swept Knuckle-Shell Messer Guard"/>
+    <string id="ta_grossmesser_handle_01" text="Riveted Dark Oak Full-Tang Messer Grip"/>
+    <string id="ta_grossmesser_handle_02" text="Curved Leather-Wrapped Steel-Tang Grip"/>
+    <string id="ta_grossmesser_handle_03" text="Grooved Ash Five-Rivet Messer Grip"/>
+    <string id="ta_grossmesser_pommel_01" text="Asymmetric Messer Beak Cap Pommel"/>
+    <string id="ta_grossmesser_pommel_02" text="Flared Steel Fishtail Cap Pommel"/>
+    <string id="ta_grossmesser_item_01" text="Landsknecht"/>
+    <string id="ta_grossmesser_item_02" text="Grossmesser"/>
     <string id="ta_guisarme_blade_01" text="Classical Hooked Guisarme Head"/>
     <string id="ta_guisarme_blade_02" text="Elongated Double-Hooked Guisarme Head"/>
     <string id="ta_guisarme_blade_03" text="Broad Anti-Cavalry Guisarme Head"/>
@@ -110,6 +207,21 @@
     <string id="ta_kilij_pommel_02" text="Faceted Ottoman Cap Pommel"/>
     <string id="ta_kilij_item_01" text="Kilij"/>
     <string id="ta_kilij_item_05" text="Curved Saber"/>
+    <string id="ta_morningstar_blade_01" text="Spherical Spiked Morning Star Head"/>
+    <string id="ta_morningstar_blade_02" text="Iron-Banded Pear Morning Star Head"/>
+    <string id="ta_morningstar_blade_03" text="Cylindrical Iron-Banded Sprinkler Head"/>
+    <string id="ta_morningstar_blade_04" text="Faceted Steel Star Mace Head"/>
+    <string id="ta_morningstar_handle_01" text="Ash Morning Star Shaft with Langets"/>
+    <string id="ta_morningstar_handle_02" text="Twisted Steel Cavalry Shaft with Rondel"/>
+    <string id="ta_morningstar_handle_03" text="Octagonal Dark Oak Banded Shaft"/>
+    <string id="ta_morningstar_pommel_01" text="Forged Iron Lanyard Ring Pommel"/>
+    <string id="ta_morningstar_pommel_02" text="Faceted Onion Pommel with Bronze Collar"/>
+    <string id="ta_morningstar_item_01" text="Dawnbreaker"/>
+    <string id="ta_morningstar_item_02" text="Morningstar"/>
+    <string id="ta_partisan_blade_01" text="Italian Military Winged Partisan Head"/>
+    <string id="ta_partisan_blade_02" text="Saxon Guard Pierced Partisan Head"/>
+    <string id="ta_partisan_blade_03" text="Heavy Pierced Runka-Partisan Head"/>
+    <string id="ta_partisan_item_01" text="Winged Partisan"/>
     <string id="ta_poleaxe_blade_01" text="Classic Knightly Poleaxe Head"/>
     <string id="ta_poleaxe_blade_02" text="Armor-Piercing Bec-de-Corbin Head"/>
     <string id="ta_poleaxe_blade_03" text="Heavy Infantry Poleaxe Head"/>
@@ -121,6 +233,34 @@
     <string id="ta_poleaxe_pommel_02" text="Heavy Steel Butt-Cap with Knob"/>
     <string id="ta_poleaxe_item_01" text="Trebuchet"/>
     <string id="ta_poleaxe_item_07" text="Knightly Poleaxe"/>
+    <string id="ta_pulwar_blade_01" text="Kabul Double-Fullered Pulwar Blade"/>
+    <string id="ta_pulwar_blade_02" text="Heavy Kandahar Guard Yelmen Blade"/>
+    <string id="ta_pulwar_blade_03" text="Deep-Curved Khorasan Yelmen Pulwar Blade"/>
+    <string id="ta_pulwar_blade_04" text="Light Mountain Triple-Fullered Pulwar Blade"/>
+    <string id="ta_pulwar_guard_01" text="Classic Drooping-Quillon Bud Pulwar Guard"/>
+    <string id="ta_pulwar_guard_02" text="Royal Steel Tulip-Quillon Pulwar Guard"/>
+    <string id="ta_pulwar_guard_03" text="Officer Knuckle-Bow Pulwar Guard"/>
+    <string id="ta_pulwar_handle_01" text="Classic All-Iron Fusiform Pulwar Grip"/>
+    <string id="ta_pulwar_handle_02" text="Faceted Steel and Bronze Banded Pulwar Grip"/>
+    <string id="ta_pulwar_handle_03" text="Leather-Wrapped Field Pulwar Grip"/>
+    <string id="ta_pulwar_pommel_01" text="Classic Domed Cup Pulwar Pommel"/>
+    <string id="ta_pulwar_pommel_02" text="Fluted Lotus Cup Pulwar Pommel"/>
+    <string id="ta_pulwar_item_01" text="Khyber"/>
+    <string id="ta_pulwar_item_02" text="Pulwar"/>
+    <string id="ta_schiavona_blade_01" text="Double-Fullered Venetian Broadsword Blade"/>
+    <string id="ta_schiavona_blade_02" text="Heavy Cavalry Fullered Schiavona Blade"/>
+    <string id="ta_schiavona_blade_03" text="Single-Edged Backsword Schiavona Blade"/>
+    <string id="ta_schiavona_blade_04" text="Diamond-Section Officer's Schiavona Blade"/>
+    <string id="ta_schiavona_guard_01" text="Early Lattice Venetian Basket Guard"/>
+    <string id="ta_schiavona_guard_02" text="Full Venetian Diamond-Mesh Basket Guard"/>
+    <string id="ta_schiavona_guard_03" text="Ceremonial Bronze-Accented Basket Guard"/>
+    <string id="ta_schiavona_handle_01" text="Spiral-Ribbed Leather Schiavona Grip"/>
+    <string id="ta_schiavona_handle_02" text="Fluted Bronze-Ferrule Schiavona Grip"/>
+    <string id="ta_schiavona_handle_03" text="Faceted Dark Oak Schiavona Grip"/>
+    <string id="ta_schiavona_pommel_01" text="Classic Bronze Cat's-Head Pommel"/>
+    <string id="ta_schiavona_pommel_02" text="Faceted Steel Cat's-Head Pommel"/>
+    <string id="ta_schiavona_item_01" text="Doge"/>
+    <string id="ta_schiavona_item_02" text="Schiavona"/>
     <string id="ta_shamshir_blade_01" text="Classic Persian Shamshir Blade"/>
     <string id="ta_shamshir_blade_02" text="Slender Long Cavalry Shamshir Blade"/>
     <string id="ta_shamshir_blade_03" text="Fullered-Spine Shamshir Blade"/>
@@ -147,6 +287,20 @@
     <string id="ta_warhammer_item_01" text="Ironclad"/>
     <string id="ta_warhammer_item_05" text="Warhammer"/>
     <string id="ta_warhammer_item_13" text="Two-Handed Warhammer"/>
+    <string id="ta_yatagan_blade_01" text="Classic Janissary S-Curve Yatagan Blade"/>
+    <string id="ta_yatagan_blade_02" text="Heavy Balkan Deep-Recurve Yatagan Blade"/>
+    <string id="ta_yatagan_blade_03" text="Long Palace Double-Fullered Yatagan Blade"/>
+    <string id="ta_yatagan_blade_04" text="Straight-Spine Anatolian Yatagan Blade"/>
+    <string id="ta_yatagan_guard_01" text="Ottoman Winged Bronze Bolster"/>
+    <string id="ta_yatagan_guard_02" text="Forged Steel Yatagan Collar Bolster"/>
+    <string id="ta_yatagan_guard_03" text="Balkan Ribbed Half-Guard Bolster"/>
+    <string id="ta_yatagan_handle_01" text="Classic Eared Dark Wood Yatagan Grip"/>
+    <string id="ta_yatagan_handle_02" text="Ash &amp; Bronze Rosette Yatagan Grip"/>
+    <string id="ta_yatagan_handle_03" text="Leather-Bound Janissary Field Grip"/>
+    <string id="ta_yatagan_pommel_01" text="Compact Eared Kulak Pommel"/>
+    <string id="ta_yatagan_pommel_02" text="Large Winged Balkan Ears Pommel"/>
+    <string id="ta_yatagan_item_01" text="Janissary"/>
+    <string id="ta_yatagan_item_02" text="Yatagan"/>
     <string id="ta_zweihander_blade_01" text="Landsknecht Straight Zweihander Blade"/>
     <string id="ta_zweihander_blade_02" text="Flamberge Wavy Zweihander Blade"/>
     <string id="ta_zweihander_blade_03" text="Elongated Double-Fullered Zweihander Blade"/>

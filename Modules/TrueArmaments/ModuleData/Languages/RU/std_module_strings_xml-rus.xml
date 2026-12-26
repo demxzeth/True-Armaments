@@ -4,6 +4,17 @@
     <tag language="Русский"/>
   </tags>
   <strings>
+    <string id="ta_ahlspiess_blade_01" text="Венское классическое остриё альшписа с ронделем"/>
+    <string id="ta_ahlspiess_blade_02" text="Готическое игольчатое остриё альшписа с долами"/>
+    <string id="ta_ahlspiess_blade_03" text="Швейцарское ромбическое остриё альшписа с мини-крюком"/>
+    <string id="ta_ahlspiess_blade_04" text="Грацское остриё альшписа с конической гардой"/>
+    <string id="ta_ahlspiess_handle_01" text="Восьмигранное ясеневое древко альшписа с лангетами"/>
+    <string id="ta_ahlspiess_handle_02" text="Тёмное дубовое древко альшписа со спиральной оплёткой"/>
+    <string id="ta_ahlspiess_handle_03" text="Длинное окованное древко альшписа с обручами"/>
+    <string id="ta_ahlspiess_pommel_01" text="Конический гранёный подток-шип"/>
+    <string id="ta_ahlspiess_pommel_02" text="Тяжёлый подток-противовес с бронзовым ободом"/>
+    <string id="ta_ahlspiess_item_01" text="Пробойник"/>
+    <string id="ta_ahlspiess_item_07" text="Альшпис"/>
     <string id="ta_bardiche_blade_01" text="Классическое стрелецкое полотно бердыша"/>
     <string id="ta_bardiche_blade_02" text="Тяжёлое прорезное полотно бердыша"/>
     <string id="ta_bardiche_blade_03" text="Компактное польско-литовское полотно бердыша"/>
@@ -26,6 +37,31 @@
     <string id="ta_billhook_pommel_02" text="Плоская оковка-стакан древка"/>
     <string id="ta_billhook_item_01" text="Багор"/>
     <string id="ta_billhook_item_07" text="Биллхук"/>
+    <string id="ta_braquemart_blade_01" text="Ландскнехтский клинок кацбальгера с двумя долами"/>
+    <string id="ta_braquemart_blade_02" text="Широкий клинок кракемарта-чинкуэдеа с тремя долами"/>
+    <string id="ta_braquemart_blade_03" text="Однолезвийный клинок кракемарта со щучкой"/>
+    <string id="ta_braquemart_blade_04" text="Тяжёлый длинный гранёный клинок кацбальгера"/>
+    <string id="ta_braquemart_guard_01" text="Витая горизонтальная гарда-восьмёрка кацбальгера"/>
+    <string id="ta_braquemart_guard_02" text="Открытая S-образная гарда с бронзовыми желудями"/>
+    <string id="ta_braquemart_guard_03" text="Офицерская гарда-восьмёрка с прорезными щитками"/>
+    <string id="ta_braquemart_handle_01" text="Каннелированная дубовая рукоять кацбальгера"/>
+    <string id="ta_braquemart_handle_02" text="Ребристая кожаная рукоять с перехватом и бронзой"/>
+    <string id="ta_braquemart_handle_03" text="Спиральная ясеневая рукоять с заклёпками"/>
+    <string id="ta_braquemart_pommel_01" text="Веерообразное навершие-шляпка кацбальгера"/>
+    <string id="ta_braquemart_pommel_02" text="Трёхлопастное навершие-корона с бронзой"/>
+    <string id="ta_braquemart_item_01" text="Рубака"/>
+    <string id="ta_braquemart_item_02" text="Кракемарт"/>
+    <string id="ta_chekan_blade_01" text="Голова польского надзяка «Вороний клюв»"/>
+    <string id="ta_chekan_blade_02" text="Голова русского боевого чекана"/>
+    <string id="ta_chekan_blade_03" text="Голова восточного клевца с верхним шипом"/>
+    <string id="ta_chekan_blade_04" text="Голова тяжёлого чекана-топорика"/>
+    <string id="ta_chekan_handle_01" text="Ясеневая рукоять чекана с лангетами"/>
+    <string id="ta_chekan_handle_02" text="Цельностальная гранёная рукоять гусара"/>
+    <string id="ta_chekan_handle_03" text="Дубовая рукоять с бронзовой оковкой"/>
+    <string id="ta_chekan_pommel_01" text="Конический подток с темлячным кольцом"/>
+    <string id="ta_chekan_pommel_02" text="Гранёная бронзовая гирька-противовес"/>
+    <string id="ta_chekan_item_01" text="Клевец"/>
+    <string id="ta_chekan_item_02" text="Боевой чекан"/>
     <string id="ta_dane_axe_blade_01" text="Классическая голова датского топора (тип M)"/>
     <string id="ta_dane_axe_blade_02" text="Узкая пробивная голова бродэкса (тип L)"/>
     <string id="ta_dane_axe_blade_03" text="Широкая бородатая голова бродэкса"/>
@@ -37,6 +73,42 @@
     <string id="ta_dane_axe_pommel_02" text="Плоский усиленный железный стакан"/>
     <string id="ta_dane_axe_item_01" text="Жнец"/>
     <string id="ta_dane_axe_item_07" text="Датский топор"/>
+    <string id="ta_estoc_blade_01" text="Четырёхгранный клинок панцерштехера с вогнутыми долами"/>
+    <string id="ta_estoc_blade_02" text="Бургундский клинок эстока с рикассо и перехватом"/>
+    <string id="ta_estoc_blade_03" text="Трёхгранный турнирный клинок стокко с бронзовой муфтой"/>
+    <string id="ta_estoc_blade_04" text="Тяжёлый кончарный клинок эстока с усиленным остриём"/>
+    <string id="ta_estoc_guard_01" text="Прямая крестовина эстока с боковым кольцом"/>
+    <string id="ta_estoc_guard_02" text="Изогнутая латная гарда эстока с двойным кольцом"/>
+    <string id="ta_estoc_guard_03" text="S-образная гарда эстока с чашей-ронделем"/>
+    <string id="ta_estoc_handle_01" text="Двуручная бутылочная кожаная рукоять с центральным валиком"/>
+    <string id="ta_estoc_handle_02" text="Спиральная кожаная рукоять с бронзовыми обоймами"/>
+    <string id="ta_estoc_handle_03" text="Восьмигранная дубовая рукоять с железными обручами"/>
+    <string id="ta_estoc_pommel_01" text="Гранёное грушевидное навершие эстока"/>
+    <string id="ta_estoc_pommel_02" text="Арочное навершие «рыбий хвост» с бронзовой шейкой"/>
+    <string id="ta_estoc_item_01" text="Игла"/>
+    <string id="ta_estoc_item_07" text="Эсток"/>
+    <string id="ta_extra_guard_01" text="Готическая крестовина с двойным кольцом"/>
+    <string id="ta_extra_guard_02" text="Прорезная гарда-полукорзина с дужкой"/>
+    <string id="ta_extra_guard_03" text="Витая рогатая гарда с щитком"/>
+    <string id="ta_extra_guard_04" text="Восточная длинная крестовина с лангетами"/>
+    <string id="ta_extra_guard_05" text="Степная ребристая дисковая гарда"/>
+    <string id="ta_extra_guard_06" text="Ренессансная парная гарда-раковина"/>
+    <string id="ta_extra_guard_07" text="Латный защитный диск-рондель для древкового"/>
+    <string id="ta_extra_guard_08" text="Кованая муфта-воротник с лангетами"/>
+    <string id="ta_extra_handle_01" text="Одноручная рукоять со шнуровой обмоткой"/>
+    <string id="ta_extra_handle_02" text="Пистолетная сабельная рукоять с бронзовой лентой"/>
+    <string id="ta_extra_handle_03" text="Стальная гранёная рукоять с перехватом"/>
+    <string id="ta_extra_handle_04" text="Двуручная рыцарская рукоять с двойным валиком"/>
+    <string id="ta_extra_handle_05" text="Двуручная длинная рукоять с ремнями и обручами"/>
+    <string id="ta_extra_handle_06" text="Окованная рукоять для булавы и чекана"/>
+    <string id="ta_extra_handle_07" text="Боевое древко с длинными лангетами"/>
+    <string id="ta_extra_handle_08" text="Тяжёлое северное древко с железными обручами"/>
+    <string id="ta_extra_pommel_01" text="Готическое спиральное грушевидное навершие"/>
+    <string id="ta_extra_pommel_02" text="Гранёное навершие-колесо с медальонами"/>
+    <string id="ta_extra_pommel_03" text="Восточное сабельное навершие-клюв"/>
+    <string id="ta_extra_pommel_04" text="Тяжёлое навершие-трилистник с кольцом"/>
+    <string id="ta_extra_pommel_05" text="Бронебойный подток-шип с ограничительным диском"/>
+    <string id="ta_extra_pommel_06" text="Массивный стакан-противовес с бронзовыми кольцами"/>
     <string id="ta_falchion_blade_01" text="Тесачный клинок фальшиона типа Коньерс"/>
     <string id="ta_falchion_blade_02" text="Клинок фальшиона типа Торп со скошенным обухом"/>
     <string id="ta_falchion_blade_03" text="Тяжёлый широкий клинок фальшиона с долом"/>
@@ -74,6 +146,31 @@
     <string id="ta_glaive_pommel_02" text="Гранёный стальной стакан-подток с шипом"/>
     <string id="ta_glaive_item_01" text="Рассекатель"/>
     <string id="ta_glaive_item_07" text="Гвардейская глефа"/>
+    <string id="ta_godendag_blade_01" text="Окованная голова годендага Куртре"/>
+    <string id="ta_godendag_blade_02" text="Ребристая голова годендага с лангетами"/>
+    <string id="ta_godendag_blade_03" text="Бронебойная голова бургундского плансона"/>
+    <string id="ta_godendag_blade_04" text="Тяжёлая цеховая голова годендага с короной"/>
+    <string id="ta_godendag_handle_01" text="Коническое ясеневое древко годендага"/>
+    <string id="ta_godendag_handle_02" text="Гранёное дубовое древко годендага с кожей"/>
+    <string id="ta_godendag_handle_03" text="Усиленное цеховое древко годендага с полосами"/>
+    <string id="ta_godendag_pommel_01" text="Кованая оковка пятки годендага"/>
+    <string id="ta_godendag_pommel_02" text="Гранёный подток-шип с бронзовым ободом"/>
+    <string id="ta_godendag_item_06" text="Брюгге"/>
+    <string id="ta_godendag_item_07" text="Годендаг"/>
+    <string id="ta_grossmesser_blade_01" text="Ландскнехтский клинок кригсмессера со щучкой"/>
+    <string id="ta_grossmesser_blade_02" text="Имперский гвардейский клинок кригсмессера с двойным долом"/>
+    <string id="ta_grossmesser_blade_03" text="Тяжёлый пехотный клинок-тесак гроссмессера"/>
+    <string id="ta_grossmesser_blade_04" text="Прямой богемский клинок лангмессера"/>
+    <string id="ta_grossmesser_guard_01" text="Прямая крестовина мессера с гранёным нагелем"/>
+    <string id="ta_grossmesser_guard_02" text="S-образная гарда ландскнехта с кольцом и нагелем"/>
+    <string id="ta_grossmesser_guard_03" text="Изогнутая гарда мессера с защитной раковиной"/>
+    <string id="ta_grossmesser_handle_01" text="Ножевая рукоять из тёмного дуба на четырёх заклёпках"/>
+    <string id="ta_grossmesser_handle_02" text="Изогнутая кожаная ножевая рукоять со стальным хвостовиком"/>
+    <string id="ta_grossmesser_handle_03" text="Ясеневая ножевая рукоять на пяти заклёпках"/>
+    <string id="ta_grossmesser_pommel_01" text="Клювовидный колпачок-навершие мессера"/>
+    <string id="ta_grossmesser_pommel_02" text="Литое гранёное навершие-колпачок с бронзовой проставкой"/>
+    <string id="ta_grossmesser_item_01" text="Ландскнехт"/>
+    <string id="ta_grossmesser_item_02" text="Гросс-мессер"/>
     <string id="ta_guisarme_blade_01" text="Классический наконечник гвизармы с серповидным крюком"/>
     <string id="ta_guisarme_blade_02" text="Удлинённый французский наконечник гвизармы с двойным крюком"/>
     <string id="ta_guisarme_blade_03" text="Широкий противокавалерийский наконечник гвизармы"/>
@@ -110,6 +207,21 @@
     <string id="ta_kilij_pommel_02" text="Гранёная шапочка-навершие клыча"/>
     <string id="ta_kilij_item_01" text="Килич"/>
     <string id="ta_kilij_item_05" text="Изогнутая сабля"/>
+    <string id="ta_morningstar_blade_01" text="Шаровая шипастая голова с верхним остриём"/>
+    <string id="ta_morningstar_blade_02" text="Грушевидная окованная голова моргенштерна"/>
+    <string id="ta_morningstar_blade_03" text="Цилиндрическая голова «святое кропило»"/>
+    <string id="ta_morningstar_blade_04" text="Гранёный звёздчатый стальной шар"/>
+    <string id="ta_morningstar_handle_01" text="Ясеневая рукоять с лангетами и кожаным хватом"/>
+    <string id="ta_morningstar_handle_02" text="Витая стальная кавалерийская рукоять с ронделем"/>
+    <string id="ta_morningstar_handle_03" text="Восьмигранная рукоять из тёмного дуба с обручами"/>
+    <string id="ta_morningstar_pommel_01" text="Кованый колпачок с кольцом для темляка"/>
+    <string id="ta_morningstar_pommel_02" text="Гранёная луковица с бронзовым валиком"/>
+    <string id="ta_morningstar_item_01" text="Рассветник"/>
+    <string id="ta_morningstar_item_02" text="Моргенштерн"/>
+    <string id="ta_partisan_blade_01" text="Боевой итальянский крылатый протазан"/>
+    <string id="ta_partisan_blade_02" text="Саксонский гвардейский фигурный протазан"/>
+    <string id="ta_partisan_blade_03" text="Тяжёлый ажурный протазан-рунконе с лангетами"/>
+    <string id="ta_partisan_item_01" text="Крылатый протазан"/>
     <string id="ta_poleaxe_blade_01" text="Классическая рыцарская голова полэкса"/>
     <string id="ta_poleaxe_blade_02" text="Бронебойная голова полэкса «Вороний клюв»"/>
     <string id="ta_poleaxe_blade_03" text="Тяжёлая пехотная голова полэкса"/>
@@ -121,6 +233,34 @@
     <string id="ta_poleaxe_pommel_02" text="Массивный стальной колпак с кнопкой"/>
     <string id="ta_poleaxe_item_01" text="Требушет"/>
     <string id="ta_poleaxe_item_07" text="Рыцарский полэкс"/>
+    <string id="ta_pulwar_blade_01" text="Кабульский широкий клинок пульвара с двойным долом"/>
+    <string id="ta_pulwar_blade_02" text="Тяжёлый гвардейский кандагарский клинок с елманью"/>
+    <string id="ta_pulwar_blade_03" text="Сильноизогнутый хорасанский клинок пульвара с елманью"/>
+    <string id="ta_pulwar_blade_04" text="Лёгкий горский клинок пульвара с тройным долом"/>
+    <string id="ta_pulwar_guard_01" text="Классическая афганская гарда пульвара с бутонами"/>
+    <string id="ta_pulwar_guard_02" text="Парадная стальная гарда пульвара с бронзовыми тюльпанами"/>
+    <string id="ta_pulwar_guard_03" text="Офицерская гарда пульвара с защитной полудужкой"/>
+    <string id="ta_pulwar_handle_01" text="Цельножелезная веретенообразная рукоять пульвара"/>
+    <string id="ta_pulwar_handle_02" text="Гранёная стальная рукоять пульвара с бронзовым пояском"/>
+    <string id="ta_pulwar_handle_03" text="Полевая кожаная рукоять пульвара с железными обоймами"/>
+    <string id="ta_pulwar_pommel_01" text="Классическое куполообразное чашевидное навершие пульвара"/>
+    <string id="ta_pulwar_pommel_02" text="Ребристое лотосовое чашевидное навершие пульвара"/>
+    <string id="ta_pulwar_item_01" text="Хайбер"/>
+    <string id="ta_pulwar_item_02" text="Пульвар"/>
+    <string id="ta_schiavona_blade_01" text="Венецианский обоюдоострый клинок с двойным долом"/>
+    <string id="ta_schiavona_blade_02" text="Широкий кавалерийский клинок скьявоны с глубоким долом"/>
+    <string id="ta_schiavona_blade_03" text="Однолезвийный палашовый клинок скьявоны"/>
+    <string id="ta_schiavona_blade_04" text="Офицерский гранёный колюще-рубящий клинок скьявоны"/>
+    <string id="ta_schiavona_guard_01" text="Ранняя решётчатая корзинчатая гарда скьявоны"/>
+    <string id="ta_schiavona_guard_02" text="Полная венецианская ромбическая корзина скьявоны"/>
+    <string id="ta_schiavona_guard_03" text="Парадно-боевая корзина скьявоны с бронзовым литьём"/>
+    <string id="ta_schiavona_handle_01" text="Спиральная кожаная рукоять скьявоны"/>
+    <string id="ta_schiavona_handle_02" text="Рубчатая кожаная рукоять с бронзовыми обоймами"/>
+    <string id="ta_schiavona_handle_03" text="Гранёная рукоять скьявоны из тёмного дуба"/>
+    <string id="ta_schiavona_pommel_01" text="Классическое бронзовое навершие «кошачья голова»"/>
+    <string id="ta_schiavona_pommel_02" text="Стальное гранёное навершие «кошачья голова»"/>
+    <string id="ta_schiavona_item_01" text="Дож"/>
+    <string id="ta_schiavona_item_02" text="Скьявона"/>
     <string id="ta_shamshir_blade_01" text="Классический персидский клинок шамшира"/>
     <string id="ta_shamshir_blade_02" text="Изящный длинный кавалерийский клинок шамшира"/>
     <string id="ta_shamshir_blade_03" text="Клинок шамшира с лёгким долом у обуха"/>
@@ -147,6 +287,20 @@
     <string id="ta_warhammer_item_01" text="Броненосец"/>
     <string id="ta_warhammer_item_05" text="Боевой молот"/>
     <string id="ta_warhammer_item_13" text="Двуручный боевой молот"/>
+    <string id="ta_yatagan_blade_01" text="Классический S-образный клинок ятагана янычар"/>
+    <string id="ta_yatagan_blade_02" text="Тяжёлый балканский тесаковый клинок ятагана"/>
+    <string id="ta_yatagan_blade_03" text="Длинный султанский клинок ятагана с двойным долом"/>
+    <string id="ta_yatagan_blade_04" text="Прямоспинный анатолийский клинок ятагана"/>
+    <string id="ta_yatagan_guard_01" text="Османский бронзовый больстер с крылышками"/>
+    <string id="ta_yatagan_guard_02" text="Кованый стальной больстер ятагана"/>
+    <string id="ta_yatagan_guard_03" text="Усиленный балканский больстер с полугардой"/>
+    <string id="ta_yatagan_handle_01" text="Классическая ушастая рукоять ятагана из тёмного дерева"/>
+    <string id="ta_yatagan_handle_02" text="Светлая резная рукоять ятагана с бронзовыми розетками"/>
+    <string id="ta_yatagan_handle_03" text="Кожаная солдатская рукоять ятагана с железными обоймами"/>
+    <string id="ta_yatagan_pommel_01" text="Малые боевые «уши» янычара"/>
+    <string id="ta_yatagan_pommel_02" text="Крупные крылатые «уши» балканского ятагана"/>
+    <string id="ta_yatagan_item_01" text="Янычар"/>
+    <string id="ta_yatagan_item_02" text="Ятаган"/>
     <string id="ta_zweihander_blade_01" text="Классический прямой клинок цвайхендера с парирующими крюками"/>
     <string id="ta_zweihander_blade_02" text="Волнистый клинок фламберга"/>
     <string id="ta_zweihander_blade_03" text="Удлинённый турнирно-боевой клинок цвайхендера с двойным долом"/>

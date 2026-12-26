@@ -10,6 +10,19 @@
     <xsl:copy>
       <xsl:copy-of select="@*" />
       <xsl:apply-templates select="node()" />
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_chekan_blade_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_chekan_blade_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_chekan_blade_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_chekan_blade_04</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_chekan_handle_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_chekan_handle_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_chekan_handle_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_chekan_pommel_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_chekan_pommel_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_guard_08</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_handle_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_handle_06</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_pommel_04</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_flanged_mace_blade_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_flanged_mace_blade_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_flanged_mace_blade_03</xsl:attribute></xsl:element>
@@ -20,6 +33,15 @@
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_flanged_mace_handle_03</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_flanged_mace_pommel_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_flanged_mace_pommel_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_morningstar_blade_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_morningstar_blade_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_morningstar_blade_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_morningstar_blade_04</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_morningstar_handle_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_morningstar_handle_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_morningstar_handle_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_morningstar_pommel_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_morningstar_pommel_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_blade_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_blade_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_blade_03</xsl:attribute></xsl:element>
@@ -34,6 +56,30 @@
     <xsl:copy>
       <xsl:copy-of select="@*" />
       <xsl:apply-templates select="node()" />
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_braquemart_blade_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_braquemart_blade_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_braquemart_blade_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_braquemart_blade_04</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_braquemart_guard_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_braquemart_guard_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_braquemart_guard_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_braquemart_handle_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_braquemart_handle_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_braquemart_handle_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_braquemart_pommel_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_braquemart_pommel_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_guard_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_guard_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_guard_04</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_guard_05</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_guard_06</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_handle_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_handle_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_handle_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_pommel_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_pommel_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_pommel_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_pommel_04</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_falchion_blade_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_falchion_blade_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_falchion_blade_03</xsl:attribute></xsl:element>
@@ -58,6 +104,30 @@
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_kilij_handle_03</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_kilij_pommel_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_kilij_pommel_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_pulwar_blade_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_pulwar_blade_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_pulwar_blade_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_pulwar_blade_04</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_pulwar_guard_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_pulwar_guard_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_pulwar_guard_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_pulwar_handle_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_pulwar_handle_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_pulwar_handle_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_pulwar_pommel_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_pulwar_pommel_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_schiavona_blade_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_schiavona_blade_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_schiavona_blade_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_schiavona_blade_04</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_schiavona_guard_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_schiavona_guard_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_schiavona_guard_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_schiavona_handle_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_schiavona_handle_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_schiavona_handle_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_schiavona_pommel_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_schiavona_pommel_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_shamshir_blade_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_shamshir_blade_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_shamshir_blade_03</xsl:attribute></xsl:element>
@@ -70,6 +140,18 @@
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_shamshir_handle_03</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_shamshir_pommel_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_shamshir_pommel_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_yatagan_blade_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_yatagan_blade_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_yatagan_blade_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_yatagan_blade_04</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_yatagan_guard_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_yatagan_guard_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_yatagan_guard_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_yatagan_handle_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_yatagan_handle_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_yatagan_handle_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_yatagan_pommel_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_yatagan_pommel_02</xsl:attribute></xsl:element>
     </xsl:copy>
   </xsl:template>
   <xsl:template match="/CraftingTemplates[1]/CraftingTemplate[@id='TwoHandedAxe']/UsablePieces[1]">
@@ -100,19 +182,28 @@
     <xsl:copy>
       <xsl:copy-of select="@*" />
       <xsl:apply-templates select="node()" />
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_blade_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_blade_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_blade_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_blade_04</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_handle_03</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_pommel_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_pommel_02</xsl:attribute></xsl:element>
-      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_blade_01</xsl:attribute></xsl:element>
-      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_blade_02</xsl:attribute></xsl:element>
-      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_warhammer_blade_04</xsl:attribute></xsl:element>
     </xsl:copy>
   </xsl:template>
   <xsl:template match="/CraftingTemplates[1]/CraftingTemplate[@id='TwoHandedPolearm']/UsablePieces[1]">
     <xsl:copy>
       <xsl:copy-of select="@*" />
       <xsl:apply-templates select="node()" />
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_ahlspiess_blade_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_ahlspiess_blade_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_ahlspiess_blade_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_ahlspiess_blade_04</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_ahlspiess_handle_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_ahlspiess_handle_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_ahlspiess_handle_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_ahlspiess_pommel_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_ahlspiess_pommel_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_billhook_blade_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_billhook_blade_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_billhook_blade_03</xsl:attribute></xsl:element>
@@ -122,6 +213,12 @@
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_billhook_handle_03</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_billhook_pommel_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_billhook_pommel_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_guard_07</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_guard_08</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_handle_07</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_handle_08</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_pommel_05</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_pommel_06</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_glaive_blade_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_glaive_blade_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_glaive_blade_03</xsl:attribute></xsl:element>
@@ -131,6 +228,15 @@
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_glaive_handle_03</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_glaive_pommel_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_glaive_pommel_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_godendag_blade_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_godendag_blade_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_godendag_blade_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_godendag_blade_04</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_godendag_handle_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_godendag_handle_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_godendag_handle_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_godendag_pommel_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_godendag_pommel_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_guisarme_blade_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_guisarme_blade_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_guisarme_blade_03</xsl:attribute></xsl:element>
@@ -149,6 +255,9 @@
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_halberd_handle_03</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_halberd_pommel_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_halberd_pommel_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_partisan_blade_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_partisan_blade_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_partisan_blade_03</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_poleaxe_blade_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_poleaxe_blade_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_poleaxe_blade_03</xsl:attribute></xsl:element>
@@ -164,6 +273,37 @@
     <xsl:copy>
       <xsl:copy-of select="@*" />
       <xsl:apply-templates select="node()" />
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_estoc_blade_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_estoc_blade_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_estoc_blade_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_estoc_blade_04</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_estoc_guard_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_estoc_guard_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_estoc_guard_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_estoc_handle_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_estoc_handle_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_estoc_handle_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_estoc_pommel_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_estoc_pommel_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_guard_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_guard_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_guard_06</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_handle_04</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_handle_05</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_pommel_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_extra_pommel_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_grossmesser_blade_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_grossmesser_blade_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_grossmesser_blade_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_grossmesser_blade_04</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_grossmesser_guard_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_grossmesser_guard_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_grossmesser_guard_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_grossmesser_handle_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_grossmesser_handle_02</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_grossmesser_handle_03</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_grossmesser_pommel_01</xsl:attribute></xsl:element>
+      <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_grossmesser_pommel_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_zweihander_blade_01</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_zweihander_blade_02</xsl:attribute></xsl:element>
       <xsl:element name="UsablePiece"><xsl:attribute name="piece_id">ta_zweihander_blade_03</xsl:attribute></xsl:element>
